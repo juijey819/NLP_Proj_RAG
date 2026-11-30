@@ -1,0 +1,18 @@
+{
+  "dataset_root": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2",
+  "audit_root": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj_audit",
+  "database": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\storage\\financial.duckdb",
+  "pipeline_version": "1.0.0",
+  "snapshot": {
+    "file_manifest.csv:indofundamental_audit_repaired": "62b907eac611b47c442034f14bd402dcd19113b11f7119005ce12af0c8defe0e",
+    "review_queue.csv:indofundamental_audit_repaired": "836000569aa4b56e1b0c5c344e85add1a724975ae0ef33d9765fe8f0d6e813aa",
+    "entity_period_review.csv:indofundamental_xbrl_eda": "6468c1587c5c0f1b968d5c44c730eada4d83d8b9f0a75baba8bc0bb092ddd183",
+    "file_evidence.csv:indofundamental_xbrl_eda": "4e46f5cb58032ea53754e3fc83bf7d4266f43d9d2dafe62186faa4b81b2492f5",
+    "companies.csv:indofundamental_normalized_v2": "0e8e5a34f610d5a0a7c205dbca292e8f9347250ceee49ded6972acb749a2a7f8",
+    "normalized_facts.csv:indofundamental_normalized_v2": "0d6275f831c577c1eac3eade02ee7e864761143ef36e71fd40c6d8ed785c6447",
+    "metrics_preview.csv:indofundamental_normalized_v2": "652c6cd680430449c6ea4eb146b9c2bc1ff1bdda655bf0aa1e721c687171e32a",
+    "accounting_checks.csv:indofundamental_normalized_v2": "b84cbfc0c9aa56ad8f6a10b3c41ebc00278b0a31b4849febf8b0982cbebf484a",
+    "review_issues.csv:indofundamental_normalized_v2": "8d7bbd2c3c1c870f60947bd22558b4cbda87b4724316c95505189de72798951a",
+    "pipeline_version": "1.0.0"
+  }
+}

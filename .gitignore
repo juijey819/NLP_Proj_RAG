@@ -1,0 +1,33 @@
+# Large immutable data and runtime artifacts must never enter Git.
+/Financial_Statement_2025_Q2/
+/storage/
+/_audit/
+__blobstorage__/
+__azurite_db_blob*.json
+AzuriteConfig
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+
+# Node / frontend
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
