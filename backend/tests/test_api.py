@@ -147,6 +147,24 @@ class BackendApiTests(unittest.TestCase):
         self.assertEqual(resp.status_code, 200)
         self.assertTrue(resp.json()["stopped"])
 
+    def test_chat_cancel_endpoint_signals_active_stream(self) -> None:
+        import threading
+
+        ev = threading.Event()
+        with api_mod.state._active_chat_lock:
+            api_mod.state._stream_cancels["stream_test_1234"] = ev
+        try:
+            res = self.client.post("/api/chat/cancel", json={"stream_id": "stream_test_1234"})
+            self.assertEqual(res.status_code, 200)
+            self.assertTrue(res.json()["cancelled"])
+            self.assertTrue(ev.is_set())
+        finally:
+            with api_mod.state._active_chat_lock:
+                api_mod.state._stream_cancels.pop("stream_test_1234", None)
+
+        bad = self.client.post("/api/chat/cancel", json={"stream_id": "bad!!"})
+        self.assertEqual(bad.status_code, 422)
+
 
 if __name__ == "__main__":
     unittest.main()

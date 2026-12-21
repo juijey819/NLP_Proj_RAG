@@ -162,8 +162,32 @@ export function ChatWorkspace() {
   const textareaRef = useRef<HTMLTextAreaElement | null>(null);
   const modelPickerRef = useRef<HTMLDivElement | null>(null);
   const abortRef = useRef<AbortController | null>(null);
-  const activeStreamRef = useRef<{ threadId: string; assistantId: string } | null>(null);
+  const activeStreamRef = useRef<{ threadId: string; assistantId: string; streamId: string } | null>(null);
   const scrollBottomRef = useRef<HTMLDivElement | null>(null);
+
+  const notifyServerCancel = useCallback((streamId?: string | null) => {
+    if (!streamId || typeof window === "undefined") return;
+    const payload = JSON.stringify({ stream_id: streamId });
+    try {
+      fetch("/api/chat/cancel", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: payload,
+        keepalive: true,
+      }).catch(() => {});
+    } catch {
+      // Ignore cancel beacon errors on unload.
+    }
+  }, []);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const onPageHide = () => {
+      notifyServerCancel(activeStreamRef.current?.streamId);
+    };
+    window.addEventListener("pagehide", onPageHide);
+    return () => window.removeEventListener("pagehide", onPageHide);
+  }, [notifyServerCancel]);
 
   useEffect(() => {
     if (typeof window !== "undefined" && window.innerWidth <= 960) {
@@ -530,7 +554,8 @@ export function ChatWorkspace() {
       };
 
       const targetThreadId = existingThreadId ?? activeThreadId ?? makeId("conv");
-      activeStreamRef.current = { threadId: targetThreadId, assistantId };
+      const streamId = makeId("str");
+      activeStreamRef.current = { threadId: targetThreadId, assistantId, streamId };
       const priorMessages =
         threads.find((t) => t.id === targetThreadId)?.messages ?? [];
       const historyPayload = priorMessages
@@ -578,6 +603,7 @@ export function ChatWorkspace() {
             question: q,
             history: historyPayload,
             model: selectedModel,
+            stream_id: streamId,
           }),
           signal: controller.signal,
         });
@@ -771,6 +797,7 @@ export function ChatWorkspace() {
 
   const handleStopGeneration = useCallback(() => {
     const active = activeStreamRef.current;
+    notifyServerCancel(active?.streamId);
     abortRef.current?.abort();
     abortRef.current = null;
     activeStreamRef.current = null;
@@ -784,7 +811,7 @@ export function ChatWorkspace() {
         stopped: true,
       }));
     }
-  }, [patchAssistantMessage]);
+  }, [notifyServerCancel, patchAssistantMessage]);
 
   const handleNewChat = () => {
     handleStopGeneration();
@@ -811,6 +838,7 @@ export function ChatWorkspace() {
         activeStreamRef.current?.threadId === id ||
         (activeThreadId === id && isStreaming)
       ) {
+        notifyServerCancel(activeStreamRef.current?.streamId);
         abortRef.current?.abort();
         abortRef.current = null;
         activeStreamRef.current = null;
@@ -822,7 +850,7 @@ export function ChatWorkspace() {
         setDrawerSource(null);
       }
     },
-    [activeThreadId, isStreaming]
+    [activeThreadId, isStreaming, notifyServerCancel]
   );
 
   const handleComposerKeyDown = (

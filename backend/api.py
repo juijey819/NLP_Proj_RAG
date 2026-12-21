@@ -126,6 +126,11 @@ class ChatBody(BaseModel):
     what_if_inputs: dict[str, Any] | None = None
     calk_limit: int = Field(default=4, ge=1, le=8)
     model: str | None = Field(default=None, max_length=80)
+    stream_id: str | None = Field(default=None, pattern=r"^[A-Za-z0-9_-]{8,64}$")
+
+
+class CancelBody(BaseModel):
+    stream_id: str = Field(..., pattern=r"^[A-Za-z0-9_-]{8,64}$")
 
 
 class _AppState:
@@ -146,6 +151,7 @@ class _AppState:
         self._chat_slots = threading.BoundedSemaphore(max_concurrent)
         self._active_chat_lock = threading.Lock()
         self._active_chats = 0
+        self._stream_cancels: dict[str, threading.Event] = {}
 
     def close(self) -> None:
         if os.getenv("IDX_SHUTDOWN_KAGGLE_ON_EXIT") == "1":
@@ -1035,6 +1041,11 @@ def chat_stream(request: Request, body: ChatBody) -> StreamingResponse:
             state._active_chats += 1
     queue_busy = queue_ahead > 0
 
+    cancel_event = threading.Event()
+    if body.stream_id and scr.allowed:
+        with state._active_chat_lock:
+            state._stream_cancels[body.stream_id] = cancel_event
+
     managed_wake = _auto_wake_enabled() and hasattr(state.llm, "update_base_url")
     cur_snap = state.kaggle.snapshot()
     is_waking = scr.allowed and managed_wake and cur_snap["state"] in ("checking", "waking", "idle") and not state.kaggle.is_ready()
@@ -1043,7 +1054,6 @@ def chat_stream(request: Request, body: ChatBody) -> StreamingResponse:
         def sse(event: str, data: Any) -> str:
             return f"event: {event}\ndata: {json.dumps(data, ensure_ascii=False)}\n\n"
 
-        cancel_event = threading.Event()
         try:
             # Open SSE headers immediately before DB/Qdrant hydration or Kaggle wake.
             yield ": open\n\n"
@@ -1161,7 +1171,7 @@ def chat_stream(request: Request, body: ChatBody) -> StreamingResponse:
 
             last_keepalive = time.monotonic()
             while True:
-                if await request.is_disconnected():
+                if cancel_event.is_set() or await request.is_disconnected():
                     cancel_event.set()
                     return
                 try:
@@ -1189,6 +1199,9 @@ def chat_stream(request: Request, body: ChatBody) -> StreamingResponse:
             yield sse("done", {"ok": True})
         finally:
             cancel_event.set()
+            if body.stream_id:
+                with state._active_chat_lock:
+                    state._stream_cancels.pop(body.stream_id, None)
             if slot_acquired:
                 with state._active_chat_lock:
                     state._active_chats = max(0, state._active_chats - 1)
@@ -1203,6 +1216,15 @@ def chat_stream(request: Request, body: ChatBody) -> StreamingResponse:
             "Connection": "keep-alive",
         },
     )
+
+
+@app.post("/api/chat/cancel")
+def chat_cancel(body: CancelBody) -> dict[str, Any]:
+    with state._active_chat_lock:
+        ev = state._stream_cancels.get(body.stream_id)
+    if ev is not None:
+        ev.set()
+    return {"ok": True, "cancelled": ev is not None}
 
 
 def _resolve_local_pdf_path(raw_path: str | None) -> Path | None:

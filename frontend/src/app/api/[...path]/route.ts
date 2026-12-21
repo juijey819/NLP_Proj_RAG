@@ -36,6 +36,9 @@ function isAllowedProxyRoute(method: string, path: string[], backendBase: string
     if (path.length === 1 && path[0] === "chat") {
       return true;
     }
+    if (path.length === 2 && path[0] === "chat" && path[1] === "cancel") {
+      return true;
+    }
     if (path.length === 2 && path[0] === "kaggle" && (path[1] === "wake" || path[1] === "shutdown")) {
       return isLocalBackend(backendBase) || process.env.IDX_ALLOW_PUBLIC_KAGGLE_CONTROL === "1";
     }
