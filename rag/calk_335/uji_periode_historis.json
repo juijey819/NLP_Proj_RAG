@@ -1,0 +1,395 @@
+[
+  {
+    "ticker": "AMRT",
+    "period": "2023-Q4",
+    "question": "Kebijakan pengukuran dan penyisihan persediaan",
+    "hits": [
+      {
+        "chunk_id": "9fd24c45-71a2-568d-b1e1-3041cd99b9b4",
+        "filing_id": "AMRT-2023-Q4",
+        "lane": "left",
+        "score": 0.190909,
+        "text": "Mutasi penyisihan persediaan usang adalah sebagai berikut: Berdasarkan hasil penelaahan terhadap keadaan persediaan pada akhir tahun, manajemen berkeyakinan bahwa jumlah penyisihan persediaan usang cukup untuk menutup kemungkinan kerugian yang mungkin timbul. Pada tanggal 31 Desember 2023 dan 2022, persediaan telah diasuransikan terhadap risiko kerugian, antara lain, akibat kerusuhan, kebakaran, pencurian dan risiko lainnya berdasarkan suatu paket polis tertentu dengan nilai per",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\hasil_41_emiten_2022_2024\\hasil_41_emiten_2022_2024\\berkas\\AMRT\\2023\\Q4\\AMRT_2023_Q4_109cf7022f_b7b02ffdd9.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/hasil_41_emiten_2022_2024/hasil_41_emiten_2022_2024/berkas/AMRT/2023/Q4/AMRT_2023_Q4_109cf7022f_b7b02ffdd9.pdf#page=405",
+          "page_pdf": 405,
+          "sha256": "6c3546359754f1305c204c061dbd87f768a180d9abddad039c5b5c13f3080423",
+          "source_spans": [
+            {
+              "end": 58,
+              "bbox_pt": [
+                57.52,
+                310.81,
+                289.63,
+                340.9
+              ],
+              "block_id": "AMRT-2023-Q4:p0405:b015",
+              "start": 0
+            },
+            {
+              "end": 200,
+              "bbox_pt": [
+                57.52,
+                448.83,
+                289.63,
+                510.0
+              ],
+              "block_id": "AMRT-2023-Q4:p0405:b020",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                57.52,
+                508.46,
+                284.23,
+                621.63
+              ],
+              "end": 223,
+              "block_id": "AMRT-2023-Q4:p0405:b022",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "c0c5719e-a23b-5b7b-90fe-59423387a967",
+        "filing_id": "AMRT-2023-Q4",
+        "lane": "left",
+        "score": 0.190909,
+        "text": "asumsi terkait pada saat terjadinya. Penyisihan Penurunan Nilai Pasar dan Keusangan Persediaan Penyisihan penurunan nilai pasar dan keusangan persediaan diestimasi berdasarkan fakta dan keadaan yang tersedia, termasuk namun tidak terbatas kepada, kondisi fisik persediaan yang dimiliki, harga jual pasar, estimasi biaya penyelesaian dan estimasi biaya yang timbul untuk penjualan. Penyisihan dievaluasi kembali dan disesuaikan jika terdapat tambahan informasi yang mempengaruhi total",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\hasil_41_emiten_2022_2024\\hasil_41_emiten_2022_2024\\berkas\\AMRT\\2023\\Q4\\AMRT_2023_Q4_109cf7022f_b7b02ffdd9.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/hasil_41_emiten_2022_2024/hasil_41_emiten_2022_2024/berkas/AMRT/2023/Q4/AMRT_2023_Q4_109cf7022f_b7b02ffdd9.pdf#page=398",
+          "page_pdf": 398,
+          "sha256": "6c3546359754f1305c204c061dbd87f768a180d9abddad039c5b5c13f3080423",
+          "source_spans": [
+            {
+              "end": 584,
+              "bbox_pt": [
+                76.86,
+                224.25,
+                284.2,
+                370.9
+              ],
+              "block_id": "AMRT-2023-Q4:p0398:b017",
+              "start": 548
+            },
+            {
+              "end": 57,
+              "bbox_pt": [
+                75.66,
+                377.28,
+                286.62,
+                399.6
+              ],
+              "block_id": "AMRT-2023-Q4:p0398:b019",
+              "start": 0
+            },
+            {
+              "end": 388,
+              "bbox_pt": [
+                75.54,
+                408.38,
+                284.22,
+                513.48
+              ],
+              "block_id": "AMRT-2023-Q4:p0398:b021",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "871dac18-b5b8-5479-b9e2-88bbb2d5975d",
+        "filing_id": "AMRT-2023-Q4",
+        "lane": "shared",
+        "score": 0.095861,
+        "text": "ambahan/ Pengurangan/ Reklasifikasi/ Ending Balance Additions Deductions Reclassifications Balance Penyisihan Penurunan Nilai Allowance for Impairment Aset Hak Guna (23.926) (28.683) of Right of Use Assets",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\hasil_41_emiten_2022_2024\\hasil_41_emiten_2022_2024\\berkas\\AMRT\\2023\\Q4\\AMRT_2023_Q4_109cf7022f_b7b02ffdd9.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/hasil_41_emiten_2022_2024/hasil_41_emiten_2022_2024/berkas/AMRT/2023/Q4/AMRT_2023_Q4_109cf7022f_b7b02ffdd9.pdf#page=414",
+          "page_pdf": 414,
+          "sha256": "6c3546359754f1305c204c061dbd87f768a180d9abddad039c5b5c13f3080423",
+          "source_spans": [
+            {
+              "end": 362,
+              "bbox_pt": [
+                57.28,
+                474.62,
+                540.31,
+                574.59
+              ],
+              "block_id": "AMRT-2023-Q4:p0414:b026",
+              "start": 264
+            },
+            {
+              "bbox_pt": [
+                57.52,
+                666.16,
+                541.0,
+                686.47
+              ],
+              "end": 106,
+              "block_id": "AMRT-2023-Q4:p0414:b031",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "3d4c6675-2424-5d35-8c3b-6a5ce6e7f731",
+        "filing_id": "AMRT-2023-Q4",
+        "lane": "left",
+        "score": 0.095455,
+        "text": "Persediaan dinyatakan sebesar nilai yang lebih rendah antara biaya perolehan atau nilai realisasi neto (the lower of cost or net realizable value). Biaya perolehan ditentukan dengan metode rata-rata bergerak (moving- average method) yang meliputi seluruh biaya- biaya yang terjadi untuk memperoleh persediaan tersebut sampai ke lokasi dan kondisi saat ini. Nilai realisasi neto adalah taksiran harga jual yang wajar setelah dikurangi dengan estimasi beban untuk menyelesaikan dan beban lainnya yang diperlukan",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\hasil_41_emiten_2022_2024\\hasil_41_emiten_2022_2024\\berkas\\AMRT\\2023\\Q4\\AMRT_2023_Q4_109cf7022f_b7b02ffdd9.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/hasil_41_emiten_2022_2024/hasil_41_emiten_2022_2024/berkas/AMRT/2023/Q4/AMRT_2023_Q4_109cf7022f_b7b02ffdd9.pdf#page=366",
+          "page_pdf": 366,
+          "sha256": "6c3546359754f1305c204c061dbd87f768a180d9abddad039c5b5c13f3080423",
+          "source_spans": [
+            {
+              "end": 509,
+              "bbox_pt": [
+                75.54,
+                223.17,
+                284.07,
+                359.38
+              ],
+              "block_id": "AMRT-2023-Q4:p0366:b016",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "3fac926a-b1ea-598d-ad44-7659842523c4",
+        "filing_id": "AMRT-2023-Q4",
+        "lane": "left",
+        "score": 0.095238,
+        "text": "atas item-item yang dihasilkan aset tetap yang menjadi tersedia untuk digunakan pada atau setelah awal periode sajian paling awal. Amandemen PSAK 25: Kebijakan Akuntansi, Perubahan Estimasi Akuntansi, dan Kesalahan terkait Definisi Estimasi Akuntansi Amandemen PSAK 25 memperjelas perbedaan antara perubahan estimasi akuntansi, perubahan kebijakan akuntansi dan koreksi kesalahan. Amandemen juga mengklarifikasi bagaimana entitas menggunakan teknik pengukur",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\hasil_41_emiten_2022_2024\\hasil_41_emiten_2022_2024\\berkas\\AMRT\\2023\\Q4\\AMRT_2023_Q4_109cf7022f_b7b02ffdd9.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/hasil_41_emiten_2022_2024/hasil_41_emiten_2022_2024/berkas/AMRT/2023/Q4/AMRT_2023_Q4_109cf7022f_b7b02ffdd9.pdf#page=356",
+          "page_pdf": 356,
+          "sha256": "6c3546359754f1305c204c061dbd87f768a180d9abddad039c5b5c13f3080423",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                91.62,
+                460.1,
+                284.11,
+                534.12
+              ],
+              "end": 238,
+              "block_id": "AMRT-2023-Q4:p0356:b023",
+              "start": 108
+            },
+            {
+              "bbox_pt": [
+                92.94,
+                543.97,
+                284.09,
+                587.52
+              ],
+              "end": 119,
+              "block_id": "AMRT-2023-Q4:p0356:b025",
+              "start": 0
+            },
+            {
+              "end": 206,
+              "bbox_pt": [
+                94.98,
+                595.85,
+                284.11,
+                711.29
+              ],
+              "block_id": "AMRT-2023-Q4:p0356:b027",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      }
+    ]
+  },
+  {
+    "ticker": "GEMS",
+    "period": "2024-Q4",
+    "question": "Bagaimana kebijakan penyusutan aset tetap",
+    "hits": [
+      {
+        "chunk_id": "cc57e090-1c53-51e9-882c-a09916ed1dc5",
+        "filing_id": "GEMS-2024-Q4",
+        "lane": "left",
+        "score": 0.135965,
+        "text": "Aset tetap dalam penyelesaian dicatat sebesar biaya perolehan, yang mencakup kapitalisasi beban pinjaman dan biaya-biaya lainnya yang terjadi sehubungan dengan pendanaan aset tetap dalam penyelesaian tersebut. Akumulasi biaya perolehan akan direklasifikasi ke akun “Aset Tetap” yang bersangkutan pada saat aset tetap tersebut telah selesai dikerjakan dan siap untuk digunakan. Aset tetap dalam penyelesaian tidak disusutkan sampai memenuhi syarat pengakuan sebagai aset tetap seperti diungkapkan di atas.",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\hasil_41_emiten_2022_2024\\hasil_41_emiten_2022_2024\\berkas\\GEMS\\2024\\Q4\\GEMS_2024_Q4_GEMS  Audit Report 31 Des 2024.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/hasil_41_emiten_2022_2024/hasil_41_emiten_2022_2024/berkas/GEMS/2024/Q4/GEMS_2024_Q4_GEMS%20%20Audit%20Report%2031%20Des%202024.pdf#page=50",
+          "page_pdf": 50,
+          "sha256": "83c9b809542d5debf4729f51b61c104a7f4d05a81ac0caee80d02981395dfd6a",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                112.2,
+                136.68,
+                302.88,
+                260.44
+              ],
+              "end": 504,
+              "block_id": "GEMS-2024-Q4:p0050:b007",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "58fe5836-2548-5e4b-a51d-ce397a1543b2",
+        "filing_id": "GEMS-2024-Q4",
+        "lane": "shared",
+        "score": 0.126623,
+        "text": "ase payments and right-of-use assets representing the right to use the underlying assets. Aset hak guna Right-of-use assets Grup mengakui aset hak-guna pada tanggal permulaan sewa (yaitu tanggal aset pendasar tersedia untuk digunakan). Aset hak-guna diukur pada harga perolehan, dikurangi akumulasi penyusutan dan penurunan nilai, serta disesuaikan dengan pengukuran kembali liabilitas sewa. Biaya perolehan aset",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\hasil_41_emiten_2022_2024\\hasil_41_emiten_2022_2024\\berkas\\GEMS\\2024\\Q4\\GEMS_2024_Q4_GEMS  Audit Report 31 Des 2024.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/hasil_41_emiten_2022_2024/hasil_41_emiten_2022_2024/berkas/GEMS/2024/Q4/GEMS_2024_Q4_GEMS%20%20Audit%20Report%2031%20Des%202024.pdf#page=60",
+          "page_pdf": 60,
+          "sha256": "83c9b809542d5debf4729f51b61c104a7f4d05a81ac0caee80d02981395dfd6a",
+          "source_spans": [
+            {
+              "end": 602,
+              "bbox_pt": [
+                112.44,
+                519.12,
+                548.63,
+                764.44
+              ],
+              "block_id": "GEMS-2024-Q4:p0060:b014",
+              "start": 190
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "4408f92e-32f9-5de5-b249-b32cda531c72",
+        "filing_id": "GEMS-2024-Q4",
+        "lane": "shared",
+        "score": 0.121429,
+        "text": "satu tahun, sehubungan dengan beban perolehan hak atas tanah yang ditangguhkan dan tidak memenuhi syarat untuk dicatat sebagai aset tetap, ditangguhkan dan diamortisasi selama masa manfaatnya dengan menggunakan metode garis lurus. Beban- beban ini disajikan sebagai bagian dari akun “Aset Tidak Lancar Lainnya” pada laporan posisi keuangan konsolidasian. m. Kombinasi Bisnis dan Goodwill m. Business Combinations and Goodwill Kombinasi bisnis dicatat dengan menggunakan metode",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\hasil_41_emiten_2022_2024\\hasil_41_emiten_2022_2024\\berkas\\GEMS\\2024\\Q4\\GEMS_2024_Q4_GEMS  Audit Report 31 Des 2024.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/hasil_41_emiten_2022_2024/hasil_41_emiten_2022_2024/berkas/GEMS/2024/Q4/GEMS_2024_Q4_GEMS%20%20Audit%20Report%2031%20Des%202024.pdf#page=46",
+          "page_pdf": 46,
+          "sha256": "83c9b809542d5debf4729f51b61c104a7f4d05a81ac0caee80d02981395dfd6a",
+          "source_spans": [
+            {
+              "end": 454,
+              "bbox_pt": [
+                94.44,
+                209.16,
+                438.1,
+                345.64
+              ],
+              "block_id": "GEMS-2024-Q4:p0046:b009",
+              "start": 100
+            },
+            {
+              "end": 121,
+              "bbox_pt": [
+                94.44,
+                343.8,
+                524.14,
+                511.24
+              ],
+              "block_id": "GEMS-2024-Q4:p0046:b011",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "71dc5789-4c02-5797-ace5-b3b6a08df4db",
+        "filing_id": "GEMS-2024-Q4",
+        "lane": "left",
+        "score": 0.112637,
+        "text": "Pembalikan tersebut dibatasi sehingga jumlah tercatat aset tidak melebihi jumlah terpulihkannya maupun jumlah tercatat, neto setelah penyusutan, seandainya tidak ada rugi penurunan nilai yang telah diakui untuk aset tersebut pada periode/tahun sebelumnya. Pembalikan rugi penurunan nilai diakui pada laba rugi. Setelah pembalikan tersebut, penyusutan aset tersebut disesuaikan di periode mendatang untuk mengalokasikan jumlah tercatat aset yang direvisi, dikurangi nilai sisanya, dengan dasar yang sistematis",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\hasil_41_emiten_2022_2024\\hasil_41_emiten_2022_2024\\berkas\\GEMS\\2024\\Q4\\GEMS_2024_Q4_GEMS  Audit Report 31 Des 2024.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/hasil_41_emiten_2022_2024/hasil_41_emiten_2022_2024/berkas/GEMS/2024/Q4/GEMS_2024_Q4_GEMS%20%20Audit%20Report%2031%20Des%202024.pdf#page=57",
+          "page_pdf": 57,
+          "sha256": "83c9b809542d5debf4729f51b61c104a7f4d05a81ac0caee80d02981395dfd6a",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                112.44,
+                136.8,
+                302.88,
+                273.28
+              ],
+              "end": 508,
+              "block_id": "GEMS-2024-Q4:p0057:b007",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "45bca8d8-7892-57a6-8ff5-15cedd8a9a42",
+        "filing_id": "GEMS-2024-Q4",
+        "lane": "shared",
+        "score": 0.1,
+        "text": "ation of property and Penyusutan aset tetap (Catatan 9) 2.142.287 2.201.481 equipment (Note 9) Amortisasi aset pertambangan atas aset aktivitas pengupasan Amortization of mine properties lapisan tanah (Catatan 11) 1.357.940 41.988.722 for stripping activity asset (Note 11) Amortisasi aset takberwujud - Amortization of intangible asset - piranti lunak (Catatan",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\hasil_41_emiten_2022_2024\\hasil_41_emiten_2022_2024\\berkas\\GEMS\\2024\\Q4\\GEMS_2024_Q4_GEMS  Audit Report 31 Des 2024.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/hasil_41_emiten_2022_2024/hasil_41_emiten_2022_2024/berkas/GEMS/2024/Q4/GEMS_2024_Q4_GEMS%20%20Audit%20Report%2031%20Des%202024.pdf#page=96",
+          "page_pdf": 96,
+          "sha256": "83c9b809542d5debf4729f51b61c104a7f4d05a81ac0caee80d02981395dfd6a",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                104.73,
+                241.36,
+                498.44,
+                297.13
+              ],
+              "end": 334,
+              "block_id": "GEMS-2024-Q4:p0096:b010",
+              "start": 211
+            },
+            {
+              "end": 237,
+              "bbox_pt": [
+                104.75,
+                296.21,
+                515.53,
+                333.7
+              ],
+              "block_id": "GEMS-2024-Q4:p0096:b011",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      }
+    ]
+  }
+]

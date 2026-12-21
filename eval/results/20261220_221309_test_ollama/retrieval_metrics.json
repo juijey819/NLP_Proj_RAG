@@ -1,0 +1,16 @@
+{
+  "B2_dense_only": {
+    "recall_at_5": 0.1111,
+    "recall_at_10": 0.1111,
+    "ndcg_at_10": 0.0936,
+    "mrr_at_10": 0.0667,
+    "n_retrieval_queries": 3
+  },
+  "B3_hybrid_rrf": {
+    "recall_at_5": 0.5556,
+    "recall_at_10": 0.5556,
+    "ndcg_at_10": 0.6964,
+    "mrr_at_10": 0.7778,
+    "n_retrieval_queries": 3
+  }
+}

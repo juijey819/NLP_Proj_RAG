@@ -1,0 +1,27 @@
+{
+  "timestamp_utc": "2026-12-20T23:11:42.330500+00:00",
+  "split": "test",
+  "n_queries": 64,
+  "mode": "retrieval_only",
+  "runs": 1,
+  "seed_base": 42,
+  "benchmark_queries_sha256": "2a9f8e8b9c00b68fd5077e7e7df0dd3dca32457884af08be3f8771b5e573a8eb",
+  "qrels_sha256": "c8079b6e00efc82b751b9b439705dfd26b2563981cd4f4913e2afe84d72bb8e6",
+  "retrieval_metrics": {
+    "B2_dense_only": {
+      "recall_at_5": 0.0686,
+      "recall_at_10": 0.0686,
+      "ndcg_at_10": 0.0921,
+      "mrr_at_10": 0.1,
+      "n_retrieval_queries": 17
+    },
+    "B3_hybrid_rrf": {
+      "recall_at_5": 0.5784,
+      "recall_at_10": 0.6863,
+      "ndcg_at_10": 0.5382,
+      "mrr_at_10": 0.524,
+      "n_retrieval_queries": 17
+    }
+  },
+  "configs": {}
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "created_at_utc": "2026-12-20T11:11:01.325350+00:00",
+  "annotation_rule_version": "v1.0.0",
+  "total_queries": 128,
+  "total_qrels": 74,
+  "ood_held_out_tickers": [
+    "AUTO",
+    "BTPS",
+    "INCO",
+    "MIDI",
+    "SILO",
+    "SMRA"
+  ],
+  "splits": {
+    "train": {
+      "count": 32,
+      "by_slice": {
+        "easy": 14,
+        "multi-hop": 8,
+        "conflict": 5,
+        "no-evidence": 5
+      },
+      "ood_count": 0
+    },
+    "dev": {
+      "count": 32,
+      "by_slice": {
+        "easy": 14,
+        "multi-hop": 8,
+        "conflict": 5,
+        "no-evidence": 5
+      },
+      "ood_count": 0
+    },
+    "test": {
+      "count": 64,
+      "by_slice": {
+        "easy": 24,
+        "multi-hop": 20,
+        "conflict": 10,
+        "no-evidence": 10
+      },
+      "ood_count": 13
+    }
+  },
+  "files": {
+    "queries.jsonl": {
+      "sha256": "2a9f8e8b9c00b68fd5077e7e7df0dd3dca32457884af08be3f8771b5e573a8eb",
+      "bytes": 62913
+    },
+    "qrels.jsonl": {
+      "sha256": "c8079b6e00efc82b751b9b439705dfd26b2563981cd4f4913e2afe84d72bb8e6",
+      "bytes": 24751
+    },
+    "human_review_blind.csv": {
+      "sha256": "9b4ef50a6d08fa837a1453410ba2c0fb80750b9e37c2058dbc43840c9d429ae7",
+      "rows": 80
+    }
+  },
+  "dedup_check": {
+    "cross_split_duplicates": 0,
+    "status": "pass"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "release_tag": "v1.0-data",
+  "base_download_url": "https://github.com/juijey819/NLP_Proj_RAG/releases/download/v1.0-data",
+  "profiles": {
+    "runtime": ["duckdb", "minilm", "qdrant"],
+    "qlora": ["qlora"],
+    "ablations": ["ablations"],
+    "all": ["duckdb", "minilm", "qdrant", "qlora", "ablations"]
+  },
+  "packs": {
+    "duckdb": {
+      "filename": "idx-duckdb-corpus-v1.zip",
+      "bytes": 150171761,
+      "mb": 143.21,
+      "sha256": "d86408f32575e69f7018e2335afc18a196c86c81fb52cc25b1967179a6a18bdc",
+      "description": "Database korpus penuh indofundamental.duckdb (335 filing, Evidence Drawer) dan backup xbrl_facts.duckdb."
+    },
+    "minilm": {
+      "filename": "idx-minilm-openvino-v1.zip",
+      "bytes": 434203978,
+      "mb": 414.09,
+      "sha256": "108033238f06affd1f6cc75f578c7aced3ef924b2fc594402eaecb5ed3b38207",
+      "description": "Model embedding OpenVINO paraphrase-multilingual-minilm-l12-v2 (384-d) untuk encoding kueri cepat."
+    },
+    "qdrant": {
+      "filename": "idx-qdrant-calk335-v1.zip",
+      "bytes": 1052000370,
+      "mb": 1003.27,
+      "sha256": "4c30d5ff358356c9432f2ab402871e60057a09ddaa4f9614dc8f892cffd3ff11",
+      "description": "Snapshot koleksi Qdrant calk_2023_2025 (428.578 vektor hybrid dense+BM25) & lexical_vocab.json (777.174 term)."
+    },
+    "qlora": {
+      "filename": "idx-qlora-b5-v1.zip",
+      "bytes": 166633887,
+      "mb": 158.91,
+      "sha256": "cac75eb4103fbc467bfdcbcc70dca91e3de1e3609d3c8aad6a5345384fce8ef7",
+      "description": "Bobot adapter QLoRA B5 (qwen3:8b-b5) dan tokenizer hasil fine-tuning di RTX A4000."
+    },
+    "ablations": {
+      "filename": "idx-ablations-a1-a2-v1.zip",
+      "bytes": 561118720,
+      "mb": 535.12,
+      "sha256": "f4c19cd628d0384dcd0cd4c8ce4fbf73f42071a3178754c14252dec7ee87dff9",
+      "description": "Parquet blok teks & tabel (audit/ekstraksi_335/) plus model cross-encoder mmarco untuk ablasi A1 dan A2."
+    }
+  }
+}

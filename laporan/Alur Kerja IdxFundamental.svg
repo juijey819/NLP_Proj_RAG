@@ -1,0 +1,441 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="598.8pt" height="627.6pt" viewBox="0 0 598.8 627.6" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-21T08:19:43.139997</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 627.6 
+L 598.8 627.6 
+L 598.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 27.654 203.531579 
+L 571.146 203.531579 
+Q 576.99 203.531579 576.99 198.152632 
+L 576.99 28.715789 
+Q 576.99 23.336842 571.146 23.336842 
+L 27.654 23.336842 
+Q 21.81 23.336842 21.81 28.715789 
+L 21.81 198.152632 
+Q 21.81 203.531579 27.654 203.531579 
+z
+" clip-path="url(#p6ac9a82193)" style="fill: #fafafa; stroke-dasharray: 2.59,1.12; stroke-dashoffset: 0; stroke: #6b7280; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 27.654 606.952632 
+L 571.146 606.952632 
+Q 576.99 606.952632 576.99 601.573684 
+L 576.99 222.357895 
+Q 576.99 216.978947 571.146 216.978947 
+L 27.654 216.978947 
+Q 21.81 216.978947 21.81 222.357895 
+L 21.81 601.573684 
+Q 21.81 606.952632 27.654 606.952632 
+z
+" clip-path="url(#p6ac9a82193)" style="fill: #ffffff; stroke-dasharray: 2.59,1.12; stroke-dashoffset: 0; stroke: #6b7280; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 299.4 84.656842 
+Q 299.4 93.263158 299.4 100.919145 
+" style="fill: none; stroke: #111827; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 301.4 96.919145 
+L 299.4 100.919145 
+L 297.4 96.919145 
+z
+" style="fill: #111827; stroke: #111827; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 299.4 143.825263 
+L 299.4 152.431579 
+" clip-path="url(#p6ac9a82193)" style="fill: none; stroke: #111827; stroke-width: 0.85; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 162.066 152.431579 
+L 436.734 152.431579 
+" clip-path="url(#p6ac9a82193)" style="fill: none; stroke: #111827; stroke-width: 0.85; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 162.066 152.431579 
+Q 162.066 156.196842 162.066 159.011776 
+" style="fill: none; stroke: #111827; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 164.066 155.011776 
+L 162.066 159.011776 
+L 160.066 155.011776 
+z
+" style="fill: #111827; stroke: #111827; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 436.734 152.431579 
+Q 436.734 156.196842 436.734 159.011776 
+" style="fill: none; stroke: #111827; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 438.734 155.011776 
+L 436.734 159.011776 
+L 434.734 155.011776 
+z
+" style="fill: #111827; stroke: #111827; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 299.4 279.374737 
+Q 299.4 287.712105 299.4 295.099145 
+" style="fill: none; stroke: #111827; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 301.4 291.099145 
+L 299.4 295.099145 
+L 297.4 291.099145 
+z
+" style="fill: #111827; stroke: #111827; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 299.4 336.929474 
+L 299.4 348.225263 
+" clip-path="url(#p6ac9a82193)" style="fill: none; stroke: #111827; stroke-width: 0.85; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 162.066 348.225263 
+L 436.734 348.225263 
+" clip-path="url(#p6ac9a82193)" style="fill: none; stroke: #111827; stroke-width: 0.85; stroke-linecap: square"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 162.066 348.225263 
+Q 162.066 353.335263 162.066 357.494934 
+" style="fill: none; stroke: #111827; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 164.066 353.494934 
+L 162.066 357.494934 
+L 160.066 353.494934 
+z
+" style="fill: #111827; stroke: #111827; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 436.734 348.225263 
+Q 436.734 353.335263 436.734 357.494934 
+" style="fill: none; stroke: #111827; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 438.734 353.494934 
+L 436.734 357.494934 
+L 434.734 353.494934 
+z
+" style="fill: #111827; stroke: #111827; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 42.264 179.326316 
+L 28.2384 179.326316 
+L 28.2384 390.181053 
+" clip-path="url(#p6ac9a82193)" style="fill: none; stroke-dasharray: 3.145,1.36; stroke-dashoffset: 0; stroke: #4b5563; stroke-width: 0.85"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 28.2384 390.181053 
+Q 32.3292 390.181053 35.469671 390.181053 
+" style="fill: none; stroke: #111827; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 31.469671 388.181053 
+L 35.469671 390.181053 
+L 31.469671 392.181053 
+z
+" style="fill: #111827; stroke: #111827; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 556.536 179.326316 
+L 570.5616 179.326316 
+L 570.5616 390.181053 
+" clip-path="url(#p6ac9a82193)" style="fill: none; stroke-dasharray: 3.145,1.36; stroke-dashoffset: 0; stroke: #4b5563; stroke-width: 0.85"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 570.5616 390.181053 
+Q 566.4708 390.181053 563.330329 390.181053 
+" style="fill: none; stroke: #111827; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 567.330329 392.181053 
+L 563.330329 390.181053 
+L 567.330329 388.181053 
+z
+" style="fill: #111827; stroke: #111827; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 162.066 421.916842 
+L 162.066 432.136842 
+" clip-path="url(#p6ac9a82193)" style="fill: none; stroke: #111827; stroke-width: 0.85; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 436.734 421.916842 
+L 436.734 432.136842 
+" clip-path="url(#p6ac9a82193)" style="fill: none; stroke: #111827; stroke-width: 0.85; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 162.066 432.136842 
+L 436.734 432.136842 
+" clip-path="url(#p6ac9a82193)" style="fill: none; stroke: #111827; stroke-width: 0.85; stroke-linecap: square"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 299.4 432.136842 
+Q 299.4 436.44 299.4 439.792829 
+" style="fill: none; stroke: #111827; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 301.4 435.792829 
+L 299.4 439.792829 
+L 297.4 435.792829 
+z
+" style="fill: #111827; stroke: #111827; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 299.4 482.698947 
+Q 299.4 490.498421 299.4 497.347566 
+" style="fill: none; stroke: #111827; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 301.4 493.347566 
+L 299.4 497.347566 
+L 297.4 493.347566 
+z
+" style="fill: #111827; stroke: #111827; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 299.4 540.253684 
+Q 299.4 548.322105 299.4 555.440197 
+" style="fill: none; stroke: #111827; stroke-width: 0.85; stroke-linecap: round"/>
+    <path d="M 301.4 551.440197 
+L 299.4 555.440197 
+L 297.4 551.440197 
+z
+" style="fill: #111827; stroke: #111827; stroke-width: 0.85; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Times New Roman', 'DejaVu Serif', serif; text-anchor: start; fill: #374151" x="33.498" y="34.866916" transform="rotate(-0 33.498 34.866916)">TAHAP PERSIAPAN KORPUS &amp; PENGINDEKSAN</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 8px; font-family: 'Times New Roman', 'DejaVu Serif', serif; text-anchor: start; fill: #374151" x="39.342" y="228.509021" transform="rotate(-0 39.342 228.509021)">ALUR PEMROSESAN PERTANYAAN LANGSUNG</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 146.2872 84.656842 
+L 452.5128 84.656842 
+Q 457.188 84.656842 457.188 80.353684 
+L 457.188 47.004211 
+Q 457.188 42.701053 452.5128 42.701053 
+L 146.2872 42.701053 
+Q 141.612 42.701053 141.612 47.004211 
+L 141.612 80.353684 
+Q 141.612 84.656842 146.2872 84.656842 
+z
+" clip-path="url(#p6ac9a82193)" style="fill: #ffffff; stroke: #111827; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 134.5992 143.825263 
+L 464.2008 143.825263 
+Q 468.876 143.825263 468.876 139.522105 
+L 468.876 106.172632 
+Q 468.876 101.869474 464.2008 101.869474 
+L 134.5992 101.869474 
+Q 129.924 101.869474 129.924 106.172632 
+L 129.924 139.522105 
+Q 129.924 143.825263 134.5992 143.825263 
+z
+" clip-path="url(#p6ac9a82193)" style="fill: #ffffff; stroke: #111827; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 46.9392 198.690526 
+L 277.1928 198.690526 
+Q 281.868 198.690526 281.868 194.387368 
+L 281.868 164.265263 
+Q 281.868 159.962105 277.1928 159.962105 
+L 46.9392 159.962105 
+Q 42.264 159.962105 42.264 164.265263 
+L 42.264 194.387368 
+Q 42.264 198.690526 46.9392 198.690526 
+z
+" clip-path="url(#p6ac9a82193)" style="fill: #f3f4f6; stroke: #111827; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 321.6072 198.690526 
+L 551.8608 198.690526 
+Q 556.536 198.690526 556.536 194.387368 
+L 556.536 164.265263 
+Q 556.536 159.962105 551.8608 159.962105 
+L 321.6072 159.962105 
+Q 316.932 159.962105 316.932 164.265263 
+L 316.932 194.387368 
+Q 316.932 198.690526 321.6072 198.690526 
+z
+" clip-path="url(#p6ac9a82193)" style="fill: #f3f4f6; stroke: #111827; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 117.0672 279.374737 
+L 481.7328 279.374737 
+Q 486.408 279.374737 486.408 275.071579 
+L 486.408 242.797895 
+Q 486.408 238.494737 481.7328 238.494737 
+L 117.0672 238.494737 
+Q 112.392 238.494737 112.392 242.797895 
+L 112.392 275.071579 
+Q 112.392 279.374737 117.0672 279.374737 
+z
+" clip-path="url(#p6ac9a82193)" style="fill: #ffffff; stroke: #111827; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 117.0672 336.929474 
+L 481.7328 336.929474 
+Q 486.408 336.929474 486.408 332.626316 
+L 486.408 300.352632 
+Q 486.408 296.049474 481.7328 296.049474 
+L 117.0672 296.049474 
+Q 112.392 296.049474 112.392 300.352632 
+L 112.392 332.626316 
+Q 112.392 336.929474 117.0672 336.929474 
+z
+" clip-path="url(#p6ac9a82193)" style="fill: #ffffff; stroke: #111827; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 41.0952 421.916842 
+L 283.0368 421.916842 
+Q 287.712 421.916842 287.712 417.613684 
+L 287.712 362.748421 
+Q 287.712 358.445263 283.0368 358.445263 
+L 41.0952 358.445263 
+Q 36.42 358.445263 36.42 362.748421 
+L 36.42 417.613684 
+Q 36.42 421.916842 41.0952 421.916842 
+z
+" clip-path="url(#p6ac9a82193)" style="fill: #f9fafb; stroke: #111827; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 315.7632 421.916842 
+L 557.7048 421.916842 
+Q 562.38 421.916842 562.38 417.613684 
+L 562.38 362.748421 
+Q 562.38 358.445263 557.7048 358.445263 
+L 315.7632 358.445263 
+Q 311.088 358.445263 311.088 362.748421 
+L 311.088 417.613684 
+Q 311.088 421.916842 315.7632 421.916842 
+z
+" clip-path="url(#p6ac9a82193)" style="fill: #f9fafb; stroke: #111827; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 105.3792 482.698947 
+L 493.4208 482.698947 
+Q 498.096 482.698947 498.096 478.395789 
+L 498.096 445.046316 
+Q 498.096 440.743158 493.4208 440.743158 
+L 105.3792 440.743158 
+Q 100.704 440.743158 100.704 445.046316 
+L 100.704 478.395789 
+Q 100.704 482.698947 105.3792 482.698947 
+z
+" clip-path="url(#p6ac9a82193)" style="fill: #ffffff; stroke: #111827; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 105.3792 540.253684 
+L 493.4208 540.253684 
+Q 498.096 540.253684 498.096 535.950526 
+L 498.096 502.601053 
+Q 498.096 498.297895 493.4208 498.297895 
+L 105.3792 498.297895 
+Q 100.704 498.297895 100.704 502.601053 
+L 100.704 535.950526 
+Q 100.704 540.253684 105.3792 540.253684 
+z
+" clip-path="url(#p6ac9a82193)" style="fill: #ffffff; stroke: #111827; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 105.3792 598.346316 
+L 493.4208 598.346316 
+Q 498.096 598.346316 498.096 594.043158 
+L 498.096 560.693684 
+Q 498.096 556.390526 493.4208 556.390526 
+L 105.3792 556.390526 
+Q 100.704 556.390526 100.704 560.693684 
+L 100.704 594.043158 
+Q 100.704 598.346316 105.3792 598.346316 
+z
+" clip-path="url(#p6ac9a82193)" style="fill: #f3f4f6; stroke: #111827; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman', 'DejaVu Serif', serif; text-anchor: middle" x="299.4" y="59.160484" transform="rotate(-0 299.4 59.160484)">Laporan Keuangan Emiten (2023 Q1 - 2025 Q1)</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'Times New Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #1f2937" x="299.4" y="73.152864" transform="rotate(-0 299.4 73.152864)">41 emiten BEI terpilih dari 51 kandidat; 335 laporan (PDF, XLSX, XBRL)</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman', 'DejaVu Serif', serif; text-anchor: middle" x="299.4" y="118.328905" transform="rotate(-0 299.4 118.328905)">Audit Dokumen, Rekonsiliasi, &amp; Karantina Konflik</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'Times New Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #1f2937" x="299.4" y="132.321286" transform="rotate(-0 299.4 132.321286)">Validasi identitas/halaman PDF (53.266 hlm.); tahan 4 selisih arus kas antar-PDF</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman', 'DejaVu Serif', serif; text-anchor: middle" x="162.066" y="175.324231" transform="rotate(-0 162.066 175.324231)">Basis Data Fakta Terstruktur (DuckDB)</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'Times New Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #1f2937" x="162.066" y="188.211807" transform="rotate(-0 162.066 188.211807)">Angka teraudit, status bukti/karantina, koordinat halaman</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman', 'DejaVu Serif', serif; text-anchor: middle" x="436.734" y="175.324231" transform="rotate(-0 436.734 175.324231)">Indeks Teks CALK Hibrida (Qdrant + BM25)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'Times New Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #1f2937" x="436.734" y="188.211807" transform="rotate(-0 436.734 188.211807)">Potongan catatan PDF bernomor fisik, vektor 384-dimensi &amp; leksikal</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman', 'DejaVu Serif', serif; text-anchor: middle" x="299.4" y="254.5884" transform="rotate(-0 299.4 254.5884)">1. Pertanyaan Pengguna &amp; Gerbang Privasi Masukan</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: 'Times New Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #1f2937" x="299.4" y="268.207512" transform="rotate(-0 299.4 268.207512)">Sensor PII lokal (NIK, NPWP, rekening, kontak, token), saring XSS/BiDi, tolak override</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman', 'DejaVu Serif', serif; text-anchor: middle" x="299.4" y="312.143137" transform="rotate(-0 299.4 312.143137)">2. Perencana Kueri &amp; Penentuan Konteks</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: 'Times New Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #1f2937" x="299.4" y="325.762249" transform="rotate(-0 299.4 325.762249)">Deteksi emiten/alias &amp; riwayat chat, resolusi periode (FY vs 3M YTD), hentikan dini OOD</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman', 'DejaVu Serif', serif; text-anchor: middle" x="162.066" y="382.220063" transform="rotate(-0 162.066 382.220063)">3a. Jalur Kalkulasi Deterministik &amp; Visual</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8px; font-family: 'Times New Roman', 'DejaVu Serif', serif; fill: #1f2937" transform="translate(91.850375 394.646718)">Hitung rasio 16 kelompok sektor; kunci pos</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman', 'DejaVu Serif', serif; fill: #1f2937" transform="translate(96.6335 403.520312)">karantina; pra-hitung posisi vs median &amp;</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman', 'DejaVu Serif', serif; fill: #1f2937" transform="translate(96.316 412.393906)">delta antarperiode (pp, %, x); rakit grafik</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman', 'DejaVu Serif', serif; text-anchor: middle" x="436.734" y="382.220063" transform="rotate(-0 436.734 382.220063)">3b. Jalur Retrieval CALK Adaptif</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8px; font-family: 'Times New Roman', 'DejaVu Serif', serif; fill: #1f2937" transform="translate(365.93275 394.654218)">Skor hibrida (BM25 0,80 + dense 0,20); cek</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman', 'DejaVu Serif', serif; fill: #1f2937" transform="translate(367.523375 403.527812)">kecukupan bukti; ekspansi maks. 1x / kueri</text>
+    <text style="font-size: 8px; font-family: 'Times New Roman', 'DejaVu Serif', serif; fill: #1f2937" transform="translate(372.408375 412.395781)">sektor; deduplikasi &amp; saring injeksi teks</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman', 'DejaVu Serif', serif; text-anchor: middle" x="299.4" y="457.202589" transform="rotate(-0 299.4 457.202589)">4. Pengemasan Bukti Terbatas &amp; Peringatan Basis Periode</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8px; font-family: 'Times New Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #1f2937" x="299.4" y="471.18747" transform="rotate(-0 299.4 471.18747)">Pisah kolom FY 12M vs 3M YTD, tandai absen Q1 2024, pagu konteks &lt;= 6.144 token</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman', 'DejaVu Serif', serif; text-anchor: middle" x="299.4" y="514.757326" transform="rotate(-0 299.4 514.757326)">5. Model Bahasa Qwen3-8B &amp; Verifikator Independen</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8px; font-family: 'Times New Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #1f2937" x="299.4" y="528.744082" transform="rotate(-0 299.4 528.744082)">Sintesis narasi (default analis) / opsi adapter QLoRA B5; uji angka, sitasi, &amp; anti-ekstrapolasi</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 9.5px; font-family: 'Times New Roman', 'DejaVu Serif', serif; text-anchor: middle" x="299.4" y="572.849958" transform="rotate(-0 299.4 572.849958)">6. Keluaran Antarmuka Web &amp; Panel Pembuktian PDF</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8px; font-family: 'Times New Roman', 'DejaVu Serif', serif; text-anchor: middle; fill: #1f2937" x="299.4" y="586.836713" transform="rotate(-0 299.4 586.836713)">Saring tag internal, tampilkan jawaban terstruktur, grafik sektoral, &amp; teks halaman PDF asli</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6ac9a82193">
+   <rect x="7.2" y="7.2" width="584.4" height="613.2"/>
+  </clipPath>
+ </defs>
+</svg>

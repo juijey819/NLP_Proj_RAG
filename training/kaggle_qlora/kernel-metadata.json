@@ -1,0 +1,15 @@
+{
+  "id": "ahnafsega/indofundamental-qwen3-8b-qlora-b5",
+  "title": "IndoFundamental Qwen3 8B QLoRA B5",
+  "code_file": "b5_qwen3_8b_qlora.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

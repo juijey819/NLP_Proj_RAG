@@ -1,0 +1,29 @@
+{
+  "n_annotated": 80,
+  "percent_agreement": 0.9625,
+  "cohen_kappa": 0.9204,
+  "n_disagreements": 3,
+  "disagreements": [
+    {
+      "query_id": "TS-E17",
+      "annotator_1_verdict": "ANSWERABLE",
+      "annotator_2_verdict": "NO_EVIDENCE",
+      "adjudicated_verdict": "ANSWERABLE",
+      "resolution_notes": "Disepakati ANSWERABLE dengan batas cakupan eksplisit: rincian komoditas tembaga USD 1,198 juta dan emas USD 1,465 juta tersedia pada AMMN-2024-Q4:p11,p21 meski bukan dua segmen operasi formal."
+    },
+    {
+      "query_id": "TS-E18",
+      "annotator_1_verdict": "ANSWERABLE",
+      "annotator_2_verdict": "NO_EVIDENCE",
+      "adjudicated_verdict": "ANSWERABLE",
+      "resolution_notes": "Disepakati ANSWERABLE bersyarat: memakai tabel analisis umur agregat piutang lain-lain di BUKA-2024-Q4:p77 sambil menegaskan transaksi daring tidak dipisah tersendiri."
+    },
+    {
+      "query_id": "TS-O08",
+      "annotator_1_verdict": "ANSWERABLE",
+      "annotator_2_verdict": "NO_EVIDENCE",
+      "adjudicated_verdict": "ANSWERABLE",
+      "resolution_notes": "Disepakati ANSWERABLE dengan keterangan cakupan: angka beban sewa tingkat grup pada MIDI-2024-Q4:p74,p85 dapat dikutip bila batasannya terhadap jaringan Alfamidi dinyatakan jelas."
+    }
+  ]
+}

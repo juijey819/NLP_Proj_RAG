@@ -1,0 +1,9 @@
+# Opsional: Dependensi tambahan untuk membangun ulang korpus PDF/Parquet mentah
+# dari sumber HuggingFace (Azzindani/IDX_Financial_Statements) lewat skrip di deliverable_data_idxfundamental/.
+# Tidak diperlukan untuk menjalankan aplikasi web, kalkulator, RAG, maupun suite evaluasi standar.
+pymupdf>=1.24,<2
+pyarrow>=17,<21
+pillow>=10,<12
+opencv-python-headless>=4.10,<5
+huggingface_hub>=0.26,<1
+datasets>=3.0,<5

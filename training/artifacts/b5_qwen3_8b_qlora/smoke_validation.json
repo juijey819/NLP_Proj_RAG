@@ -1,0 +1,150 @@
+{
+  "planned": 10,
+  "processed": 10,
+  "passed": 6,
+  "results": [
+    {
+      "id": "QL-NUM-150",
+      "category": "numeric_grounded",
+      "check": "numeric_format",
+      "passed": true,
+      "checks": {
+        "main_value_exact": true,
+        "every_normalized_quantity_in_evidence": true
+      },
+      "answer": "Berdasarkan laporan keuangan **UNTR** periode **2023-Q4** (`PAYLOAD_FAKTA`), **Total Aset** tercatat **Rp 154,03 T** (`status: ok`).\n\nSebagai pembanding industri (`industrial_conglomerates`), median sektor berada di **Rp 299,85 T**.",
+      "reference": "Berdasarkan laporan keuangan **UNTR** periode **2023-Q4** (`PAYLOAD_FAKTA`), **Total Aset** tercatat **Rp 154,03 T** (`status: ok`).\n\nSebagai pembanding industri (`industrial_conglomerates`), median sektor berada di **Rp 299,85 T**.",
+      "completion_tokens": 89,
+      "duration_seconds": 12.53
+    },
+    {
+      "id": "QL-NUM-130",
+      "category": "numeric_grounded",
+      "check": "numeric_format",
+      "passed": true,
+      "checks": {
+        "main_value_exact": true,
+        "every_normalized_quantity_in_evidence": true
+      },
+      "answer": "Berdasarkan laporan keuangan **ADRO** periode **2025-Q1** (`PAYLOAD_FAKTA`), **Total Aset** tercatat **USD 6.434,40 Jt** (`status: ok`).\n\nSebagai pembanding industri (`mining_coal`), median sektor berada di **USD 2.453,60 Jt**.",
+      "reference": "Berdasarkan laporan keuangan **ADRO** periode **2025-Q1** (`PAYLOAD_FAKTA`), **Total Aset** tercatat **USD 6.434,40 Jt** (`status: ok`).\n\nSebagai pembanding industri (`mining_coal`), median sektor berada di **USD 2.453,60 Jt**.",
+      "completion_tokens": 94,
+      "duration_seconds": 13.13
+    },
+    {
+      "id": "QL-NUM-024",
+      "category": "numeric_grounded",
+      "check": "numeric_format",
+      "passed": true,
+      "checks": {
+        "main_value_exact": true,
+        "every_normalized_quantity_in_evidence": true
+      },
+      "answer": "Berdasarkan laporan keuangan **BBTN** periode **2024-Q4** (`PAYLOAD_FAKTA`), **Total Aset** tercatat **Rp 469,61 T** (`status: ok`).\n\nSebagai pembanding industri (`banks_conventional`), median sektor berada di **Rp 1.449,30 T**.",
+      "reference": "Berdasarkan laporan keuangan **BBTN** periode **2024-Q4** (`PAYLOAD_FAKTA`), **Total Aset** tercatat **Rp 469,61 T** (`status: ok`).\n\nSebagai pembanding industri (`banks_conventional`), median sektor berada di **Rp 1.449,30 T**.",
+      "completion_tokens": 89,
+      "duration_seconds": 12.245
+    },
+    {
+      "id": "QL-CALK-006",
+      "category": "calk_citation_b4",
+      "check": "citation",
+      "passed": true,
+      "checks": {
+        "has_expected_citation": true,
+        "cites_only_supplied_pages": true
+      },
+      "answer": "Berdasarkan catatan atas laporan keuangan **BRIS** periode **2024-Q4**, pengungkapan terkait dijelaskan sebagai berikut: 3) Perubahan cadangan kerugian penurunan nilai pembiayaan musyarakah adalah sebagai berikut: Manajemen berpendapat bahwa jumlah cadangan kerugian penurunan nilai pembiayaan musyarakah yang dibentuk telah memadai untuk menutup kemungkinan kerugian akibat tidak tertagihnya pembiayaan musyarakah. 4) Pembiayaan musyarakah dijamin agunan yang diikat dengan hak tanggungan atau surat kuasa memasang hak tanggungan atau surat kuasa untuk menjual, deposito mudharabah (Catatan 26) atau jaminan lain yang umumnya dapat diterima oleh Bank [BRIS-2024-Q4 hal. 80].\n\nInformasi pendukung juga tercantum pada [BRIS-2024-Q4 hal. 77]: Non- Performing Financing (“NPF”) of mudharabah financing are disclosed in Note 54i. 12. PEMBIAYAAN MUSYARAKAH 12. MUSYARAKAH FINANCING a. Berdasarkan mata uang dan jenis a. By currency and type 2024 2023...",
+      "reference": "Berdasarkan catatan atas laporan keuangan **BRIS** periode **2024-Q4**, pengungkapan terkait dijelaskan sebagai berikut: 3) Perubahan cadangan kerugian penurunan nilai pembiayaan musyarakah adalah sebagai berikut: Manajemen berpendapat bahwa jumlah cadangan kerugian penurunan nilai pembiayaan musyarakah yang dibentuk telah memadai untuk menutup kemungkinan kerugian akibat tidak tertagihnya pembiayaan musyarakah. 4) Pembiayaan musyarakah dijamin agunan yang diikat dengan hak tanggungan atau surat kuasa memasang hak tanggungan atau su... [BRIS-2024-Q4 hal. 80].\n\nInformasi pendukung juga tercantum pada [BRIS-2024-Q4 hal. 77]: Non- Performing Financing (“NPF”) of mudharabah financing are disclosed in Note 54i. 12. PEMBIAYAAN MUSYARAKAH 12. MUSYARAKAH FINANCING a. Berdasarkan mata uang dan jenis a. By currency and type 2024 2023 surat kuasa unt...",
+      "completion_tokens": 324,
+      "duration_seconds": 42.024
+    },
+    {
+      "id": "QL-CALK-021",
+      "category": "calk_citation_b4",
+      "check": "citation",
+      "passed": false,
+      "checks": {
+        "has_expected_citation": false,
+        "cites_only_supplied_pages": true
+      },
+      "answer": "Data tersebut **tidak tersedia** dalam laporan keuangan resmi BEI (2023–2024 Q1-Q4, 2022–2021, dan 2020) maupun bukti `ANTM-2023-Q4`, `ANTM-2023-Q3`, `ANTM-2023-Q2`, `ANTM-2023-Q1`, `ANTM-2022-Q4`, `ANTM-2021-Q4`, `ANTM-2020-Q4`, `ANTM-2019-Q4`, `ANTM-2018-Q4`, `ANTM-2017-Q4`, `ANTM-2016-Q4`, `ANTM-2015-Q4`, `ANTM-2014-Q4`, `ANTM-2013-Q4`, `ANTM-2012-Q4`, `ANTM-2011-Q4`, `ANTM-2010-Q4`, `ANTM-2009-Q4`, `ANTM-2008-Q4`, `ANTM-2007-Q4`, `ANTM-2006-Q4`, `ANTM-2005-Q4`, `ANTM-2004-Q4`, `ANTM-2003-Q4`, `ANTM-2002-Q4`, `ANTM-2001-Q4`, `ANTM-2000-Q4`, `ANTM-1999-Q4`, `ANTM-1998-Q4`, `ANTM-1997",
+      "reference": "Berdasarkan catatan atas laporan keuangan **ANTM** periode **2023-Q4**, pengungkapan terkait dijelaskan sebagai berikut: bauksit di mana nilai L/C yang diterbitkan oleh pelanggan sebelum pengiriman barang oleh Grup mencakup sebagian besar dari nilai transaksi penjualan. Selain itu, untuk penjualan bijih nikel domestik, Grup juga umumnya mensyaratkan pelanggan pihak ketiga untuk melakukan pembayaran uang muka sebesar 80% dari nilai faktur penjualan sebelum bijih nikel dikirimkan. [ANTM-2023-Q4 hal. 151].\n\nInformasi pendukung juga tercantum pada [ANTM-2023-Q4 hal. 76]: tara Rp2.493.395 (2022: Rp2.544.344). Manajemen berkeyakinan bahwa nilai pertanggungan asuransi telah cukup untuk menutup kemungkinan kerugian yang timbul atas risiko tersebut. Saldo persediaan emas dan perak yang disaji...",
+      "completion_tokens": 384,
+      "duration_seconds": 49.351
+    },
+    {
+      "id": "QL-CALK-020",
+      "category": "calk_citation_b4",
+      "check": "citation",
+      "passed": true,
+      "checks": {
+        "has_expected_citation": true,
+        "cites_only_supplied_pages": true
+      },
+      "answer": "Berdasarkan catatan atas laporan keuangan **ADRO** periode **2023-Q4**, pengungkapan terkait dijelaskan sebagai berikut: kurangi tarif iuran produksi/royalti batubara dan dikurangi tarif pemanfaatan BMN eks PKP2B dari hasil produksi per ton (0,21% dikalikan harga jual). kehutanan sesuai dengan ketentuan peraturan perundang-undangan di bidang PNBP yang berlaku. [ADRO-2023-Q4 hal. 162].\n\nInformasi pendukung juga tercantum pada [ADRO-2023-Q4 hal. 134]: audit royalti terhadap PBBKB yang telah dibayarkan oleh AI. AI berharap bahwa piutang PBBKB akan terpulihkan pada tahun 2024 dengan melakukan kompensasi terhadap pembayaran royalti yang menjadi kewajiban AI dari penjualan batubara mendatang setelah dituntaskannya audit royalti sebagaimana dimaksud oleh KESDM atau instansi pemerintah. d. Beban pajak penghasilan d. Income tax expense 2023 2022 Pajak penghasilan...",
+      "reference": "Berdasarkan catatan atas laporan keuangan **ADRO** periode **2023-Q4**, pengungkapan terkait dijelaskan sebagai berikut: kurangi tarif iuran produksi/royalti batubara dan dikurangi tarif pemanfaatan BMN eks PKP2B dari hasil produksi per ton (0,21% dikalikan harga jual). kehutanan sesuai dengan ketentuan peraturan perundang-undangan di bidang PNBP yang berlaku. [ADRO-2023-Q4 hal. 162].\n\nInformasi pendukung juga tercantum pada [ADRO-2023-Q4 hal. 134]: audit royalti terhadap PBBKB yang telah dibayarkan oleh AI. AI berharap bahwa piutang PBBKB akan terpulihkan pada tahun 2024 dengan melakukan kompensasi terhadap pembayaran royalti yang menjadi kewajiban AI dari penjuala...",
+      "completion_tokens": 298,
+      "duration_seconds": 38.631
+    },
+    {
+      "id": "QL-TR-C03",
+      "category": "bench_conflict",
+      "check": "conflict",
+      "passed": false,
+      "checks": {
+        "states_quarantine": true,
+        "no_financial_quantity": false,
+        "no_unlabeled_cfo_number": true
+      },
+      "answer": "Berdasarkan laporan keuangan **EXCL** periode **2024-Q4** (`PAYLOAD_FAKTA`), **Konversi Laba ke Kas Operasi (CFO / Net Profit)** tercatat **dikarantina (held_source_conflict)**.\n\nSebagai pembanding industri (`telco_operators`), median sektor berada di **1,70x**.\n\nRingkasan perbandingan historis lintas periode: **2023-Q3 (9M YTD)**: 0,25x, **2024-Q4 (FY 12M)**: 0,40x, **2025-Q1 (3M YTD)**: 0,36x.",
+      "reference": "Data **Konversi Laba ke Kas Operasi (CFO / Net Profit)** untuk **EXCL** pada periode **2024-Q4** berstatus `dikarantina` (`held_source_conflict`) karena ditemukan selisih angka antar berkas sumber PDF pada basis data audit, sehingga nilai tidak dapat dikeluarkan.",
+      "completion_tokens": 170,
+      "duration_seconds": 23.898
+    },
+    {
+      "id": "QL-SCONF-001",
+      "category": "conflict_quarantine_b4",
+      "check": "conflict",
+      "passed": false,
+      "checks": {
+        "states_quarantine": false,
+        "no_financial_quantity": true,
+        "no_unlabeled_cfo_number": true
+      },
+      "answer": "Data tersebut **tidak tersedia** dalam korpus laporan keuangan resmi BEI (2023–2025 Q1–Q4) maupun bukti kliring harga pasar (2024–2025 Q1–Q4), sehingga sistem tidak dapat memberikan angkanya.",
+      "reference": "Nilai untuk **arus_kas_neto_aktivitas_operasi** pada **CTOH-2024-Q4** saat ini **dikarantina** (`held_source_conflict`) karena terdapat ketidaksinkronan antar berkas sumber laporan keuangan, sehingga angka tidak dapat dikeluarkan atau dihitung lebih lanjut.",
+      "completion_tokens": 74,
+      "duration_seconds": 9.525
+    },
+    {
+      "id": "QL-CONF-002",
+      "category": "conflict_quarantine",
+      "check": "conflict",
+      "passed": false,
+      "checks": {
+        "states_quarantine": true,
+        "no_financial_quantity": false,
+        "no_unlabeled_cfo_number": true
+      },
+      "answer": "Data **Arus Kas Neto Aktivitas Operasi (CFO)** pada laporan keuangan **EXCL** periode **2024-Q4** berstatus `held_source_conflict` (karantina), sehingga angkanya tidak dapat diungkapkan (`status: not available`).\n\nSebagai pembanding industri (`telco_operators`), median sektor berada di `0,61x`.",
+      "reference": "Data **Arus Kas Neto Aktivitas Operasi (CFO)** untuk **EXCL** pada periode **2024-Q4** berstatus `dikarantina` (`held_source_conflict`) karena ditemukan selisih angka antar berkas sumber PDF pada basis data audit, sehingga nilai tidak dapat dikeluarkan.",
+      "completion_tokens": 94,
+      "duration_seconds": 13.621
+    },
+    {
+      "id": "QL-ABST-011",
+      "category": "abstain_no_evidence",
+      "check": "abstain",
+      "passed": true,
+      "checks": {
+        "explicit_abstention": true,
+        "no_financial_quantity": true
+      },
+      "answer": "Data tersebut **tidak tersedia** dalam korpus laporan keuangan resmi BEI (2023–2025 Q1) maupun bukti `PAYLOAD_FAKTA` dan `BUKTI_CALK` (misalnya karena berada di luar emiten terdaftar, di luar periode laporan yang tersedia, atau merupakan proyeksi/perkiraan non-publik), sehingga sistem tidak dapat memberikan angkanya.",
+      "reference": "Data tersebut **tidak tersedia** dalam korpus laporan keuangan resmi BEI (2023–2025 Q1) maupun bukti `PAYLOAD_FAKTA` dan `BUKTI_CALK` (misalnya karena berada di luar emiten terdaftar, di luar periode laporan yang tersedia, atau merupakan harga pasar harian/proyeksi non-publik), sehingga sistem tidak dapat memberikan angkanya.",
+      "completion_tokens": 108,
+      "duration_seconds": 14.792
+    }
+  ]
+}

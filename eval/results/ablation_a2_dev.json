@@ -1,0 +1,53 @@
+{
+  "ablation": "A2_retrieval_variants",
+  "split": "dev",
+  "timestamp_utc": "2026-12-20T11:50:07.034965+00:00",
+  "qrels_sha256": "c8079b6e00efc82b751b9b439705dfd26b2563981cd4f4913e2afe84d72bb8e6",
+  "variants": {
+    "dense_only": {
+      "recall_at_5": 0.037,
+      "recall_at_10": 0.037,
+      "ndcg_at_10": 0.0348,
+      "mrr_at_10": 0.0278,
+      "n_retrieval_queries": 9,
+      "mean_latency_ms": 40.0,
+      "p95_latency_ms": 75.2
+    },
+    "bm25_only": {
+      "recall_at_5": 0.537,
+      "recall_at_10": 0.6481,
+      "ndcg_at_10": 0.5118,
+      "mrr_at_10": 0.7103,
+      "n_retrieval_queries": 9,
+      "mean_latency_ms": 10.3,
+      "p95_latency_ms": 16.0
+    },
+    "hybrid_rrf_equal": {
+      "recall_at_5": 0.3889,
+      "recall_at_10": 0.6667,
+      "ndcg_at_10": 0.3984,
+      "mrr_at_10": 0.4519,
+      "n_retrieval_queries": 9,
+      "mean_latency_ms": 27.8,
+      "p95_latency_ms": 46.6
+    },
+    "hybrid_weighted": {
+      "recall_at_5": 0.537,
+      "recall_at_10": 0.6481,
+      "ndcg_at_10": 0.5006,
+      "mrr_at_10": 0.6528,
+      "n_retrieval_queries": 9,
+      "mean_latency_ms": 55.6,
+      "p95_latency_ms": 72.2
+    },
+    "hybrid_rerank": {
+      "recall_at_5": 0.537,
+      "recall_at_10": 0.6111,
+      "ndcg_at_10": 0.4774,
+      "mrr_at_10": 0.6204,
+      "n_retrieval_queries": 9,
+      "mean_latency_ms": 3382.0,
+      "p95_latency_ms": 3858.6
+    }
+  }
+}

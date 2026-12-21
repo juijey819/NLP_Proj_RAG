@@ -1,0 +1,3162 @@
+[
+  {
+    "case_set": "awal",
+    "ticker": "BBCA",
+    "question": "Bagaimana BCA menentukan stage 1, stage 2, dan stage 3 untuk penurunan nilai aset keuangan?",
+    "expected_pages": [
+      47,
+      48
+    ],
+    "required_anchor": "stage 2|peningkatan risiko kredit yang signifikan|significant increase in credit risk",
+    "first_relevant_rank": 4,
+    "runtime_ms": 961.12,
+    "hits": [
+      {
+        "chunk_id": "4603839d-0602-5ded-8850-9900ebbe1433",
+        "filing_id": "BBCA-2025-Q1",
+        "lane": "id",
+        "score": 0.167832,
+        "text": "permodelan parameter risiko seperti PD (Probability of Default), LGD (Loss Given Default) dan EAD (Exposure at Default) yang digunakan sebagai komponen perhitungan kerugian kredit ekspektasian. PSAK 109 mensyaratkan entitas untuk mengelompokkan aset keuangan ke dalam tiga tahapan penurunan nilai (stage 1, stage 2 dan stage 3) dengan menentukan apakah terjadi peningkatan risiko kredit yang signifikan.",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\BBCA\\2025\\Q1\\BBCA_2025_Q1_Lapkeu BCA Mar25.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=162",
+          "page_pdf": 162,
+          "sha256": "e2d5698498f88a154bc883076030e69087037ed4ecdeda211713e383d3757bec",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                79.92,
+                376.68,
+                311.0,
+                438.8
+              ],
+              "end": 212,
+              "block_id": "BBCA-2025-Q1:p0162:b011",
+              "start": 19
+            },
+            {
+              "bbox_pt": [
+                79.92,
+                458.04,
+                311.0,
+                520.16
+              ],
+              "end": 209,
+              "block_id": "BBCA-2025-Q1:p0162:b014",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "510dd829-d1bb-593b-b559-0912fa718581",
+        "filing_id": "BBCA-2025-Q1",
+        "lane": "en",
+        "score": 0.148352,
+        "text": "The following table presents the financial assets classified into stage 1, stage 2 and stage 3:",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\BBCA\\2025\\Q1\\BBCA_2025_Q1_Lapkeu BCA Mar25.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=160",
+          "page_pdf": 160,
+          "sha256": "e2d5698498f88a154bc883076030e69087037ed4ecdeda211713e383d3757bec",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                329.04,
+                140.35,
+                561.8,
+                166.4
+              ],
+              "end": 95,
+              "block_id": "BBCA-2025-Q1:p0160:b008",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "45668b9e-975a-543f-8e8d-cbfc611234ba",
+        "filing_id": "BBCA-2025-Q1",
+        "lane": "id",
+        "score": 0.1,
+        "text": "puluh) tahun. Aset tetap lainnya disusutkan berdasarkan taksiran masa manfaat ekonomis aset yang berkisar antara 2 (dua) sampai dengan 8 (delapan) tahun dengan menggunakan metode saldo menurun ganda (double-declining balance method) bagi Bank dan PT BCA Finance, dan metode garis lurus (straight-line method) untuk Entitas Anak lainnya. Pengaruh perbedaan metode penyusutan tersebut tidak material terhadap laporan keuangan konsolidasian.",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\BBCA\\2025\\Q1\\BBCA_2025_Q1_Lapkeu BCA Mar25.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=57",
+          "page_pdf": 57,
+          "sha256": "e2d5698498f88a154bc883076030e69087037ed4ecdeda211713e383d3757bec",
+          "source_spans": [
+            {
+              "end": 579,
+              "bbox_pt": [
+                79.92,
+                279.72,
+                310.76,
+                454.4
+              ],
+              "block_id": "BBCA-2025-Q1:p0057:b010",
+              "start": 141
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "3283d978-8c28-5313-88a2-36744ae51d38",
+        "filing_id": "BBCA-2025-Q1",
+        "lane": "id",
+        "score": 0.091057,
+        "text": "yang memiliki bukti objektif penurunan nilai pada tanggal pelaporan. Untuk aset ini, berisi debitur yang telah default. Faktor utama dalam menentukan apakah aset keuangan memerlukan ECL 12 bulan (stage 1) atau ECL lifetime (stage 2) disebut dengan kriteria peningkatan signifikan dalam risiko kredit (Significant Increase on Credit Risk/\"SICR\"). Penentuan kriteria SICR",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\BBCA\\2025\\Q1\\BBCA_2025_Q1_Lapkeu BCA Mar25.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=47",
+          "page_pdf": 47,
+          "sha256": "e2d5698498f88a154bc883076030e69087037ed4ecdeda211713e383d3757bec",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                79.92,
+                658.68,
+                315.55,
+                709.76
+              ],
+              "end": 151,
+              "block_id": "BBCA-2025-Q1:p0047:b020",
+              "start": 32
+            },
+            {
+              "bbox_pt": [
+                79.92,
+                710.76,
+                315.55,
+                783.45
+              ],
+              "end": 249,
+              "block_id": "BBCA-2025-Q1:p0047:b022",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "d9e0a104-8224-5bd1-a507-4458280f1e46",
+        "filing_id": "BBCA-2025-Q1",
+        "lane": "id",
+        "score": 0.072258,
+        "text": "Pendapatan bunga dari aset keuangan diukur pada biaya perolehan diamortisasi dicatat dalam laporan laba rugi dan penghasilan komprehensif lain konsolidasian diakui sebagai “Pendapatan bunga”. Ketika penurunan nilai terjadi, kerugian penurunan nilai diakui sebagai pengurang dari nilai tercatat investasi dan diakui di dalam laporan keuangan konsolidasian sebagai “Cadangan kerugian penurunan nilai atas aset keuangan”.",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\BBCA\\2025\\Q1\\BBCA_2025_Q1_Lapkeu BCA Mar25.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=38",
+          "page_pdf": 38,
+          "sha256": "e2d5698498f88a154bc883076030e69087037ed4ecdeda211713e383d3757bec",
+          "source_spans": [
+            {
+              "end": 418,
+              "bbox_pt": [
+                79.92,
+                485.4,
+                315.56,
+                603.68
+              ],
+              "block_id": "BBCA-2025-Q1:p0038:b015",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      }
+    ]
+  },
+  {
+    "case_set": "awal",
+    "ticker": "BBCA",
+    "question": "Kapan program pembelian kembali saham BCA yang diumumkan 25 Maret 2025 dimulai dan berakhir?",
+    "expected_pages": [
+      21
+    ],
+    "required_anchor": "26 (?:maret|march) 2025|24 (?:juni|june) 2025",
+    "first_relevant_rank": null,
+    "runtime_ms": 60.08,
+    "hits": [
+      {
+        "chunk_id": "ef3a34ea-61b3-5043-a805-045bac1a0d75",
+        "filing_id": "BBCA-2025-Q1",
+        "lane": "id",
+        "score": 0.126623,
+        "text": "Rincian investasi dalam saham yang dimiliki Grup pada tanggal 31 Maret 2025 dan 31 Desember 2024 adalah sebagai berikut:",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\BBCA\\2025\\Q1\\BBCA_2025_Q1_Lapkeu BCA Mar25.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=95",
+          "page_pdf": 95,
+          "sha256": "e2d5698498f88a154bc883076030e69087037ed4ecdeda211713e383d3757bec",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                79.92,
+                420.84,
+                309.56,
+                460.64
+              ],
+              "end": 120,
+              "block_id": "BBCA-2025-Q1:p0095:b037",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "16ae6b5d-354a-5eda-806d-ebe095a12e09",
+        "filing_id": "BBCA-2025-Q1",
+        "lane": "id",
+        "score": 0.12406,
+        "text": "yang dibeli dengan janji dijual kembali pada tanggal 31 Maret 2025 dan 31 Desember 2024 adalah dalam mata uang Rupiah. Pada tanggal 31 Maret 2025 dan 31 Desember 2024, Grup tidak memiliki saldo efek-efek yang dibeli dengan janji dijual kembali ke pihak berelasi. Rata-rata tingkat suku bunga efektif (yield) setahun efek- efek yang dibeli dengan janji dijual kembali pada periode tiga bulan yang berakhir 31 Maret 2025 dan tahun yang berakhir 31 Desember 2024 masing-",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\BBCA\\2025\\Q1\\BBCA_2025_Q1_Lapkeu BCA Mar25.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=83",
+          "page_pdf": 83,
+          "sha256": "e2d5698498f88a154bc883076030e69087037ed4ecdeda211713e383d3757bec",
+          "source_spans": [
+            {
+              "end": 134,
+              "bbox_pt": [
+                79.92,
+                344.52,
+                309.56,
+                384.32
+              ],
+              "block_id": "BBCA-2025-Q1:p0083:b020",
+              "start": 16
+            },
+            {
+              "end": 143,
+              "bbox_pt": [
+                79.92,
+                385.32,
+                309.55,
+                424.88
+              ],
+              "block_id": "BBCA-2025-Q1:p0083:b022",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                79.92,
+                426.12,
+                309.56,
+                488.24
+              ],
+              "end": 204,
+              "block_id": "BBCA-2025-Q1:p0083:b024",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "6e1ebe46-7692-58a2-a8e9-97ce099dd30c",
+        "filing_id": "BBCA-2025-Q1",
+        "lane": "mixed",
+        "score": 0.11396,
+        "text": "Modal saham Bank masing-masing pada tanggal 31 Maret 2025 dan 31 Desember 2024 adalah sebagai berikut: The composition of the Bank’s share capital as of 31 March 2025 and 31 December 2024 were as follows: Komposisi pemegang saham pada tanggal 31 Maret 2025 dan 31 Desember 2024 adalah sebagai berikut: The composition of shareholders as of 31 March 2025 and 31 December 2024 were as follows:",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\BBCA\\2025\\Q1\\BBCA_2025_Q1_Lapkeu BCA Mar25.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=128",
+          "page_pdf": 128,
+          "sha256": "e2d5698498f88a154bc883076030e69087037ed4ecdeda211713e383d3757bec",
+          "source_spans": [
+            {
+              "end": 204,
+              "bbox_pt": [
+                79.92,
+                137.16,
+                561.84,
+                164.48
+              ],
+              "block_id": "BBCA-2025-Q1:p0128:b007",
+              "start": 0
+            },
+            {
+              "end": 186,
+              "bbox_pt": [
+                79.92,
+                344.04,
+                561.91,
+                371.36
+              ],
+              "block_id": "BBCA-2025-Q1:p0128:b032",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "e51d7ae0-866d-509e-8585-e88cf47f2e99",
+        "filing_id": "BBCA-2025-Q1",
+        "lane": "id",
+        "score": 0.1,
+        "text": "Susunan pengurus Bank pada tanggal 31 Maret 2025 dan 31 Desember 2024 adalah sebagai berikut: Susunan pengurus Bank pada tanggal 31 Maret 2025 dan 31 Desember 2024 tercantum pada Akta Pernyataan Keputusan Rapat PT Bank Central Asia Tbk No. 33 tanggal 10 Mei 2022 yang dibuat di hadapan Christina Dwi Utami, S.H., M.Hum., M.Kn., Notaris di Kota Administrasi Jakarta Barat, yang pemberitahuan perubahan datanya telah",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\BBCA\\2025\\Q1\\BBCA_2025_Q1_Lapkeu BCA Mar25.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=28",
+          "page_pdf": 28,
+          "sha256": "e2d5698498f88a154bc883076030e69087037ed4ecdeda211713e383d3757bec",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                79.92,
+                137.88,
+                308.11,
+                177.68
+              ],
+              "end": 93,
+              "block_id": "BBCA-2025-Q1:p0028:b007",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                79.92,
+                472.2,
+                308.12,
+                613.04
+              ],
+              "end": 320,
+              "block_id": "BBCA-2025-Q1:p0028:b031",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "d70b7185-a555-5ca3-87f2-c7e5a85c482f",
+        "filing_id": "BBCA-2025-Q1",
+        "lane": "mixed",
+        "score": 0.1,
+        "text": "Bank juga telah menyampaikan keterbukaan informasi kepada Otoritas Jasa Keuangan (OJK) tanggal 25 Maret 2025 sehubungan dengan rencana pembelian kembali saham yang telah dikeluarkan dan tercatat di BEI sebanyak-banyaknya sebesar Rp1.000.000.000.000,- (satu triliun Rupiah), yang sudah termasuk biaya perantara pedagang efek dan biaya lain yang berkaitan dengan buyback. Sesuai dengan POJK 13/2023, jumlah saham yang akan dilakukan buyback tidak akan melebihi 20% (dua puluh persen",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\BBCA\\2025\\Q1\\BBCA_2025_Q1_Lapkeu BCA Mar25.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=20",
+          "page_pdf": 20,
+          "sha256": "e2d5698498f88a154bc883076030e69087037ed4ecdeda211713e383d3757bec",
+          "source_spans": [
+            {
+              "end": 480,
+              "bbox_pt": [
+                79.92,
+                646.44,
+                357.27,
+                786.57
+              ],
+              "block_id": "BBCA-2025-Q1:p0020:b012",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      }
+    ]
+  },
+  {
+    "case_set": "awal",
+    "ticker": "BBCA",
+    "question": "Apa tanggung jawab ALCO dalam mengelola risiko likuiditas dan pendanaan BCA?",
+    "expected_pages": [
+      153
+    ],
+    "required_anchor": "alco",
+    "first_relevant_rank": 1,
+    "runtime_ms": 53.13,
+    "hits": [
+      {
+        "chunk_id": "cde4e8e9-29af-5251-b3b3-ae88d4d1f978",
+        "filing_id": "BBCA-2025-Q1",
+        "lane": "id",
+        "score": 0.2,
+        "text": "Indonesia (\"PBI\"), Peraturan Otoritas Jasa Keuangan (\"POJK\"), dan peraturan-peraturan lain yang berlaku. ALCO bertanggung jawab untuk mengevaluasi, mengusulkan, dan menetapkan strategi pendanaan dan investasi Bank. Ruang lingkup ALCO adalah mengelola risiko likuiditas, risiko tingkat suku bunga, dan risiko nilai tukar valuta asing; meminimalkan biaya pendanaan serta mempertahankan likuiditas pada saat yang bersamaan; dan mengoptimalkan peroleh",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\BBCA\\2025\\Q1\\BBCA_2025_Q1_Lapkeu BCA Mar25.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=153",
+          "page_pdf": 153,
+          "sha256": "e2d5698498f88a154bc883076030e69087037ed4ecdeda211713e383d3757bec",
+          "source_spans": [
+            {
+              "end": 282,
+              "bbox_pt": [
+                79.92,
+                387.96,
+                310.75,
+                461.36
+              ],
+              "block_id": "BBCA-2025-Q1:p0153:b012",
+              "start": 178
+            },
+            {
+              "bbox_pt": [
+                79.92,
+                480.6,
+                310.77,
+                598.88
+              ],
+              "end": 342,
+              "block_id": "BBCA-2025-Q1:p0153:b015",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "a962ccfa-00d6-5738-bfaa-aad532de0c65",
+        "filing_id": "BBCA-2025-Q1",
+        "lane": "id",
+        "score": 0.174242,
+        "text": "Rupiah, dan faktor makro ekonomi lainnya. Risiko likuiditas, nilai tukar valuta asing, dan tingkat suku bunga dikaji oleh Risk Management Division dan dilaporkan kepada ALCO. ALCO kemudian menentukan strategi penetapan tingkat bunga simpanan dan kredit berdasarkan kondisi dan persaingan di pasar. Organisasi perkreditan terus disempurnakan dengan penekanan kepada penerapan prinsip \"empat mata\" (\"four eyes principle\") dimana keputusan kredit diambil berdasarkan pertimbangan dari 2 (dua) sisi,",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\BBCA\\2025\\Q1\\BBCA_2025_Q1_Lapkeu BCA Mar25.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=154",
+          "page_pdf": 154,
+          "sha256": "e2d5698498f88a154bc883076030e69087037ed4ecdeda211713e383d3757bec",
+          "source_spans": [
+            {
+              "end": 532,
+              "bbox_pt": [
+                79.92,
+                295.32,
+                310.76,
+                424.88
+              ],
+              "block_id": "BBCA-2025-Q1:p0154:b008",
+              "start": 235
+            },
+            {
+              "bbox_pt": [
+                79.92,
+                444.12,
+                310.76,
+                517.52
+              ],
+              "end": 197,
+              "block_id": "BBCA-2025-Q1:p0154:b011",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "fb1057a8-59a3-579a-97c4-ca67c30f6669",
+        "filing_id": "BBCA-2025-Q1",
+        "lane": "id",
+        "score": 0.146465,
+        "text": "erasi keuangan wajib menerapkan manajemen risiko terintegrasi secara komprehensif dan efektif. Dalam hal ini Bank sebagai Entitas Utama wajib mengintegrasikan penerapan manajemen risiko pada konglomerasi keuangan. Mengacu pada konsep penerapan manajemen risiko terintegrasi, pelaksanaan tugas dan tanggung jawab manajemen risiko terintegrasi merupakan salah satu fungsi dari Risk Management Division . Dalam melaksanakan tugasnya, Risk Management Division berkoordinasi dengan satuan kerja yang melaksanakan fungsi Manajemen Risiko pada masing-masing",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\BBCA\\2025\\Q1\\BBCA_2025_Q1_Lapkeu BCA Mar25.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=181",
+          "page_pdf": 181,
+          "sha256": "e2d5698498f88a154bc883076030e69087037ed4ecdeda211713e383d3757bec",
+          "source_spans": [
+            {
+              "end": 392,
+              "bbox_pt": [
+                79.92,
+                183.0,
+                311.0,
+                301.28
+              ],
+              "block_id": "BBCA-2025-Q1:p0181:b008",
+              "start": 179
+            },
+            {
+              "bbox_pt": [
+                79.92,
+                313.56,
+                311.0,
+                443.12
+              ],
+              "end": 336,
+              "block_id": "BBCA-2025-Q1:p0181:b010",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "0c82e8ea-8caf-5a07-9095-e0303ae8a95f",
+        "filing_id": "BBCA-2025-Q1",
+        "lane": "id",
+        "score": 0.138095,
+        "text": "besar dan industri spesifik; dan • melakukan koordinasi dengan ALCO, khususnya yang berhubungan dengan sumber pendanaan kredit. Bank telah mengembangkan sistem pemeringkat risiko debitur yang lebih dikenal dengan Internal Credit Risk Rating/Scoring System. Internal Credit Risk Rating/Scoring System terdiri dari 11 (sebelas) kategori peringkat risiko mulai dari RR1 sampai dengan RR10, dan yang paling buruk (Loss). Bank juga menerapkan sistem pemeringkat risiko",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\BBCA\\2025\\Q1\\BBCA_2025_Q1_Lapkeu BCA Mar25.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=155",
+          "page_pdf": 155,
+          "sha256": "e2d5698498f88a154bc883076030e69087037ed4ecdeda211713e383d3757bec",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                79.92,
+                272.35,
+                311.0,
+                332.24
+              ],
+              "end": 188,
+              "block_id": "BBCA-2025-Q1:p0155:b012",
+              "start": 156
+            },
+            {
+              "bbox_pt": [
+                79.92,
+                330.19,
+                310.99,
+                367.52
+              ],
+              "end": 94,
+              "block_id": "BBCA-2025-Q1:p0155:b014",
+              "start": 0
+            },
+            {
+              "end": 335,
+              "bbox_pt": [
+                79.92,
+                368.52,
+                310.76,
+                554.24
+              ],
+              "block_id": "BBCA-2025-Q1:p0155:b016",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "ccfea08a-5d98-5043-bc9c-69aa53878a75",
+        "filing_id": "BBCA-2025-Q1",
+        "lane": "id",
+        "score": 0.135747,
+        "text": "asosiasi keuangan maupun working group yang berlaku, untuk dapat memberikan harga yang akurat serta memitigasi risiko yang timbul akibat adanya risiko suku bunga. Bank memiliki Kebijakan Manajemen Risiko Operasional, yang merupakan pedoman dasar dalam penerapan manajemen risiko operasional pada seluruh unit kerja bank secara umum. Untuk mengelola risiko operasional yang timbul dari penggunaan teknologi informasi, Bank memiliki Kebijakan Dasar Manajemen Risiko Penggunaan Teknologi Informasi, Kebijakan Penyelenggara Teknologi Informasi, dan Kebijakan Pengamanan Informasi, dan Kebijakan Manajemen Risiko Ke",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\BBCA\\2025\\Q1\\BBCA_2025_Q1_Lapkeu BCA Mar25.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=176",
+          "page_pdf": 176,
+          "sha256": "e2d5698498f88a154bc883076030e69087037ed4ecdeda211713e383d3757bec",
+          "source_spans": [
+            {
+              "end": 651,
+              "bbox_pt": [
+                79.92,
+                212.28,
+                311.0,
+                398.24
+              ],
+              "block_id": "BBCA-2025-Q1:p0176:b010",
+              "start": 489
+            },
+            {
+              "bbox_pt": [
+                79.92,
+                414.84,
+                310.99,
+                578.24
+              ],
+              "end": 447,
+              "block_id": "BBCA-2025-Q1:p0176:b013",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      }
+    ]
+  },
+  {
+    "case_set": "awal",
+    "ticker": "BBCA",
+    "question": "How are financial assets at amortised cost initially and subsequently measured?",
+    "expected_pages": [
+      38,
+      39
+    ],
+    "required_anchor": "effective interest|suku bunga efektif",
+    "first_relevant_rank": 1,
+    "runtime_ms": 58.19,
+    "hits": [
+      {
+        "chunk_id": "193c882f-d139-518f-bdde-ef66429ae590",
+        "filing_id": "BBCA-2025-Q1",
+        "lane": "en",
+        "score": 0.147619,
+        "text": "on specified dates to cash flows that are solely payments of principal and interest on the principal amount outstanding. A financial asset is initially measured at amortised cost at fair value plus transaction costs and subsequently measured at amortised cost using effective interest rate less allowance for impairment losses. Interest income on financial assets measured at amortised cost is included in the consolidated statements of profit or loss and other comprehensive",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\BBCA\\2025\\Q1\\BBCA_2025_Q1_Lapkeu BCA Mar25.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=38",
+          "page_pdf": 38,
+          "sha256": "e2d5698498f88a154bc883076030e69087037ed4ecdeda211713e383d3757bec",
+          "source_spans": [
+            {
+              "end": 286,
+              "bbox_pt": [
+                324.24,
+                283.63,
+                560.12,
+                397.28
+              ],
+              "block_id": "BBCA-2025-Q1:p0038:b012",
+              "start": 166
+            },
+            {
+              "end": 206,
+              "bbox_pt": [
+                324.24,
+                402.19,
+                560.12,
+                461.84
+              ],
+              "block_id": "BBCA-2025-Q1:p0038:b014",
+              "start": 0
+            },
+            {
+              "end": 147,
+              "bbox_pt": [
+                324.24,
+                487.87,
+                560.13,
+                603.68
+              ],
+              "block_id": "BBCA-2025-Q1:p0038:b016",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "a120eb97-1d07-566a-8c63-d8498a7fcae0",
+        "filing_id": "BBCA-2025-Q1",
+        "lane": "en",
+        "score": 0.119048,
+        "text": "financial assets measured at amortised cost, while acceptance payables are classified as financial liabilities measured at amortised cost. Refer to Note 2g for the accounting policy of financial assets measured at amortised cost and financial liabilities measured at amortised cost.",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\BBCA\\2025\\Q1\\BBCA_2025_Q1_Lapkeu BCA Mar25.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=50",
+          "page_pdf": 50,
+          "sha256": "e2d5698498f88a154bc883076030e69087037ed4ecdeda211713e383d3757bec",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                324.24,
+                682.75,
+                559.88,
+                753.68
+              ],
+              "end": 323,
+              "block_id": "BBCA-2025-Q1:p0050:b026",
+              "start": 41
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "266acccd-dbde-59f5-8a84-d06686d60c58",
+        "filing_id": "BBCA-2025-Q1",
+        "lane": "en",
+        "score": 0.105556,
+        "text": "Indonesia, Sukuk, Corporate Bonds, Certificates of Bank Indonesia, mutual funds, medium term notes and shares. Investment securities are classified as financial assets measured at amortised cost and measured at fair value through other comprehensive income. Refer to Note 2g for the accounting policy for financial assets measured at amortised cost and at fair value through other comprehensive income.",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\BBCA\\2025\\Q1\\BBCA_2025_Q1_Lapkeu BCA Mar25.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=55",
+          "page_pdf": 55,
+          "sha256": "e2d5698498f88a154bc883076030e69087037ed4ecdeda211713e383d3757bec",
+          "source_spans": [
+            {
+              "end": 572,
+              "bbox_pt": [
+                329.04,
+                640.27,
+                559.89,
+                778.64
+              ],
+              "block_id": "BBCA-2025-Q1:p0055:b015",
+              "start": 170
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "d618f9a5-c8d1-54e4-8a89-314011d119bf",
+        "filing_id": "BBCA-2025-Q1",
+        "lane": "en",
+        "score": 0.10084,
+        "text": "tised cost. Refer to Note 2g for accounting policy for financial assets measured at amortised cost. Placements with Bank Indonesia and other banks are classified as financial assets measured at amortised cost, and measured at fair value through other comprehensive income. Refer to Note 2g for accounting policy for financial assets measured at amortised cost and measured at fair value through other comprehensive income.",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\BBCA\\2025\\Q1\\BBCA_2025_Q1_Lapkeu BCA Mar25.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=49",
+          "page_pdf": 49,
+          "sha256": "e2d5698498f88a154bc883076030e69087037ed4ecdeda211713e383d3757bec",
+          "source_spans": [
+            {
+              "end": 385,
+              "bbox_pt": [
+                324.24,
+                526.75,
+                559.9,
+                620.24
+              ],
+              "block_id": "BBCA-2025-Q1:p0049:b015",
+              "start": 286
+            },
+            {
+              "end": 322,
+              "bbox_pt": [
+                324.24,
+                658.75,
+                559.88,
+                740.96
+              ],
+              "block_id": "BBCA-2025-Q1:p0049:b018",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "870c1e1b-e22e-59c3-a602-de693e8c031d",
+        "filing_id": "BBCA-2025-Q1",
+        "lane": "en",
+        "score": 0.091071,
+        "text": "financial assets meet the description of assets measured at fair value through profit or loss as set out in Note 2g; • In classifying financial assets as “measured at amortised cost”, the Group has determined that the financial assets meet the description of assets measured at amortised cost as set out in Note 2g; • In classifying investment in sukuk as “measured at cost” and “measured at fair value through other",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\BBCA\\2025\\Q1\\BBCA_2025_Q1_Lapkeu BCA Mar25.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=73",
+          "page_pdf": 73,
+          "sha256": "e2d5698498f88a154bc883076030e69087037ed4ecdeda211713e383d3757bec",
+          "source_spans": [
+            {
+              "end": 236,
+              "bbox_pt": [
+                328.8,
+                425.23,
+                560.12,
+                496.16
+              ],
+              "block_id": "BBCA-2025-Q1:p0073:b019",
+              "start": 120
+            },
+            {
+              "end": 198,
+              "bbox_pt": [
+                328.8,
+                510.91,
+                560.12,
+                570.56
+              ],
+              "block_id": "BBCA-2025-Q1:p0073:b021",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                328.8,
+                596.35,
+                560.13,
+                667.52
+              ],
+              "end": 100,
+              "block_id": "BBCA-2025-Q1:p0073:b023",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      }
+    ]
+  },
+  {
+    "case_set": "awal",
+    "ticker": "KLBF",
+    "question": "Dalam pengukuran biaya persediaan Kalbe, kapan metode biaya rata-rata dan FIFO dipakai?",
+    "expected_pages": [
+      33
+    ],
+    "required_anchor": "fifo|rata-rata bergerak",
+    "first_relevant_rank": 1,
+    "runtime_ms": 59.29,
+    "hits": [
+      {
+        "chunk_id": "6c5c495b-5b5e-5c46-b201-6ee62ebda479",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.2,
+        "text": "ii) Barang jadi dan persediaan dalam proses: biaya bahan baku dan tenaga kerja langsung dan bagian proporsional dari beban overhead berdasarkan kapasitas operasi normal namun tidak termasuk biaya pinjaman Biaya perolehan persediaan ditentukan dengan menggunakan metode rata-rata bergerak atau metode rata-rata tertimbang, kecuali untuk biaya perolehan persediaan pada EPMT, RTU, TSJ dan KI ditentukan dengan menerapkan metode masuk pertama, keluar pertama (FIFO). Perbedaan metode pengukur",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=33",
+          "page_pdf": 33,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                339.04,
+                391.35,
+                779.18,
+                416.73
+              ],
+              "end": 186,
+              "block_id": "KLBF-2025-Q1:p0033:b022",
+              "start": 55
+            },
+            {
+              "end": 357,
+              "bbox_pt": [
+                328.58,
+                414.6,
+                779.28,
+                463.23
+              ],
+              "block_id": "KLBF-2025-Q1:p0033:b023",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "21407b8d-7cdc-5ef3-adcd-ba0b16cfd50c",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.160256,
+        "text": "dan Administrasi pada laporan laba rugi dan penghasilan komprehensif lain konsolidasian: i) Biaya jasa terdiri atas biaya jasa kini, biaya jasa lalu, keuntungan atau kerugian atas penyelesaian (curtailment) tidak rutin, dan ii) Beban atau penghasilan bunga neto. Laba per saham saham dasar dihitung dengan membagi laba tahun berjalan yang dapat diatribusikan kepada pemilik entitas induk dengan jumlah rata-rata tertimbang saham yang beredar pada tahun yang",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=35",
+          "page_pdf": 35,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                331.5,
+                219.11,
+                779.41,
+                256.11
+              ],
+              "end": 296,
+              "block_id": "KLBF-2025-Q1:p0035:b010",
+              "start": 34
+            },
+            {
+              "end": 194,
+              "bbox_pt": [
+                54.79,
+                256.24,
+                779.24,
+                281.61
+              ],
+              "block_id": "KLBF-2025-Q1:p0035:b012",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "4571a6cb-0d27-519b-bb83-51cbc17fb254",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.138889,
+        "text": "disesuaikan berdasarkan rata-rata kurs jual dan beli yang diterbitkan Bank Indonesia pada tanggal transaksi perbankan terakhir untuk periode yang bersangkutan. Laba atau rugi selisih kurs yang terjadi Aset hak guna diukur pada biaya perolehan, dikurangi akumulasi penyusutan dan penurunan nilai, serta disesuaikan dengan pengukuran kembali liabilitas sewa. Biaya perolehan aset hak guna mencakup jumlah liabilitas sewa yang diakui, biaya langsung awal yang terjadi, dan pembayaran sewa",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=37",
+          "page_pdf": 37,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "end": 200,
+              "bbox_pt": [
+                325.13,
+                28.61,
+                779.23,
+                53.99
+              ],
+              "block_id": "KLBF-2025-Q1:p0037:b001",
+              "start": 0
+            },
+            {
+              "end": 94,
+              "bbox_pt": [
+                344.06,
+                156.11,
+                779.17,
+                169.86
+              ],
+              "block_id": "KLBF-2025-Q1:p0037:b005",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                325.16,
+                167.74,
+                779.26,
+                193.11
+              ],
+              "end": 189,
+              "block_id": "KLBF-2025-Q1:p0037:b006",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "a1a2a671-4e42-5dae-b37e-244045e00790",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.100962,
+        "text": "). Penjabaran mata uang asing dalam mata uang asing dicatat ke dalam Rupiah berdasarkan kurs yang berlaku pada saat transaksi dilakukan. Pada akhir periode pelaporan, aset dan liabilitas moneter dalam mata uang asing disesuaikan berdasarkan rata-rata kurs jual dan beli yang diterbitkan Bank Indonesia pada tanggal transaksi perbankan terakhir untuk periode yang bersangkutan. Laba atau rugi selisih kurs yang terjadi dikreditkan atau dibebankan pada operasi tahun berjalan.",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=34",
+          "page_pdf": 34,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "end": 190,
+              "bbox_pt": [
+                329.29,
+                300.11,
+                779.42,
+                325.49
+              ],
+              "block_id": "KLBF-2025-Q1:p0034:b014",
+              "start": 188
+            },
+            {
+              "bbox_pt": [
+                54.79,
+                325.61,
+                779.08,
+                339.36
+              ],
+              "end": 122,
+              "block_id": "KLBF-2025-Q1:p0034:b016",
+              "start": 0
+            },
+            {
+              "end": 291,
+              "bbox_pt": [
+                325.13,
+                337.24,
+                779.23,
+                374.24
+              ],
+              "block_id": "KLBF-2025-Q1:p0034:b017",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                524.63,
+                372.12,
+                779.47,
+                385.87
+              ],
+              "end": 56,
+              "block_id": "KLBF-2025-Q1:p0034:b018",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "30bd60d1-33ca-5290-921c-a270fbda2050",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.085859,
+        "text": "31 March 2025 Pengungkapan Disclosure Pengungkapan catatan atas persediaan Manajemen Grup berpendapat bahwa penyisihan persediaan usang cukup untuk menutup kemungkinan kerugian karena persediaan usang. Persediaan telah diasuransikan terhadap risiko kerugian akibat kebakaran, kebanjiran dan risiko lainnya berdasarkan suatu paket polis tertentu kepada PT Asuransi Astra Buana, PT Asuransi Tri Pakarta, PT Malacca Trust Wuwungan Insurance",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=60",
+          "page_pdf": 60,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                43.5,
+                101.93,
+                964.46,
+                151.98
+              ],
+              "end": 248,
+              "block_id": "KLBF-2025-Q1:p0060:b003",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                335.81,
+                149.85,
+                779.2,
+                175.23
+              ],
+              "end": 188,
+              "block_id": "KLBF-2025-Q1:p0060:b004",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      }
+    ]
+  },
+  {
+    "case_set": "awal",
+    "ticker": "KLBF",
+    "question": "Bagaimana kebijakan penurunan nilai untuk goodwill dan aset takberwujud Kalbe?",
+    "expected_pages": [
+      34,
+      37
+    ],
+    "required_anchor": "goodwill|takberwujud",
+    "first_relevant_rank": 1,
+    "runtime_ms": 49.55,
+    "hits": [
+      {
+        "chunk_id": "dd7244d0-3cfc-5a0c-981c-32627f82958f",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.183333,
+        "text": "dan jumlah setiap KNP atas selisih jumlah dari aset teridentifikasi yang diperoleh dan liabilitas yang diambil alih. Setelah pengakuan awal, goodwill diukur pada jumlah tercatat dikurangi akumulasi kerugian penurunan nilai. Untuk tujuan pengujian penurunan nilai, goodwill yang diperoleh dari suatu kombinasi bisnis, sejak tanggal akuisisi dialokasikan kepada setiap Unit Penghasil Kas () dari Grup yang diharapkan akan bermanfaat dari sinergi kombinasi tersebut, terlepas dari",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=37",
+          "page_pdf": 37,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                322.39,
+                346.62,
+                779.2,
+                371.99
+              ],
+              "end": 200,
+              "block_id": "KLBF-2025-Q1:p0037:b016",
+              "start": 23
+            },
+            {
+              "end": 203,
+              "bbox_pt": [
+                324.71,
+                369.87,
+                779.24,
+                395.24
+              ],
+              "block_id": "KLBF-2025-Q1:p0037:b017",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                354.08,
+                393.12,
+                779.12,
+                406.87
+              ],
+              "end": 95,
+              "block_id": "KLBF-2025-Q1:p0037:b018",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "25791ebd-6d04-5358-a8b8-01e3ec03990c",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.160256,
+        "text": "31 March 2025 Pengungkapan Disclosure Pengungkapan catatan atas aset tetap memilih model biaya sebagai kebijakan akuntansi untuk pengukuran aset tetapnya. Aset tetap, kecuali tanah, dinyatakan sebesar biaya perolehan dikurangi akumulasi penyusutan dan rugi penurunan nilai, jika ada. Biaya perolehan termasuk biaya penggantian bagian aset tetap saat biaya tersebut terjadi, jika memenuhi kriteria pengakuan. Selanjutnya, pada saat inspeksi yang signifikan dilakukan, biaya",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=46",
+          "page_pdf": 46,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "end": 174,
+              "bbox_pt": [
+                43.5,
+                101.93,
+                964.46,
+                140.35
+              ],
+              "block_id": "KLBF-2025-Q1:p0046:b003",
+              "start": 0
+            },
+            {
+              "end": 98,
+              "bbox_pt": [
+                329.1,
+                138.23,
+                779.23,
+                151.98
+              ],
+              "block_id": "KLBF-2025-Q1:p0046:b004",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                338.55,
+                149.85,
+                779.23,
+                163.6
+              ],
+              "end": 99,
+              "block_id": "KLBF-2025-Q1:p0046:b005",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                339.64,
+                161.48,
+                779.17,
+                175.23
+              ],
+              "end": 98,
+              "block_id": "KLBF-2025-Q1:p0046:b006",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "e9686ccc-52fa-5267-b426-d03ece519b65",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.153409,
+        "text": "UPK lebih besar daripada nilai terpulihkannya, maka aset tersebut dianggap mengalami penurunan nilai dan nilai tercatat aset diturunkan menjadi berelasi. Utang usaha tidak dijamin, tidak dikenakan bunga dan pada umumnya memiliki syarat pelunasan selama 30 (tiga puluh) hari sampai dengan 45 (empat puluh lima) hari. Pengakuan pendapatan dan beban dari kontrak dengan pelanggan diakui pada saat pengendalian barang atau jasa dialihkan kepada pelanggan dalam jumlah yang mencerminkan imbalan yang",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=34",
+          "page_pdf": 34,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                341.96,
+                188.74,
+                779.36,
+                214.11
+              ],
+              "end": 198,
+              "block_id": "KLBF-2025-Q1:p0034:b006",
+              "start": 55
+            },
+            {
+              "end": 91,
+              "bbox_pt": [
+                357.41,
+                251.36,
+                779.12,
+                265.11
+              ],
+              "block_id": "KLBF-2025-Q1:p0034:b010",
+              "start": 0
+            },
+            {
+              "end": 79,
+              "bbox_pt": [
+                418.91,
+                262.99,
+                779.43,
+                276.74
+              ],
+              "block_id": "KLBF-2025-Q1:p0034:b011",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                54.79,
+                276.86,
+                779.24,
+                302.24
+              ],
+              "end": 178,
+              "block_id": "KLBF-2025-Q1:p0034:b013",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "75f43c92-804c-531b-bcfd-f6a5aa59f383",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.12549,
+        "text": "ditentukan berdasarkan hasil penelaahan berkala terhadap keadaan fisik persediaan dan nilai realisasi neto persediaan. kecuali tanah, dinyatakan sebesar biaya perolehan dikurangi akumulasi penyusutan dan rugi penurunan nilai, jika ada. Biaya perolehan termasuk biaya penggantian bagian aset tetap saat biaya",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=33",
+          "page_pdf": 33,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                337.43,
+                472.73,
+                779.22,
+                486.48
+              ],
+              "end": 94,
+              "block_id": "KLBF-2025-Q1:p0033:b025",
+              "start": 72
+            },
+            {
+              "bbox_pt": [
+                355.46,
+                484.35,
+                779.43,
+                498.1
+              ],
+              "end": 95,
+              "block_id": "KLBF-2025-Q1:p0033:b026",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                336.3,
+                523.73,
+                779.29,
+                549.1
+              ],
+              "end": 188,
+              "block_id": "KLBF-2025-Q1:p0033:b029",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "dc1e2f1f-16d8-5078-9276-60a94e30bdaf",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.095833,
+        "text": "isisi dan mengakui keuntungan atau kerugian yang dihasilkan. Setiap imbalan kontinjensi yang akan ditransfer oleh perusahaan pengakuisisi akan diakui pada nilai wajar pada tanggal akuisisi. Imbalan kontinjensi yang diklasifikasikan sebagai ekuitas tidak diukur kembali dan penyelesaian selanjutnya adalah diperhitungkan dalam ekuitas. Imbalan kontinjensi yang diklasifikasikan sebagai aset atau liabilitas yaitu instrumen keuangan dan dalam lingkup PSAK 71",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=36",
+          "page_pdf": 36,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "end": 289,
+              "bbox_pt": [
+                330.71,
+                156.49,
+                779.17,
+                193.49
+              ],
+              "block_id": "KLBF-2025-Q1:p0036:b008",
+              "start": 75
+            },
+            {
+              "bbox_pt": [
+                324.6,
+                191.36,
+                779.23,
+                228.36
+              ],
+              "end": 241,
+              "block_id": "KLBF-2025-Q1:p0036:b009",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      }
+    ]
+  },
+  {
+    "case_set": "awal",
+    "ticker": "KLBF",
+    "question": "Apakah persediaan Kalbe dilindungi dari risiko kebakaran dan kebanjiran?",
+    "expected_pages": [
+      60
+    ],
+    "required_anchor": "kebakaran|kebanjiran",
+    "first_relevant_rank": 1,
+    "runtime_ms": 48.11,
+    "hits": [
+      {
+        "chunk_id": "30bd60d1-33ca-5290-921c-a270fbda2050",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.2,
+        "text": "31 March 2025 Pengungkapan Disclosure Pengungkapan catatan atas persediaan Manajemen Grup berpendapat bahwa penyisihan persediaan usang cukup untuk menutup kemungkinan kerugian karena persediaan usang. Persediaan telah diasuransikan terhadap risiko kerugian akibat kebakaran, kebanjiran dan risiko lainnya berdasarkan suatu paket polis tertentu kepada PT Asuransi Astra Buana, PT Asuransi Tri Pakarta, PT Malacca Trust Wuwungan Insurance",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=60",
+          "page_pdf": 60,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "end": 248,
+              "bbox_pt": [
+                43.5,
+                101.93,
+                964.46,
+                151.98
+              ],
+              "block_id": "KLBF-2025-Q1:p0060:b003",
+              "start": 0
+            },
+            {
+              "end": 188,
+              "bbox_pt": [
+                335.81,
+                149.85,
+                779.2,
+                175.23
+              ],
+              "block_id": "KLBF-2025-Q1:p0060:b004",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "8e9d21f2-64d0-5255-b38c-0e43c3b3ef4d",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.153846,
+        "text": "sebagai jaminan, dan mana yang memiliki risiko tidak signifikan dari perubahan nilai. Deposito berjangka dengan jangka waktu lebih dari 3 (tiga) bulan diklasifikasikan sebagai Keuangan Lancar Lainnya. setiap produk agar berada pada lokasi dan kondisi siap untuk dijual dicatat sebagai berikut: i) Bahan baku, suku cadang dan bahan pembantu: harga pembelian; ii) Barang jadi dan persediaan dalam proses: biaya bahan baku dan tenaga kerja langsung dan bagian proporsional",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=33",
+          "page_pdf": 33,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "end": 198,
+              "bbox_pt": [
+                325.2,
+                293.85,
+                779.16,
+                319.23
+              ],
+              "block_id": "KLBF-2025-Q1:p0033:b017",
+              "start": 63
+            },
+            {
+              "end": 64,
+              "bbox_pt": [
+                491.25,
+                317.1,
+                779.46,
+                330.85
+              ],
+              "block_id": "KLBF-2025-Q1:p0033:b018",
+              "start": 0
+            },
+            {
+              "end": 101,
+              "bbox_pt": [
+                335.1,
+                379.73,
+                779.1,
+                393.48
+              ],
+              "block_id": "KLBF-2025-Q1:p0033:b021",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                339.04,
+                391.35,
+                779.18,
+                416.73
+              ],
+              "end": 166,
+              "block_id": "KLBF-2025-Q1:p0033:b022",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "39cb45c5-0d64-53a3-ba68-a7d039d4a94e",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.118056,
+        "text": "tertentu (segmen geografis). Segmen usaha menyajikan produk atau jasa yang memiliki risiko dan hasil yang berbeda dengan risiko dan hasil segmen usaha yang lain. Segmen geografis menyajikan produk atau jasa pada lingkungan ekonomi tertentu dan komponen tersebut memiliki risiko dan imbalan yang berbeda dengan risiko dan imbalan pada komponen yang beroperasi pada lingkungan ekonomi (wilayah) lain. Pendapatan, beban, hasil, aset dan liabilitas segmen merupakan item-item yang dapat diatribus",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=35",
+          "page_pdf": 35,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                54.79,
+                342.11,
+                779.22,
+                367.49
+              ],
+              "end": 205,
+              "block_id": "KLBF-2025-Q1:p0035:b019",
+              "start": 170
+            },
+            {
+              "bbox_pt": [
+                343.5,
+                365.37,
+                779.12,
+                379.12
+              ],
+              "end": 95,
+              "block_id": "KLBF-2025-Q1:p0035:b020",
+              "start": 0
+            },
+            {
+              "end": 188,
+              "bbox_pt": [
+                328.58,
+                376.99,
+                779.23,
+                402.37
+              ],
+              "block_id": "KLBF-2025-Q1:p0035:b021",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                336.86,
+                400.24,
+                779.28,
+                448.87
+              ],
+              "end": 171,
+              "block_id": "KLBF-2025-Q1:p0035:b022",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "3044256a-31b1-5d9d-ad07-b24b4336716e",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.090909,
+        "text": "tetap saat biaya tersebut terjadi, jika memenuhi kriteria pengakuan. Selanjutnya, pada saat inspeksi yang signifikan dilakukan, biaya inspeksi itu diakui ke dalam jumlah tercatat aset tetap sebagai suatu penggantian jika memenuhi kriteria pengakuan. Semua beban pemeliharaan dan perbaikan yang tidak memenuhi kriteria pengakuan diakui sebagai laba rugi pada saat terjadinya. Grup umumnya menghitung penyusutan dengan menggunakan metode garis lurus, kecuali untuk aset tetap entitas anak tertentu, berdasarkan",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=46",
+          "page_pdf": 46,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                338.55,
+                149.85,
+                779.23,
+                163.6
+              ],
+              "end": 99,
+              "block_id": "KLBF-2025-Q1:p0046:b005",
+              "start": 65
+            },
+            {
+              "end": 98,
+              "bbox_pt": [
+                339.64,
+                161.48,
+                779.17,
+                175.23
+              ],
+              "block_id": "KLBF-2025-Q1:p0046:b006",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                351.86,
+                173.1,
+                779.16,
+                186.85
+              ],
+              "end": 95,
+              "block_id": "KLBF-2025-Q1:p0046:b007",
+              "start": 0
+            },
+            {
+              "end": 278,
+              "bbox_pt": [
+                329.02,
+                184.73,
+                779.23,
+                221.73
+              ],
+              "block_id": "KLBF-2025-Q1:p0046:b008",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "8a4b9387-b3cb-54f0-8904-0481efaac5b2",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.045455,
+        "text": "preciated on a straight-line basis over the lease term. Jika kepemilikan aset pendasar sewa beralih ke Grup pada akhir masa sewa atau biaya perolehan aset hak guna merefleksikan Grup akan mengeksekusi opsi beli, maka penyusutan aset hak guna dihitung menggunakan estimasi masa imbalan yang dialihkan dan jumlah setiap KNP atas selisih jumlah dari aset teridentifikasi yang diperoleh dan liabilitas yang diambil ali",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=37",
+          "page_pdf": 37,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "end": 289,
+              "bbox_pt": [
+                330.11,
+                272.36,
+                779.19,
+                309.36
+              ],
+              "block_id": "KLBF-2025-Q1:p0037:b012",
+              "start": 13
+            },
+            {
+              "end": 137,
+              "bbox_pt": [
+                322.39,
+                346.62,
+                779.2,
+                371.99
+              ],
+              "block_id": "KLBF-2025-Q1:p0037:b016",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      }
+    ]
+  },
+  {
+    "case_set": "awal",
+    "ticker": "KLBF",
+    "question": "Metode apa yang dipakai Kalbe untuk menghitung penyusutan aset tetap?",
+    "expected_pages": [
+      34,
+      37,
+      46
+    ],
+    "required_anchor": "garis lurus",
+    "first_relevant_rank": 2,
+    "runtime_ms": 52.39,
+    "hits": [
+      {
+        "chunk_id": "8a4b9387-b3cb-54f0-8904-0481efaac5b2",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.166667,
+        "text": "preciated on a straight-line basis over the lease term. Jika kepemilikan aset pendasar sewa beralih ke Grup pada akhir masa sewa atau biaya perolehan aset hak guna merefleksikan Grup akan mengeksekusi opsi beli, maka penyusutan aset hak guna dihitung menggunakan estimasi masa imbalan yang dialihkan dan jumlah setiap KNP atas selisih jumlah dari aset teridentifikasi yang diperoleh dan liabilitas yang diambil ali",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=37",
+          "page_pdf": 37,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                330.11,
+                272.36,
+                779.19,
+                309.36
+              ],
+              "end": 289,
+              "block_id": "KLBF-2025-Q1:p0037:b012",
+              "start": 13
+            },
+            {
+              "end": 137,
+              "bbox_pt": [
+                322.39,
+                346.62,
+                779.2,
+                371.99
+              ],
+              "block_id": "KLBF-2025-Q1:p0037:b016",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "28779568-02ef-5562-87c2-d42bdd557ae2",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.166667,
+        "text": "tersebut terjadi, jika memenuhi kriteria pengakuan. Grup umumnya menghitung penyusutan dengan menggunakan metode garis lurus, kecuali untuk aset tetap entitas anak tertentu, berdasarkan estimasi aset takberwujud dengan umur manfaat tidak terbatas, aset takberwujud yang belum dapat digunakan atau goodwill yang diperoleh dalam suatu kombinasi bisnis) diperlukan, Grup membuat estimasi jumlah terpulihkan aset tersebut. Jumlah terpulihkan yang ditentukan untuk aset individual adalah jumlah yang",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=34",
+          "page_pdf": 34,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "end": 194,
+              "bbox_pt": [
+                325.73,
+                28.61,
+                779.26,
+                53.99
+              ],
+              "block_id": "KLBF-2025-Q1:p0034:b001",
+              "start": 0
+            },
+            {
+              "end": 196,
+              "bbox_pt": [
+                322.43,
+                130.61,
+                779.18,
+                155.99
+              ],
+              "block_id": "KLBF-2025-Q1:p0034:b003",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                323.48,
+                153.86,
+                779.16,
+                167.61
+              ],
+              "end": 102,
+              "block_id": "KLBF-2025-Q1:p0034:b004",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "3044256a-31b1-5d9d-ad07-b24b4336716e",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.155556,
+        "text": "tetap saat biaya tersebut terjadi, jika memenuhi kriteria pengakuan. Selanjutnya, pada saat inspeksi yang signifikan dilakukan, biaya inspeksi itu diakui ke dalam jumlah tercatat aset tetap sebagai suatu penggantian jika memenuhi kriteria pengakuan. Semua beban pemeliharaan dan perbaikan yang tidak memenuhi kriteria pengakuan diakui sebagai laba rugi pada saat terjadinya. Grup umumnya menghitung penyusutan dengan menggunakan metode garis lurus, kecuali untuk aset tetap entitas anak tertentu, berdasarkan",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=46",
+          "page_pdf": 46,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                338.55,
+                149.85,
+                779.23,
+                163.6
+              ],
+              "end": 99,
+              "block_id": "KLBF-2025-Q1:p0046:b005",
+              "start": 65
+            },
+            {
+              "bbox_pt": [
+                339.64,
+                161.48,
+                779.17,
+                175.23
+              ],
+              "end": 98,
+              "block_id": "KLBF-2025-Q1:p0046:b006",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                351.86,
+                173.1,
+                779.16,
+                186.85
+              ],
+              "end": 95,
+              "block_id": "KLBF-2025-Q1:p0046:b007",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                329.02,
+                184.73,
+                779.23,
+                221.73
+              ],
+              "end": 278,
+              "block_id": "KLBF-2025-Q1:p0046:b008",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "fb993713-8fe6-5d6c-b804-b66fdec6cd39",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.124242,
+        "text": "aset dan liabilitas yang diakuisisi pada kombinasi bisnis. Grup juga mengukur jumlah terpulihkan dari UPK tertentu berdasarkan nilai wajar dikurangi biaya pelepasan, dan aset keuangan tertentu pada nilai wajar melalui penghasilan Transaksi dan saldo dalam mata uang asing mata uang asing dicatat ke dalam Rupiah berdasarkan kurs yang berlaku pada saat transaksi dilakukan. Pada akhir periode pelaporan, aset dan liabilitas moneter dalam mata uang asing",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=36",
+          "page_pdf": 36,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "end": 287,
+              "bbox_pt": [
+                54.79,
+                493.62,
+                779.44,
+                532.87
+              ],
+              "block_id": "KLBF-2025-Q1:p0036:b022",
+              "start": 155
+            },
+            {
+              "end": 96,
+              "bbox_pt": [
+                345.26,
+                530.74,
+                779.24,
+                544.49
+              ],
+              "block_id": "KLBF-2025-Q1:p0036:b023",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                54.79,
+                556.24,
+                779.12,
+                569.99
+              ],
+              "end": 131,
+              "block_id": "KLBF-2025-Q1:p0036:b026",
+              "start": 0
+            },
+            {
+              "end": 90,
+              "bbox_pt": [
+                371.4,
+                567.87,
+                779.23,
+                581.62
+              ],
+              "block_id": "KLBF-2025-Q1:p0036:b027",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "d402bddd-7ccf-5474-ad21-12c88e1352ed",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.102302,
+        "text": "Kombinasi bisnis dicatat dengan menggunakan metode akuisisi. Biaya perolehan dari sebuah akuisisi diukur pada nilai agregat imbalan yang dialihkan, diukur pada nilai wajar pada tanggal akuisisi dan jumlah setiap KNP pihak yang diakuisisi. Untuk setiap kombinasi bisnis, Grup memilih apakah mengukur KNP pada entitas yang diakuisisi baik pada nilai wajar ataupun pada proporsi kepemilikan KNP atas aset neto yang teridentifikasi dari entitas yang",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=35",
+          "page_pdf": 35,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                54.79,
+                474.49,
+                953.17,
+                513.74
+              ],
+              "end": 176,
+              "block_id": "KLBF-2025-Q1:p0035:b027",
+              "start": 61
+            },
+            {
+              "bbox_pt": [
+                321.34,
+                511.62,
+                779.2,
+                536.99
+              ],
+              "end": 199,
+              "block_id": "KLBF-2025-Q1:p0035:b028",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                324.71,
+                534.87,
+                779.22,
+                571.87
+              ],
+              "end": 129,
+              "block_id": "KLBF-2025-Q1:p0035:b029",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      }
+    ]
+  },
+  {
+    "case_set": "awal",
+    "ticker": "KLBF",
+    "question": "Kurs mana yang digunakan Kalbe untuk menyesuaikan aset dan kewajiban moneter valuta asing pada akhir periode?",
+    "expected_pages": [
+      37
+    ],
+    "required_anchor": "bank indonesia",
+    "first_relevant_rank": 3,
+    "runtime_ms": 57.2,
+    "hits": [
+      {
+        "chunk_id": "a1a2a671-4e42-5dae-b37e-244045e00790",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.2,
+        "text": "). Penjabaran mata uang asing dalam mata uang asing dicatat ke dalam Rupiah berdasarkan kurs yang berlaku pada saat transaksi dilakukan. Pada akhir periode pelaporan, aset dan liabilitas moneter dalam mata uang asing disesuaikan berdasarkan rata-rata kurs jual dan beli yang diterbitkan Bank Indonesia pada tanggal transaksi perbankan terakhir untuk periode yang bersangkutan. Laba atau rugi selisih kurs yang terjadi dikreditkan atau dibebankan pada operasi tahun berjalan.",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=34",
+          "page_pdf": 34,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "end": 190,
+              "bbox_pt": [
+                329.29,
+                300.11,
+                779.42,
+                325.49
+              ],
+              "block_id": "KLBF-2025-Q1:p0034:b014",
+              "start": 188
+            },
+            {
+              "bbox_pt": [
+                54.79,
+                325.61,
+                779.08,
+                339.36
+              ],
+              "end": 122,
+              "block_id": "KLBF-2025-Q1:p0034:b016",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                325.13,
+                337.24,
+                779.23,
+                374.24
+              ],
+              "end": 291,
+              "block_id": "KLBF-2025-Q1:p0034:b017",
+              "start": 0
+            },
+            {
+              "end": 56,
+              "bbox_pt": [
+                524.63,
+                372.12,
+                779.47,
+                385.87
+              ],
+              "block_id": "KLBF-2025-Q1:p0034:b018",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "fb993713-8fe6-5d6c-b804-b66fdec6cd39",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.181818,
+        "text": "aset dan liabilitas yang diakuisisi pada kombinasi bisnis. Grup juga mengukur jumlah terpulihkan dari UPK tertentu berdasarkan nilai wajar dikurangi biaya pelepasan, dan aset keuangan tertentu pada nilai wajar melalui penghasilan Transaksi dan saldo dalam mata uang asing mata uang asing dicatat ke dalam Rupiah berdasarkan kurs yang berlaku pada saat transaksi dilakukan. Pada akhir periode pelaporan, aset dan liabilitas moneter dalam mata uang asing",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=36",
+          "page_pdf": 36,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                54.79,
+                493.62,
+                779.44,
+                532.87
+              ],
+              "end": 287,
+              "block_id": "KLBF-2025-Q1:p0036:b022",
+              "start": 155
+            },
+            {
+              "bbox_pt": [
+                345.26,
+                530.74,
+                779.24,
+                544.49
+              ],
+              "end": 96,
+              "block_id": "KLBF-2025-Q1:p0036:b023",
+              "start": 0
+            },
+            {
+              "end": 131,
+              "bbox_pt": [
+                54.79,
+                556.24,
+                779.12,
+                569.99
+              ],
+              "block_id": "KLBF-2025-Q1:p0036:b026",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                371.4,
+                567.87,
+                779.23,
+                581.62
+              ],
+              "end": 90,
+              "block_id": "KLBF-2025-Q1:p0036:b027",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "4571a6cb-0d27-519b-bb83-51cbc17fb254",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.160256,
+        "text": "disesuaikan berdasarkan rata-rata kurs jual dan beli yang diterbitkan Bank Indonesia pada tanggal transaksi perbankan terakhir untuk periode yang bersangkutan. Laba atau rugi selisih kurs yang terjadi Aset hak guna diukur pada biaya perolehan, dikurangi akumulasi penyusutan dan penurunan nilai, serta disesuaikan dengan pengukuran kembali liabilitas sewa. Biaya perolehan aset hak guna mencakup jumlah liabilitas sewa yang diakui, biaya langsung awal yang terjadi, dan pembayaran sewa",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=37",
+          "page_pdf": 37,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "end": 200,
+              "bbox_pt": [
+                325.13,
+                28.61,
+                779.23,
+                53.99
+              ],
+              "block_id": "KLBF-2025-Q1:p0037:b001",
+              "start": 0
+            },
+            {
+              "end": 94,
+              "bbox_pt": [
+                344.06,
+                156.11,
+                779.17,
+                169.86
+              ],
+              "block_id": "KLBF-2025-Q1:p0037:b005",
+              "start": 0
+            },
+            {
+              "end": 189,
+              "bbox_pt": [
+                325.16,
+                167.74,
+                779.26,
+                193.11
+              ],
+              "block_id": "KLBF-2025-Q1:p0037:b006",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "c4827514-0e9f-5447-9144-38f7edb3db84",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.116923,
+        "text": "dengan investee, dan iii) Kemampuan untuk menggunakan kekuasaannya atas investee yang mempengaruhi jumlah imbal hasil Kas dan setara kas setara kas merupakan kas, bank dan call deposit dan deposito berjangka dengan jangka waktu 3 (tiga) bulan atau kurang sejak tanggal penempatan dan tidak digunakan sebagai jaminan, dan mana yang memiliki risiko tidak signifikan dari perubahan nilai. Deposito berjangka dengan jangka waktu lebih dari",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=33",
+          "page_pdf": 33,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                339.75,
+                256.73,
+                779.28,
+                270.48
+              ],
+              "end": 95,
+              "block_id": "KLBF-2025-Q1:p0033:b013",
+              "start": 42
+            },
+            {
+              "bbox_pt": [
+                476.81,
+                268.35,
+                779.46,
+                282.1
+              ],
+              "end": 63,
+              "block_id": "KLBF-2025-Q1:p0033:b014",
+              "start": 0
+            },
+            {
+              "end": 118,
+              "bbox_pt": [
+                54.79,
+                282.23,
+                779.21,
+                295.98
+              ],
+              "block_id": "KLBF-2025-Q1:p0033:b016",
+              "start": 0
+            },
+            {
+              "end": 198,
+              "bbox_pt": [
+                325.2,
+                293.85,
+                779.16,
+                319.23
+              ],
+              "block_id": "KLBF-2025-Q1:p0033:b017",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "d5c8d6f1-4077-5c18-808c-2fe144d05837",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.092308,
+        "text": "substansial seluruh aktivitas yang diperlukan untuk mempersiapkan aset kualifikasian agar dapat digunakan sesuai dengan maksudnya telah selesai. Provisi jika Grup memiliki kewajiban kini (baik bersifat hukum maupun bersifat konstruktif) akibat peristiwa masa lalu, dimana besar kemungkinannya penyelesaian kewajiban tersebut mengakibatkan arus keluar sumber daya yang mengandung manfaat ekonomis dan estimasi yang andal mengenai jumlah Imbalan kerja karyawan program dana pensiun manfaat pasti untuk seluruh karyawan tetap yang memenuhi syarat sesuai dengan Perjanjian Kerja Bersama dan Undang-undang",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=35",
+          "page_pdf": 35,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "end": 95,
+              "bbox_pt": [
+                350.29,
+                28.61,
+                779.24,
+                42.36
+              ],
+              "block_id": "KLBF-2025-Q1:p0035:b001",
+              "start": 0
+            },
+            {
+              "end": 157,
+              "bbox_pt": [
+                54.79,
+                40.24,
+                779.48,
+                67.86
+              ],
+              "block_id": "KLBF-2025-Q1:p0035:b002",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                331.27,
+                65.74,
+                779.33,
+                91.11
+              ],
+              "end": 181,
+              "block_id": "KLBF-2025-Q1:p0035:b003",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                54.79,
+                102.86,
+                779.2,
+                128.24
+              ],
+              "end": 164,
+              "block_id": "KLBF-2025-Q1:p0035:b006",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      }
+    ]
+  },
+  {
+    "case_set": "awal",
+    "ticker": "KLBF",
+    "question": "Apa pengungkapan Kalbe mengenai pembelian dari pihak berelasi dan konsentrasi satu pemasok?",
+    "expected_pages": [
+      65
+    ],
+    "required_anchor": "pihak berelasi|satu pihak pemasok",
+    "first_relevant_rank": 1,
+    "runtime_ms": 49.69,
+    "hits": [
+      {
+        "chunk_id": "3b8cb3c5-7abd-509a-bf97-acde5b7525f1",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.183333,
+        "text": "31 March 2025 Pengungkapan Disclosure Pengungkapan catatan atas beban pokok penjualan Pembelian yang dilakukan dengan pihak berelasi untuk periode yang berakhir pada tanggal 31 Maret 2025 dan 2024, masing-masing sebesar 2,39% dan 2,26% dari total beban pokok penjualan konsolidasian (Catatan 8f). Pada periode 2025 dan 2024, tidak ada pembelian dari satu pihak pemasok dengan jumlah akumulasi setahun di atas 10% dari penjualan neto konsolidasian.",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=65",
+          "page_pdf": 65,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                43.5,
+                101.93,
+                964.46,
+                140.35
+              ],
+              "end": 182,
+              "block_id": "KLBF-2025-Q1:p0065:b003",
+              "start": 0
+            },
+            {
+              "end": 185,
+              "bbox_pt": [
+                321.75,
+                138.23,
+                779.22,
+                163.6
+              ],
+              "block_id": "KLBF-2025-Q1:p0065:b004",
+              "start": 0
+            },
+            {
+              "end": 78,
+              "bbox_pt": [
+                418.35,
+                161.48,
+                779.45,
+                175.23
+              ],
+              "block_id": "KLBF-2025-Q1:p0065:b005",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "05504e6d-6087-5efc-ad40-82777947d981",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.138528,
+        "text": "yang bersangkutan. Laba atau rugi selisih kurs yang terjadi dikreditkan atau dibebankan pada operasi tahun berjalan. Transaksi dengan pihak berelasi Dalam kegiatan usaha normal, Grup melakukan transaksi dengan pihak-pihak berelasi dengan PT Mitra Keluarga Karyasehat Tbk, PT Proteindo Karyasehat, PT Alpen Agungraya, PT Ekamita Arahtegar, PT Karyasukses Mandiri, PT Citra Mandiri Prima, PT Ragamsehat",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=34",
+          "page_pdf": 34,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                325.13,
+                337.24,
+                779.23,
+                374.24
+              ],
+              "end": 291,
+              "block_id": "KLBF-2025-Q1:p0034:b017",
+              "start": 232
+            },
+            {
+              "end": 56,
+              "bbox_pt": [
+                524.63,
+                372.12,
+                779.47,
+                385.87
+              ],
+              "block_id": "KLBF-2025-Q1:p0034:b018",
+              "start": 0
+            },
+            {
+              "end": 123,
+              "bbox_pt": [
+                54.79,
+                385.99,
+                779.25,
+                399.74
+              ],
+              "block_id": "KLBF-2025-Q1:p0034:b020",
+              "start": 0
+            },
+            {
+              "end": 159,
+              "bbox_pt": [
+                339.19,
+                397.62,
+                779.29,
+                434.62
+              ],
+              "block_id": "KLBF-2025-Q1:p0034:b021",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "a0590d01-8553-5037-96c3-081168269b4f",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.137037,
+        "text": "kepentingan ekuitas yang dimiliki sebelumnya pada pihak yang diakuisisi pada nilai wajar tanggal akuisisi dan mengakui keuntungan atau kerugian yang dihasilkan. Setiap imbalan kontinjensi yang akan ditransfer oleh perusahaan pengakuisisi akan diakui pada nilai wajar pada tanggal akuisisi. Imbalan kontinjensi yang diklasifikasikan sebagai ekuitas tidak diukur kembali dan penyelesaian selanjutnya adalah diperhitungkan dalam ekuitas. Imbalan",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=36",
+          "page_pdf": 36,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                334.61,
+                342.49,
+                779.22,
+                367.87
+              ],
+              "end": 192,
+              "block_id": "KLBF-2025-Q1:p0036:b015",
+              "start": 49
+            },
+            {
+              "end": 203,
+              "bbox_pt": [
+                326.85,
+                365.74,
+                779.17,
+                391.12
+              ],
+              "block_id": "KLBF-2025-Q1:p0036:b016",
+              "start": 0
+            },
+            {
+              "end": 94,
+              "bbox_pt": [
+                349.16,
+                388.99,
+                779.24,
+                402.74
+              ],
+              "block_id": "KLBF-2025-Q1:p0036:b017",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "af326322-aa55-541e-9e85-a72b46dcee6f",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.110119,
+        "text": "restoration Saham treasuri diakui pada harga perolehan kembali dan dikurangi dari ekuitas. Keuntungan atau kerugian yang timbul dari pembelian, penjualan, penerbitan atau pembatalan instrumen ekuitas Perusahaan tidak diakui dalam laba rugi. Selisih antara jumlah tercatat dan penerimaan dari penjualan modal treasuri di masa yang akan datang, diakui sebagai bagian dari tambahan modal disetor pada ekuitas.",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=38",
+          "page_pdf": 38,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                54.79,
+                160.99,
+                953.18,
+                211.86
+              ],
+              "end": 319,
+              "block_id": "KLBF-2025-Q1:p0038:b004",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                378.26,
+                209.74,
+                779.43,
+                223.49
+              ],
+              "end": 86,
+              "block_id": "KLBF-2025-Q1:p0038:b005",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "30bd60d1-33ca-5290-921c-a270fbda2050",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.108824,
+        "text": "31 March 2025 Pengungkapan Disclosure Pengungkapan catatan atas persediaan Manajemen Grup berpendapat bahwa penyisihan persediaan usang cukup untuk menutup kemungkinan kerugian karena persediaan usang. Persediaan telah diasuransikan terhadap risiko kerugian akibat kebakaran, kebanjiran dan risiko lainnya berdasarkan suatu paket polis tertentu kepada PT Asuransi Astra Buana, PT Asuransi Tri Pakarta, PT Malacca Trust Wuwungan Insurance",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=60",
+          "page_pdf": 60,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "end": 248,
+              "bbox_pt": [
+                43.5,
+                101.93,
+                964.46,
+                151.98
+              ],
+              "block_id": "KLBF-2025-Q1:p0060:b003",
+              "start": 0
+            },
+            {
+              "end": 188,
+              "bbox_pt": [
+                335.81,
+                149.85,
+                779.2,
+                175.23
+              ],
+              "block_id": "KLBF-2025-Q1:p0060:b004",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      }
+    ]
+  },
+  {
+    "case_set": "tambahan",
+    "ticker": "BBCA",
+    "question": "Berdasarkan akta siapa Bank Central Asia didirikan di Semarang?",
+    "expected_pages": [
+      14
+    ],
+    "required_anchor": "soeprapto|10 agustus 1955",
+    "first_relevant_rank": 1,
+    "runtime_ms": 43.08,
+    "hits": [
+      {
+        "chunk_id": "29a1e04c-7df9-5fcc-a1fa-35cd49322173",
+        "filing_id": "BBCA-2025-Q1",
+        "lane": "id",
+        "score": 0.190909,
+        "text": "PT Bank Central Asia Tbk (“Bank”) didirikan di negara Republik Indonesia berdasarkan Akta Pendirian No. 38 tanggal 10 Agustus 1955, dibuat di hadapan Raden Mas Soeprapto, Wakil Notaris di Semarang dengan nama “N.V. Perseroan Dagang Dan Industrie Semarang Knitting Factory”. Akta ini telah memperoleh pengesahan dari Menteri Kehakiman berdasarkan penetapan No. J.A.5/89/19 tanggal 10 Oktober 1955 dan diumumkan dalam",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\BBCA\\2025\\Q1\\BBCA_2025_Q1_Lapkeu BCA Mar25.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=14",
+          "page_pdf": 14,
+          "sha256": "e2d5698498f88a154bc883076030e69087037ed4ecdeda211713e383d3757bec",
+          "source_spans": [
+            {
+              "end": 415,
+              "bbox_pt": [
+                79.92,
+                167.4,
+                308.26,
+                353.12
+              ],
+              "block_id": "BBCA-2025-Q1:p0014:b009",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "049fe91b-fa74-54bd-8dfa-e856eeb8f5e6",
+        "filing_id": "BBCA-2025-Q1",
+        "lane": "id",
+        "score": 0.126623,
+        "text": "ir.PIP.2003 tanggal 24 Desember 2003, sebagaimana telah didaftar ulang berdasarkan Surat Bank Indonesia No. 10/449/DPIP/Prz tanggal 2 Mei 2008. Berdasarkan Akta Berita Acara Rapat Umum Pemegang Saham Luar Biasa PT Bank Central Asia Tbk No. 62 tanggal 20 Juni 2019, yang dibuat di hadapan Notaris Christina Dwi Utami, S.H., M.Hum., M.Kn., Bank memutuskan untuk melakukan",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\BBCA\\2025\\Q1\\BBCA_2025_Q1_Lapkeu BCA Mar25.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=27",
+          "page_pdf": 27,
+          "sha256": "e2d5698498f88a154bc883076030e69087037ed4ecdeda211713e383d3757bec",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                79.92,
+                205.32,
+                308.13,
+                346.16
+              ],
+              "end": 524,
+              "block_id": "BBCA-2025-Q1:p0027:b008",
+              "start": 381
+            },
+            {
+              "end": 225,
+              "bbox_pt": [
+                79.92,
+                347.16,
+                308.12,
+                420.56
+              ],
+              "block_id": "BBCA-2025-Q1:p0027:b010",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "1844703f-de45-53be-8e23-059bc7ce1cf8",
+        "filing_id": "BBCA-2025-Q1",
+        "lane": "id",
+        "score": 0.09965,
+        "text": "H. Thamrin No.81, Jakarta Pusat, Indonesia, bergerak di bidang perbankan dan telah beroperasi sejak tahun 1965. PT Bank Digital BCA didirikan dengan nama PT Bank Rakjat Parahyangan berdasarkan akta notaris R. Soerojo Wongsowidjojo, S.H., No. 35 tanggal 25 Oktober 1965. Sesuai perubahan Anggaran Dasar No. 19 tanggal 21 Agustus 1982 yang dibuat oleh Notaris R. Soerojo Wongsowidjojo, S",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\BBCA\\2025\\Q1\\BBCA_2025_Q1_Lapkeu BCA Mar25.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=26",
+          "page_pdf": 26,
+          "sha256": "e2d5698498f88a154bc883076030e69087037ed4ecdeda211713e383d3757bec",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                79.92,
+                509.88,
+                308.12,
+                572.24
+              ],
+              "end": 228,
+              "block_id": "BBCA-2025-Q1:p0026:b016",
+              "start": 117
+            },
+            {
+              "end": 273,
+              "bbox_pt": [
+                79.92,
+                573.24,
+                308.12,
+                702.8
+              ],
+              "block_id": "BBCA-2025-Q1:p0026:b018",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "51b38a9e-9405-53d2-a608-3abb8e298cc7",
+        "filing_id": "BBCA-2025-Q1",
+        "lane": "id",
+        "score": 0.082043,
+        "text": "Bank Rakyat Indonesia (Persero) Tbk (yang bertindak selaku Wali Amanat) untuk Obligasi Subordinasi Berkelanjutan I Bank Central Asia Tahap I Tahun 2018 sesuai dengan Akta Perjanjian Perwaliamanatan No. 27 tanggal 22 Maret 2018 yang dibuat di hadapan Aulia Taufani, S.H., Notaris di Jakarta. Perjanjian ini mengalami beberapa perubahan yang diaktakan dengan Perubahan I No. 5 tanggal 5 Juni 2018 dan Perubahan II No",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\BBCA\\2025\\Q1\\BBCA_2025_Q1_Lapkeu BCA Mar25.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=21",
+          "page_pdf": 21,
+          "sha256": "e2d5698498f88a154bc883076030e69087037ed4ecdeda211713e383d3757bec",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                79.92,
+                491.88,
+                308.13,
+                621.44
+              ],
+              "end": 466,
+              "block_id": "BBCA-2025-Q1:p0021:b015",
+              "start": 52
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "2f5d67bd-d2de-510c-963f-a4d05a4455de",
+        "filing_id": "BBCA-2025-Q1",
+        "lane": "mixed",
+        "score": 0.076923,
+        "text": "Obligasi Subordinasi Berkelanjutan I Bank Central Asia Tahap I Tahun 2018 500.000 500.000 Bank Central Asia Continuous Subordinated Bonds I Phase I Year 2018/// Rincian obligasi subordinasi adalah sebagai berikut: The details of subordinated bonds were as follows:",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\BBCA\\2025\\Q1\\BBCA_2025_Q1_Lapkeu BCA Mar25.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=126",
+          "page_pdf": 126,
+          "sha256": "e2d5698498f88a154bc883076030e69087037ed4ecdeda211713e383d3757bec",
+          "source_spans": [
+            {
+              "end": 160,
+              "bbox_pt": [
+                95.04,
+                160.03,
+                558.34,
+                184.16
+              ],
+              "block_id": "BBCA-2025-Q1:p0126:b008",
+              "start": 0
+            },
+            {
+              "end": 103,
+              "bbox_pt": [
+                79.92,
+                196.92,
+                536.74,
+                214.16
+              ],
+              "block_id": "BBCA-2025-Q1:p0126:b010",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      }
+    ]
+  },
+  {
+    "case_set": "tambahan",
+    "ticker": "KLBF",
+    "question": "Kapan kewajiban kini yang timbul dari peristiwa masa lalu diakui sebagai provisi?",
+    "expected_pages": [
+      35
+    ],
+    "required_anchor": "kewajiban kini|provisi",
+    "first_relevant_rank": 1,
+    "runtime_ms": 48.97,
+    "hits": [
+      {
+        "chunk_id": "d5c8d6f1-4077-5c18-808c-2fe144d05837",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.166667,
+        "text": "substansial seluruh aktivitas yang diperlukan untuk mempersiapkan aset kualifikasian agar dapat digunakan sesuai dengan maksudnya telah selesai. Provisi jika Grup memiliki kewajiban kini (baik bersifat hukum maupun bersifat konstruktif) akibat peristiwa masa lalu, dimana besar kemungkinannya penyelesaian kewajiban tersebut mengakibatkan arus keluar sumber daya yang mengandung manfaat ekonomis dan estimasi yang andal mengenai jumlah Imbalan kerja karyawan program dana pensiun manfaat pasti untuk seluruh karyawan tetap yang memenuhi syarat sesuai dengan Perjanjian Kerja Bersama dan Undang-undang",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=35",
+          "page_pdf": 35,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                350.29,
+                28.61,
+                779.24,
+                42.36
+              ],
+              "end": 95,
+              "block_id": "KLBF-2025-Q1:p0035:b001",
+              "start": 0
+            },
+            {
+              "end": 157,
+              "bbox_pt": [
+                54.79,
+                40.24,
+                779.48,
+                67.86
+              ],
+              "block_id": "KLBF-2025-Q1:p0035:b002",
+              "start": 0
+            },
+            {
+              "end": 181,
+              "bbox_pt": [
+                331.27,
+                65.74,
+                779.33,
+                91.11
+              ],
+              "block_id": "KLBF-2025-Q1:p0035:b003",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                54.79,
+                102.86,
+                779.2,
+                128.24
+              ],
+              "end": 164,
+              "block_id": "KLBF-2025-Q1:p0035:b006",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "3044256a-31b1-5d9d-ad07-b24b4336716e",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.136364,
+        "text": "tetap saat biaya tersebut terjadi, jika memenuhi kriteria pengakuan. Selanjutnya, pada saat inspeksi yang signifikan dilakukan, biaya inspeksi itu diakui ke dalam jumlah tercatat aset tetap sebagai suatu penggantian jika memenuhi kriteria pengakuan. Semua beban pemeliharaan dan perbaikan yang tidak memenuhi kriteria pengakuan diakui sebagai laba rugi pada saat terjadinya. Grup umumnya menghitung penyusutan dengan menggunakan metode garis lurus, kecuali untuk aset tetap entitas anak tertentu, berdasarkan",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=46",
+          "page_pdf": 46,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "end": 99,
+              "bbox_pt": [
+                338.55,
+                149.85,
+                779.23,
+                163.6
+              ],
+              "block_id": "KLBF-2025-Q1:p0046:b005",
+              "start": 65
+            },
+            {
+              "end": 98,
+              "bbox_pt": [
+                339.64,
+                161.48,
+                779.17,
+                175.23
+              ],
+              "block_id": "KLBF-2025-Q1:p0046:b006",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                351.86,
+                173.1,
+                779.16,
+                186.85
+              ],
+              "end": 95,
+              "block_id": "KLBF-2025-Q1:p0046:b007",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                329.02,
+                184.73,
+                779.23,
+                221.73
+              ],
+              "end": 278,
+              "block_id": "KLBF-2025-Q1:p0046:b008",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "2741808f-f83d-5f70-8c16-374c3f0e38fe",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.119048,
+        "text": "an aset hak guna mencakup jumlah liabilitas sewa yang diakui, biaya langsung awal yang terjadi, dan pembayaran sewa yang dilakukan pada atau sebelum tanggal permulaan dikurangi setiap insentif sewa yang diterima. Aset hak guna disusutkan dengan metode garis lurus selama masa sewa. The Group recognizes right-of-use assets at the commencement date of the lease (i.e., the date the underlying asset is available",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=37",
+          "page_pdf": 37,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                325.16,
+                167.74,
+                779.26,
+                193.11
+              ],
+              "end": 189,
+              "block_id": "KLBF-2025-Q1:p0037:b006",
+              "start": 74
+            },
+            {
+              "bbox_pt": [
+                339.64,
+                190.99,
+                779.18,
+                204.74
+              ],
+              "end": 96,
+              "block_id": "KLBF-2025-Q1:p0037:b007",
+              "start": 0
+            },
+            {
+              "end": 89,
+              "bbox_pt": [
+                350.21,
+                202.61,
+                779.17,
+                216.36
+              ],
+              "block_id": "KLBF-2025-Q1:p0037:b008",
+              "start": 0
+            },
+            {
+              "end": 107,
+              "bbox_pt": [
+                335.81,
+                214.24,
+                779.22,
+                239.61
+              ],
+              "block_id": "KLBF-2025-Q1:p0037:b009",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "af326322-aa55-541e-9e85-a72b46dcee6f",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.113131,
+        "text": "restoration Saham treasuri diakui pada harga perolehan kembali dan dikurangi dari ekuitas. Keuntungan atau kerugian yang timbul dari pembelian, penjualan, penerbitan atau pembatalan instrumen ekuitas Perusahaan tidak diakui dalam laba rugi. Selisih antara jumlah tercatat dan penerimaan dari penjualan modal treasuri di masa yang akan datang, diakui sebagai bagian dari tambahan modal disetor pada ekuitas.",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=38",
+          "page_pdf": 38,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "end": 319,
+              "bbox_pt": [
+                54.79,
+                160.99,
+                953.18,
+                211.86
+              ],
+              "block_id": "KLBF-2025-Q1:p0038:b004",
+              "start": 0
+            },
+            {
+              "end": 86,
+              "bbox_pt": [
+                378.26,
+                209.74,
+                779.43,
+                223.49
+              ],
+              "block_id": "KLBF-2025-Q1:p0038:b005",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "7c097551-20c7-582a-aa7f-4bb642311019",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.1,
+        "text": "pencatatannya belum dapat diselesaikan tersebut. Periode pengukuran berakhir pada saat pengakuisisi menerima informasi yang diperlukan mengenai fakta dan keadaan pada tanggal akuisisi atau mengetahui bahwa informasi lainnya tidak dapat diperoleh, namun tidak lebih dari 1 (satu) tahun dari tanggal akuisisi. Penentuan nilai wajar pada pengakuan awal instrumen keuangan pada nilai wajar, dan aset dan liabilitas yang diakuisisi pada kombinasi bisnis. Grup juga mengukur jumlah terpulihkan dari UPK tertentu",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=36",
+          "page_pdf": 36,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                334.65,
+                447.12,
+                779.22,
+                484.12
+              ],
+              "end": 277,
+              "block_id": "KLBF-2025-Q1:p0036:b020",
+              "start": 134
+            },
+            {
+              "bbox_pt": [
+                361.31,
+                481.99,
+                779.18,
+                495.74
+              ],
+              "end": 91,
+              "block_id": "KLBF-2025-Q1:p0036:b021",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                54.79,
+                493.62,
+                779.44,
+                532.87
+              ],
+              "end": 269,
+              "block_id": "KLBF-2025-Q1:p0036:b022",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      }
+    ]
+  },
+  {
+    "case_set": "tambahan",
+    "ticker": "KLBF",
+    "question": "Komponen apa saja yang diperhitungkan dalam biaya perolehan aset hak guna?",
+    "expected_pages": [
+      37
+    ],
+    "required_anchor": "biaya langsung awal|liabilitas sewa",
+    "first_relevant_rank": null,
+    "runtime_ms": 52.23,
+    "hits": [
+      {
+        "chunk_id": "8a4b9387-b3cb-54f0-8904-0481efaac5b2",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.181818,
+        "text": "preciated on a straight-line basis over the lease term. Jika kepemilikan aset pendasar sewa beralih ke Grup pada akhir masa sewa atau biaya perolehan aset hak guna merefleksikan Grup akan mengeksekusi opsi beli, maka penyusutan aset hak guna dihitung menggunakan estimasi masa imbalan yang dialihkan dan jumlah setiap KNP atas selisih jumlah dari aset teridentifikasi yang diperoleh dan liabilitas yang diambil ali",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=37",
+          "page_pdf": 37,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                330.11,
+                272.36,
+                779.19,
+                309.36
+              ],
+              "end": 289,
+              "block_id": "KLBF-2025-Q1:p0037:b012",
+              "start": 13
+            },
+            {
+              "end": 137,
+              "bbox_pt": [
+                322.39,
+                346.62,
+                779.2,
+                371.99
+              ],
+              "block_id": "KLBF-2025-Q1:p0037:b016",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "75f43c92-804c-531b-bcfd-f6a5aa59f383",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.142157,
+        "text": "ditentukan berdasarkan hasil penelaahan berkala terhadap keadaan fisik persediaan dan nilai realisasi neto persediaan. kecuali tanah, dinyatakan sebesar biaya perolehan dikurangi akumulasi penyusutan dan rugi penurunan nilai, jika ada. Biaya perolehan termasuk biaya penggantian bagian aset tetap saat biaya",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=33",
+          "page_pdf": 33,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                337.43,
+                472.73,
+                779.22,
+                486.48
+              ],
+              "end": 94,
+              "block_id": "KLBF-2025-Q1:p0033:b025",
+              "start": 72
+            },
+            {
+              "end": 95,
+              "bbox_pt": [
+                355.46,
+                484.35,
+                779.43,
+                498.1
+              ],
+              "block_id": "KLBF-2025-Q1:p0033:b026",
+              "start": 0
+            },
+            {
+              "end": 188,
+              "bbox_pt": [
+                336.3,
+                523.73,
+                779.29,
+                549.1
+              ],
+              "block_id": "KLBF-2025-Q1:p0033:b029",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "25791ebd-6d04-5358-a8b8-01e3ec03990c",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.125,
+        "text": "31 March 2025 Pengungkapan Disclosure Pengungkapan catatan atas aset tetap memilih model biaya sebagai kebijakan akuntansi untuk pengukuran aset tetapnya. Aset tetap, kecuali tanah, dinyatakan sebesar biaya perolehan dikurangi akumulasi penyusutan dan rugi penurunan nilai, jika ada. Biaya perolehan termasuk biaya penggantian bagian aset tetap saat biaya tersebut terjadi, jika memenuhi kriteria pengakuan. Selanjutnya, pada saat inspeksi yang signifikan dilakukan, biaya",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=46",
+          "page_pdf": 46,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                43.5,
+                101.93,
+                964.46,
+                140.35
+              ],
+              "end": 174,
+              "block_id": "KLBF-2025-Q1:p0046:b003",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                329.1,
+                138.23,
+                779.23,
+                151.98
+              ],
+              "end": 98,
+              "block_id": "KLBF-2025-Q1:p0046:b004",
+              "start": 0
+            },
+            {
+              "bbox_pt": [
+                338.55,
+                149.85,
+                779.23,
+                163.6
+              ],
+              "end": 99,
+              "block_id": "KLBF-2025-Q1:p0046:b005",
+              "start": 0
+            },
+            {
+              "end": 98,
+              "bbox_pt": [
+                339.64,
+                161.48,
+                779.17,
+                175.23
+              ],
+              "block_id": "KLBF-2025-Q1:p0046:b006",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "9fdf569e-79e0-5e73-b56f-cb908f87aa71",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.11859,
+        "text": "asian, jika ada, dikapitalisasi sebagai bagian biaya perolehan aset tersebut. Jika tidak memenuhi syarat, biaya pinjaman diakui sebagai beban pada saat terjadinya. Biaya pinjaman terdiri dari beban bunga dan beban keuangan lainnya yang ditanggung Grup sehubungan dengan peminjaman dana. Kapitalisasi biaya pinjaman dimulai pada saat aktivitas yang diperlukan untuk mempersiapkan aset agar dapat digunakan sesuai dengan maksudnya dan pengeluaran untuk aset kualifikasian dan biaya pinjamannya telah terjadi. Kapitalisasi biaya pinjaman dihentikan ketika",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=34",
+          "page_pdf": 34,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "end": 287,
+              "bbox_pt": [
+                54.79,
+                495.12,
+                779.31,
+                532.12
+              ],
+              "block_id": "KLBF-2025-Q1:p0034:b029",
+              "start": 101
+            },
+            {
+              "bbox_pt": [
+                327.98,
+                529.99,
+                779.23,
+                578.62
+              ],
+              "end": 365,
+              "block_id": "KLBF-2025-Q1:p0034:b030",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      },
+      {
+        "chunk_id": "fb993713-8fe6-5d6c-b804-b66fdec6cd39",
+        "filing_id": "KLBF-2025-Q1",
+        "lane": "disclosure",
+        "score": 0.107226,
+        "text": "aset dan liabilitas yang diakuisisi pada kombinasi bisnis. Grup juga mengukur jumlah terpulihkan dari UPK tertentu berdasarkan nilai wajar dikurangi biaya pelepasan, dan aset keuangan tertentu pada nilai wajar melalui penghasilan Transaksi dan saldo dalam mata uang asing mata uang asing dicatat ke dalam Rupiah berdasarkan kurs yang berlaku pada saat transaksi dilakukan. Pada akhir periode pelaporan, aset dan liabilitas moneter dalam mata uang asing",
+        "citation": {
+          "pdf_path": "C:\\Users\\Ahaf\\Downloads\\NLP RAG Proj\\Financial_Statement_2025_Q2\\KLBF\\2025\\Q1\\KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf",
+          "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=36",
+          "page_pdf": 36,
+          "sha256": "e9ff25348d182bc85bf6a76da5b76594f99be8ba883e7b4b203c2d6294c42653",
+          "source_spans": [
+            {
+              "bbox_pt": [
+                54.79,
+                493.62,
+                779.44,
+                532.87
+              ],
+              "end": 287,
+              "block_id": "KLBF-2025-Q1:p0036:b022",
+              "start": 155
+            },
+            {
+              "bbox_pt": [
+                345.26,
+                530.74,
+                779.24,
+                544.49
+              ],
+              "end": 96,
+              "block_id": "KLBF-2025-Q1:p0036:b023",
+              "start": 0
+            },
+            {
+              "end": 131,
+              "bbox_pt": [
+                54.79,
+                556.24,
+                779.12,
+                569.99
+              ],
+              "block_id": "KLBF-2025-Q1:p0036:b026",
+              "start": 0
+            },
+            {
+              "end": 90,
+              "bbox_pt": [
+                371.4,
+                567.87,
+                779.23,
+                581.62
+              ],
+              "block_id": "KLBF-2025-Q1:p0036:b027",
+              "start": 0
+            }
+          ]
+        },
+        "role": "calk_text_evidence",
+        "ranking": "rrf"
+      }
+    ]
+  }
+]

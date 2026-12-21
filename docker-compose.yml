@@ -1,0 +1,14 @@
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.20.4
+    container_name: idxfundamental-qdrant
+    restart: unless-stopped
+    ports:
+      - "6341:6341"
+      - "6342:6342"
+    environment:
+      - QDRANT__SERVICE__HTTP_PORT=6341
+      - QDRANT__SERVICE__GRPC_PORT=6342
+      - QDRANT__TELEMETRY_DISABLED=true
+    volumes:
+      - ./rag/calk_335/qdrant:/qdrant/storage

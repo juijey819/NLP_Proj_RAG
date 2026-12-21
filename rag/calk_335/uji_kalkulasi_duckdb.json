@@ -1,0 +1,108 @@
+[
+  {
+    "source": "duckdb",
+    "status": "verified",
+    "filing_id": "BBCA-2025-Q1",
+    "metric": "total_aset",
+    "value": "1533763445000000.00000000",
+    "currency": "IDR",
+    "period_start": null,
+    "period_end": "2025-03-31",
+    "evidence_id": "BBCA-2025-Q1:fact:aset",
+    "page_pdf": 5,
+    "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=5"
+  },
+  {
+    "source": "duckdb",
+    "status": "verified",
+    "filing_id": "BBCA-2025-Q1",
+    "metric": "laba_rugi_bersih_periode_berjalan",
+    "value": "14146990000000.00000000",
+    "currency": "IDR",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "evidence_id": "BBCA-2025-Q1:fact:laba",
+    "page_pdf": 8,
+    "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=8"
+  },
+  {
+    "source": "duckdb",
+    "status": "verified",
+    "filing_id": "BBCA-2025-Q1",
+    "metric": "arus_kas_neto_aktivitas_operasi",
+    "value": "35183351000000.00000000",
+    "currency": "IDR",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "evidence_id": "BBCA-2025-Q1:fact:cfo",
+    "page_pdf": 12,
+    "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/BBCA/2025/Q1/BBCA_2025_Q1_Lapkeu%20BCA%20Mar25.pdf#page=12"
+  },
+  {
+    "source": "duckdb",
+    "status": "verified",
+    "filing_id": "KLBF-2025-Q1",
+    "metric": "total_aset",
+    "value": "30579056120481.00000000",
+    "currency": "IDR",
+    "period_start": null,
+    "period_end": "2025-03-31",
+    "evidence_id": "KLBF-2025-Q1:fact:aset",
+    "page_pdf": 8,
+    "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=8"
+  },
+  {
+    "source": "duckdb",
+    "status": "verified",
+    "filing_id": "KLBF-2025-Q1",
+    "metric": "laba_rugi_bersih_periode_berjalan",
+    "value": "1110457824400.00000000",
+    "currency": "IDR",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "evidence_id": "KLBF-2025-Q1:fact:laba",
+    "page_pdf": 18,
+    "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=18"
+  },
+  {
+    "source": "duckdb",
+    "status": "verified",
+    "filing_id": "KLBF-2025-Q1",
+    "metric": "arus_kas_neto_aktivitas_operasi",
+    "value": "344563868884.00000000",
+    "currency": "IDR",
+    "period_start": "2025-01-01",
+    "period_end": "2025-03-31",
+    "evidence_id": "KLBF-2025-Q1:fact:cfo",
+    "page_pdf": 26,
+    "pdf_uri": "file:///C:/Users/Ahaf/Downloads/NLP%20RAG%20Proj/Financial_Statement_2025_Q2/KLBF/2025/Q1/KLBF_2025_Q1_FinancialStatement-2025-I-KLBF.pdf#page=26"
+  },
+  {
+    "source": "duckdb",
+    "status": "held",
+    "filing_id": "BMRI-2025-Q1",
+    "metric": "arus_kas_neto_aktivitas_operasi",
+    "value": null
+  },
+  {
+    "source": "duckdb",
+    "status": "held",
+    "filing_id": "BBRI-2024-Q4",
+    "metric": "arus_kas_neto_aktivitas_operasi",
+    "value": null
+  },
+  {
+    "source": "duckdb",
+    "status": "held",
+    "filing_id": "GEMS-2024-Q4",
+    "metric": "arus_kas_neto_aktivitas_operasi",
+    "value": null
+  },
+  {
+    "source": "duckdb",
+    "status": "held",
+    "filing_id": "EXCL-2024-Q4",
+    "metric": "arus_kas_neto_aktivitas_operasi",
+    "value": null
+  }
+]

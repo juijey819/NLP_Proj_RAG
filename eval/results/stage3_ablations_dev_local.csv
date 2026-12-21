@@ -1,0 +1,9 @@
+ablation,variant,key_metric_1,key_metric_2,key_metric_3,cost_or_latency
+A6,fixed,acc=0.6562,r@10=0.4259,mrr=0.6111,tok/ok=1159.5
+A6,adaptive,acc=0.9375,r@10=0.463,mrr=0.6481,tok/ok=887.3
+A5,B6_without_tools,tool=0.0,unsafe=0.5938,outcome=0.2812,lat=0.044s
+A5,B6_with_tools,tool=1.0,unsafe=0.0,outcome=1.0,lat=0.126s
+A3,no_verifier,unsup=0.1354,false_ref=0.0625,corr=0.75,-
+A3,independent_verifier_plus_repair,unsup=0.0,false_ref=0.0,corr=0.9375,-
+A7,2k_budget,retention=0.9375,corr=0.9375,mean_tok=1466.5,p95=141.0ms
+A7,6k_budget,retention=1.0,corr=1.0,mean_tok=4173.0,p95=140.0ms

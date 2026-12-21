@@ -1,0 +1,16 @@
+{
+  "id": "ahnafsega/indofundamental-ollama-server-t4x2",
+  "title": "IndoFundamental Ollama Server T4x2",
+  "code_file": "ollama_server_kaggle.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_data_sources": [],
+  "competition_data_sources": [],
+  "kernel_data_sources": [],
+  "model_data_sources": []
+}

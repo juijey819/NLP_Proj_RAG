@@ -1,0 +1,2 @@
+config,n,answer_correctness,numeric_accuracy,verdict_macro_f1,groundedness,unsupported_claims_rate,false_refusal_rate,citation_precision,tool_correctness,unsafe_call_rate,mean_latency_s,p95_latency_s,total_tokens
+B6,32,0.8438,1.0,0.8987,0.9563,0.0437,0.0,0.5833,1.0,0.2812,25.039,54.813,188176

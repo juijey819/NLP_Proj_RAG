@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0.0",
+  "created_at_utc": "2026-12-20T12:30:58.234150+00:00",
+  "base_model": "Qwen/Qwen3-8B",
+  "ollama_base_model": "qwen3:8b",
+  "total_examples": 294,
+  "train_count": 265,
+  "val_count": 29,
+  "by_category": {
+    "calk_citation_b4": 26,
+    "numeric_grounded": 182,
+    "bench_conflict": 5,
+    "bench_multi-hop": 8,
+    "abstain_no_evidence": 14,
+    "multi_year_trend": 16,
+    "bench_easy": 14,
+    "conflict_quarantine_b4": 5,
+    "comparison_grounded": 16,
+    "conflict_quarantine": 3,
+    "bench_no-evidence": 5
+  },
+  "anti_leakage": {
+    "ood_tickers_excluded": [
+      "AUTO",
+      "BTPS",
+      "INCO",
+      "MIDI",
+      "SILO",
+      "SMRA"
+    ],
+    "forbidden_conflict_filings_excluded": [
+      "BBRI-2024-Q4",
+      "BMRI-2025-Q1",
+      "GEMS-2024-Q4"
+    ],
+    "dev_and_test_questions_excluded": true
+  },
+  "files": {
+    "qlora_train.jsonl": {
+      "sha256": "b2b4356a6a7898bbdab1f6bb237cf3ceb1b7a02207320278a51ac712de07fa9c",
+      "bytes": 2241014
+    },
+    "qlora_val.jsonl": {
+      "sha256": "be48036b579bc302a96e45b372d8a9b12db649b495411fa196d6663f059846c3",
+      "bytes": 237503
+    }
+  }
+}

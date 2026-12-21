@@ -1,0 +1,42 @@
+{
+  "ablation": "A1_chunking_strategies",
+  "split": "dev",
+  "timestamp_utc": "2026-12-20T12:22:22.462599+00:00",
+  "qrels_sha256": "c8079b6e00efc82b751b9b439705dfd26b2563981cd4f4913e2afe84d72bb8e6",
+  "n_filings": 9,
+  "strategies": {
+    "fixed": {
+      "passage_recall_at_5": 0.5,
+      "passage_recall_at_10": 0.537,
+      "ndcg_at_10": 0.4133,
+      "mrr_at_10": 0.5437,
+      "index_size_chunks": 8055,
+      "index_size_chars": 6798920,
+      "avg_chunk_length_chars": 844.1,
+      "context_length_top4_chars": 3376.4,
+      "query_term_groundedness_proxy": 0.6894
+    },
+    "heading_aware": {
+      "passage_recall_at_5": 0.4259,
+      "passage_recall_at_10": 0.537,
+      "ndcg_at_10": 0.4344,
+      "mrr_at_10": 0.537,
+      "index_size_chunks": 7160,
+      "index_size_chars": 5584869,
+      "avg_chunk_length_chars": 780.0,
+      "context_length_top4_chars": 3120.0,
+      "query_term_groundedness_proxy": 0.672
+    },
+    "hierarchical": {
+      "passage_recall_at_5": 0.463,
+      "passage_recall_at_10": 0.5741,
+      "ndcg_at_10": 0.4589,
+      "mrr_at_10": 0.5556,
+      "index_size_chunks": 14571,
+      "index_size_chars": 6618025,
+      "avg_chunk_length_chars": 454.2,
+      "context_length_top4_chars": 1816.8,
+      "query_term_groundedness_proxy": 0.6635
+    }
+  }
+}

@@ -1,27 +1,68 @@
-# Large immutable data and runtime artifacts must never enter Git.
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+.vercel/
+frontend/.vercel/
+frontend/.env*
+
+# Large Corpus PDFs & Intermediate DuckDB / Parquet Artifacts (hosted in GitHub Release Data Packs)
 /Financial_Statement_2025_Q2/
-/storage/
-/_audit/
-__blobstorage__/
-__azurite_db_blob*.json
-AzuriteConfig
+/hasil_41_emiten_2022_2024/
+/indofundamental.duckdb
+*.duckdb.wal
+*.duckdb.tmp
+/audit/
+/rag/qdrant_runtime/
+/rag/models/
+/rag/pilot_calk_q1_2025/
+/rag/calk_335/qdrant/
+/rag/calk_335/snapshots/
+/rag/calk_335/index_checkpoint.sqlite
+/rag/calk_335/lexical_vocab.json
+/rag/calk_335/*.log
+/rag/calk_335/.qdrant-initialized
+
+# Storage: keep lightweight xbrl_facts.duckdb (3.76 MB) for instant offline CalcEngine & unit tests
+/storage/*
+!/storage/xbrl_facts.duckdb
+
+# Fine-tuning Binary Weights & Bundles (hosted in idx-qlora-b5 Data Pack)
+/training/campus_b5_bundle/
+/training/campus_b5_bundle.zip
+/training/artifacts/*/adapter_model.safetensors
+/training/artifacts/*/tokenizer.json
+/training/artifacts/*/vocab.json
+/training/artifacts/*/merges.txt
+/training/artifacts/*/training_args.bin
+/training/artifacts/*/Revisi IdxFundamental/
+*.safetensors
+
+# Local Archives, Office Drafts, Notes, & Scratch Test Outputs
+/NLP_Projek_Kel 6B.zip
+/Human_Annotation_IdxFundamental/
+/Human_Annotation_IdxFundamental.zip
+/Data, github, Demo, PPT.txt
+/laporan/*.docx
+/laporan/Revisi IdxFundamental/
+/eval/results/*_mock/
+dist_packs/
 
 # Python
 __pycache__/
 *.py[cod]
 .venv/
 venv/
-.env
-.env.*
-!.env.example
 .pytest_cache/
 .ruff_cache/
 .mypy_cache/
 htmlcov/
 .coverage
 
-# Node / frontend
+# Node / Next.js
 node_modules/
+/frontend/.next/
+/frontend/out/
 dist/
 .vite/
 *.tsbuildinfo

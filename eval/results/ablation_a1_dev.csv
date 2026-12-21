@@ -1,0 +1,4 @@
+strategy,passage_recall_at_5,passage_recall_at_10,ndcg_at_10,mrr_at_10,index_size_chunks,avg_chunk_length_chars,context_length_top4_chars,query_term_groundedness_proxy
+fixed,0.5,0.537,0.4133,0.5437,8055,844.1,3376.4,0.6894
+heading_aware,0.4259,0.537,0.4344,0.537,7160,780.0,3120.0,0.672
+hierarchical,0.463,0.5741,0.4589,0.5556,14571,454.2,1816.8,0.6635

@@ -1,0 +1,251 @@
+{
+  "fetched_at": "2026-12-20T07:45:38.142598+00:00",
+  "total_issuers": 41,
+  "found_count": 35,
+  "missing_tickers": [
+    "ADRO",
+    "AUTO",
+    "GEMS",
+    "HEAL",
+    "MIKA",
+    "TBIG"
+  ],
+  "logos": [
+    {
+      "ticker": "ACES",
+      "file": "/logos/ACES.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Aspirasi_Hidup_Indonesia.svg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "AMMN",
+      "file": "/logos/AMMN.png",
+      "source_url": "https://www.amman.co.id/assets/favicon/cropped-logo-amman-2-180x180-ead36ae01d9fe7cb3cb2780d600c2c9f3d3137452b1a7b61a829b7f2b4ce1484.png",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "AMRT",
+      "file": "/logos/AMRT.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Alfamart_logo.svg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "ANTM",
+      "file": "/logos/ANTM.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/id/3/30/Logo_Antam.svg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "ASII",
+      "file": "/logos/ASII.png",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Logo_of_PT_Astra_International_Tbk_terbaru_2025.png?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "BBCA",
+      "file": "/logos/BBCA.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Bank_Central_Asia.svg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "BBNI",
+      "file": "/logos/BBNI.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Bank_Negara_Indonesia_logo_%282004%29.svg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "BBRI",
+      "file": "/logos/BBRI.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/BRI_2025_%28with_full_name%29.svg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "BBTN",
+      "file": "/logos/BBTN.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/BTN_2024.svg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "BMRI",
+      "file": "/logos/BMRI.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Bank_Mandiri_logo_2016.svg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "BRIS",
+      "file": "/logos/BRIS.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Bank_Syariah_Indonesia.svg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "BSDE",
+      "file": "/logos/BSDE.png",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Sinar_Mas_Land_Logo.png?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "BTPS",
+      "file": "/logos/BTPS.png",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/BTPN_Syariah_logo.png?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "BUKA",
+      "file": "/logos/BUKA.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Bukalapak_%282020%29.svg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "CTRA",
+      "file": "/logos/CTRA.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Ciputra.svg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "EXCL",
+      "file": "/logos/EXCL.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/62/XLSmart.svg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "GOTO",
+      "file": "/logos/GOTO.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/88/GoTo_logo.svg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "ICBP",
+      "file": "/logos/ICBP.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Indofood_CBP.svg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "INCO",
+      "file": "/logos/INCO.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/en/9/97/Vale_logo.svg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "INDF",
+      "file": "/logos/INDF.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Indofood_logo-id.svg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "ITMG",
+      "file": "/logos/ITMG.png",
+      "source_url": "https://upload.wikimedia.org/wikipedia/id/3/3b/ITM_logo.png?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "KLBF",
+      "file": "/logos/KLBF.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Kalbe_Farma.svg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "MAPI",
+      "file": "/logos/MAPI.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Mitra_Adiperkasa_logo.svg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "MDKA",
+      "file": "/logos/MDKA.svg",
+      "source_url": "https://merdekacoppergold.com/wp-content/uploads/2022/07/mdka-logo_default-2.svg",
+      "fetched_at": "2026-12-20T07:47:03.939249+00:00"
+    },
+    {
+      "ticker": "MIDI",
+      "file": "/logos/MIDI.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Alfamidi_2015.svg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "MTEL",
+      "file": "/logos/MTEL.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/id/e/ec/Logo_Mitratel.svg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "MYOR",
+      "file": "/logos/MYOR.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/id/b/bd/Mayora_logo.svg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "PWON",
+      "file": "/logos/PWON.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Pakuwon_Jati_logo.svg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "SIDO",
+      "file": "/logos/SIDO.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Logo_Official_SidoMuncul._Tbk.svg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "SILO",
+      "file": "/logos/SILO.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Siloam_Hospitals.svg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "SMRA",
+      "file": "/logos/SMRA.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Summarecon_Agung.svg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "TLKM",
+      "file": "/logos/TLKM.svg",
+      "source_url": "https://upload.wikimedia.org/wikipedia/id/c/c4/Telkom_Indonesia_2013.svg?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "TOWR",
+      "file": "/logos/TOWR.png",
+      "source_url": "https://www.ptsmn.co.id/media/company-logo/ptsmn-icon.png",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    },
+    {
+      "ticker": "UNTR",
+      "file": "/logos/UNTR.png",
+      "source_url": "https://www.unitedtractors.com/wp-content/uploads/2019/07/logo-UT-bulat-1-300x300.png",
+      "fetched_at": "2026-12-20T07:47:03.939249+00:00"
+    },
+    {
+      "ticker": "UNVR",
+      "file": "/logos/UNVR.png",
+      "source_url": "https://upload.wikimedia.org/wikipedia/id/3/37/Unilever.png?utm_source=id.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+      "fetched_at": "2026-12-20T07:45:38.142598+00:00"
+    }
+  ],
+  "missing": [
+    {
+      "ticker": "ADRO",
+      "reason": "No official SVG or >=128x128 transparent PNG cleanly verified"
+    },
+    {
+      "ticker": "AUTO",
+      "reason": "No official SVG or >=128x128 transparent PNG cleanly verified"
+    },
+    {
+      "ticker": "GEMS",
+      "reason": "No official SVG or >=128x128 transparent PNG cleanly verified"
+    },
+    {
+      "ticker": "HEAL",
+      "reason": "No official SVG or >=128x128 transparent PNG cleanly verified"
+    },
+    {
+      "ticker": "MIKA",
+      "reason": "No official SVG or >=128x128 transparent PNG cleanly verified"
+    },
+    {
+      "ticker": "TBIG",
+      "reason": "No official SVG or >=128x128 transparent PNG cleanly verified"
+    }
+  ]
+}

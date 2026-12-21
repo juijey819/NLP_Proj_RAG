@@ -1,0 +1,84 @@
+:root {
+  --bg-app: #F1F4F9;
+  --surface: #FFFFFF;
+  --surface-muted: #E8EFFC;
+  --primary: #2563EB;
+  --primary-strong: #1D4ED8;
+  --disabled-bg: #E2E8F0;
+  --disabled-ink: #475569;
+  --chart-primary: #1E293B;
+  --chart-secondary: #64748B;
+  --chart-soft: #94A3B8;
+  --text-strong: #0F172A;
+  --text: #334155;
+  --text-muted: #64748B;
+  --axis-tick: #94A3B8;
+  --border: #DCE3EE;
+  --gridline: #EEF2F7;
+  --positive: #16B67A;
+  --positive-ink: #0F7652;
+  --positive-bg: #E8F8F1;
+  --negative: #EF4444;
+  --negative-ink: #B91C1C;
+  --negative-bg: #FEECEC;
+  --accent-ink: #FFFFFF;
+  --scrim: rgba(15, 23, 42, 0.28);
+
+  --color-paper: var(--bg-app);
+  --color-paper-2: var(--surface);
+  --color-paper-3: var(--surface-muted);
+  --color-ink: var(--text-strong);
+  --color-ink-2: var(--text);
+  --color-muted: var(--text-muted);
+  --color-rule: var(--border);
+  --color-accent: var(--primary-strong);
+  --color-accent-ink: var(--accent-ink);
+  --color-focus: var(--text-strong);
+
+  --font-display: var(--font-jakarta), "Plus Jakarta Sans", "Manrope", "Inter", system-ui, sans-serif;
+  --font-body: var(--font-jakarta), "Plus Jakarta Sans", "Manrope", "Inter", system-ui, sans-serif;
+  --font-outlier: var(--font-body);
+
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+  --space-3xl: 64px;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.9375rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-2xl: 1.75rem;
+
+  --radius-logo: 8px;
+  --radius-card: 20px;
+  --radius-input: 18px;
+  --radius-control: 14px;
+  --radius-tooltip: 12px;
+  --radius-bar: 6px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 8px 24px rgba(15, 23, 42, 0.05);
+  --shadow-tooltip: 0 4px 16px rgba(15, 23, 42, 0.08);
+  --shadow-drawer: -8px 0 32px rgba(15, 23, 42, 0.08);
+  --shadow-seg: 0 1px 2px rgba(15, 23, 42, 0.06);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long: 320ms;
+
+  --z-base: 1;
+  --z-raised: 10;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-drawer: 400;
+  --z-tooltip: 600;
+}
