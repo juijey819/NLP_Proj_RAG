@@ -53,6 +53,7 @@ __pycache__/
 *.py[cod]
 .venv/
 venv/
+logs/
 .pytest_cache/
 .ruff_cache/
 .mypy_cache/

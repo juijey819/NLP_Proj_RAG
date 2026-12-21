@@ -22,7 +22,7 @@ FRONTEND_DIR = ROOT / "frontend"
 BACKEND_PORT = 8000
 FRONTEND_PORT = 3000
 QDRANT_PORT = 6341
-QDRANT_EXE = ROOT / "rag" / "qdrant_runtime" / "v1.20.4" / "qdrant.exe"
+QDRANT_EXE = ROOT / "rag" / "qdrant_runtime" / "v1.20.4" / ("qdrant.exe" if os.name == "nt" else "qdrant")
 QDRANT_CFG = ROOT / "rag" / "calk_335" / "qdrant.yaml"
 
 if str(ROOT) not in sys.path:
@@ -87,6 +87,9 @@ def _find_cloudflared() -> str | None:
     found = shutil.which("cloudflared")
     if found:
         return found
+    for posix_cand in (Path("/usr/local/bin/cloudflared"), Path("/tmp/cloudflared")):
+        if posix_cand.is_file():
+            return str(posix_cand)
     for env_key in ("ProgramFiles(x86)", "ProgramFiles", "LOCALAPPDATA"):
         base = os.environ.get(env_key)
         if not base:
