@@ -1,24 +1,34 @@
-import { backendErrorResponse, resolveBackendBase } from "../../../../lib/backend";
+import {
+  backendErrorResponse,
+  buildBackendHeaders,
+  resolveBackendBase,
+} from "../../../../lib/backend";
 
 export const dynamic = "force-dynamic";
 export const runtime = "nodejs";
 export const maxDuration = 300;
 
+const MAX_STREAM_BODY_BYTES = 65_536;
+
 /** Stream FastAPI SSE directly without Next.js rewrite gzip buffering. */
 export async function POST(req: Request): Promise<Response> {
   const body = await req.text();
+  if (Buffer.byteLength(body, "utf8") > MAX_STREAM_BODY_BYTES) {
+    return Response.json({ detail: "Ukuran payload melebihi batas 64 KB." }, { status: 413 });
+  }
+
   const backendBase = await resolveBackendBase();
+  const headers = buildBackendHeaders(req, {
+    "Content-Type": "application/json",
+    "Accept": "text/event-stream",
+    "Accept-Encoding": "identity",
+  });
   let upstream: Response;
 
   try {
     upstream = await fetch(`${backendBase}/api/chat/stream`, {
       method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        "Accept": "text/event-stream",
-        "Accept-Encoding": "identity",
-        "ngrok-skip-browser-warning": "1",
-      },
+      headers,
       body,
       cache: "no-store",
       signal: req.signal,
@@ -31,7 +41,7 @@ export async function POST(req: Request): Promise<Response> {
     const errText = await upstream.text().catch(() => "");
     return new Response(errText || upstream.statusText, {
       status: upstream.status || 502,
-      headers: { "Content-Type": upstream.headers.get("content-type") || "text/plain" },
+      headers: { "Content-Type": upstream.headers.get("content-type") || "application/json" },
     });
   }
 

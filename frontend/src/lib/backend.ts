@@ -1,3 +1,5 @@
+import { createHmac } from "node:crypto";
+
 const DEFAULT_BACKEND_URL = "http://127.0.0.1:8000";
 const CACHE_TTL_MS = 3_000;
 
@@ -57,10 +59,46 @@ export function isLocalBackend(baseUrl: string): boolean {
   }
 }
 
+export function buildBackendHeaders(
+  req: Request,
+  extra?: Record<string, string>
+): Headers {
+  const headers = new Headers(extra);
+  headers.set("ngrok-skip-browser-warning", "1");
+  const secret = process.env.IDX_PROXY_SECRET?.trim();
+  if (secret) {
+    headers.set("X-Idx-Proxy-Secret", secret);
+  }
+  const xff = req.headers.get("x-forwarded-for");
+  if (xff) {
+    headers.set("X-Forwarded-For", xff);
+  } else {
+    const realIp = req.headers.get("x-real-ip");
+    if (realIp) headers.set("X-Real-IP", realIp);
+  }
+  return headers;
+}
+
+export function buildSignedPdfUrl(backendBase: string, filingId: string, search = ""): string {
+  const cleanId = filingId.toUpperCase();
+  const base = `${backendBase}/api/pdf/${encodeURIComponent(cleanId)}`;
+  const secret = process.env.IDX_PROXY_SECRET?.trim();
+  if (!secret) {
+    return `${base}${search}`;
+  }
+  const exp = Math.floor(Date.now() / 1000) + 120;
+  const sig = createHmac("sha256", secret).update(`${cleanId}:${exp}`).digest("hex");
+  const sep = search && search.includes("?") ? "&" : "?";
+  return `${base}${search}${sep}exp=${exp}&sig=${sig}`;
+}
+
 export function backendErrorResponse(err: unknown, aborted: boolean): Response {
   if (aborted) {
     return new Response(null, { status: 499 });
   }
-  const detail = err instanceof Error ? err.message : "Backend tidak dapat dijangkau";
-  return Response.json({ detail }, { status: 502 });
+  console.error("[IdxFundamental Proxy] Upstream backend error:", err);
+  return Response.json(
+    { detail: "Layanan backend sedang tidak dapat dijangkau. Silakan coba lagi sebentar." },
+    { status: 502 }
+  );
 }

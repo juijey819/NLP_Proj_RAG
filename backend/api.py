@@ -12,18 +12,29 @@ from pathlib import Path
 import re
 import sys
 import threading
-from typing import Any
+from typing import Any, Literal
 
 import duckdb
-from fastapi import FastAPI, HTTPException, Query
+from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import FileResponse, StreamingResponse
+from fastapi.responses import FileResponse, JSONResponse, StreamingResponse
 import httpx
 from pydantic import BaseModel, Field
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
+
+from backend.security import (  # noqa: E402
+    SlidingWindowRateLimiter,
+    extract_client_ip,
+    parse_cors_origins,
+    read_bool_config,
+    read_config_value,
+    read_int_config,
+    verify_pdf_token,
+    verify_secret_header,
+)
 
 from calc_engine import (  # noqa: E402
     DEFAULT_SOURCE_DB,
@@ -104,13 +115,13 @@ ENTITY_NAMES: dict[str, str] = {
 
 
 class ChatHistoryItem(BaseModel):
-    role: str
-    content: str
+    role: Literal["user", "assistant"]
+    content: str = Field(..., max_length=6000)
 
 
 class ChatBody(BaseModel):
     question: str = Field(..., min_length=1, max_length=2000)
-    history: list[ChatHistoryItem] = Field(default_factory=list)
+    history: list[ChatHistoryItem] = Field(default_factory=list, max_length=12)
     what_if_inputs: dict[str, Any] | None = None
     calk_limit: int = Field(default=4, ge=1, le=8)
     model: str | None = Field(default=None, max_length=80)
@@ -127,6 +138,11 @@ class _AppState:
             persist_env=True,
         )
         self._overview_cache: dict[str, Any] | None = None
+        self._rate_limiter = SlidingWindowRateLimiter(window_seconds=60.0)
+        max_concurrent = read_int_config(
+            "IDX_MAX_CONCURRENT_CHAT", 2, minimum=1, maximum=32, dotenv_path=PROJECT_ROOT / ".env"
+        )
+        self._chat_slots = threading.BoundedSemaphore(max_concurrent)
 
     def close(self) -> None:
         if os.getenv("IDX_SHUTDOWN_KAGGLE_ON_EXIT") == "1":
@@ -191,13 +207,88 @@ async def lifespan(_app: FastAPI):
         state.close()
 
 
-app = FastAPI(title="IdxFundamental API", version="1.0.0", lifespan=lifespan)
+_ENV_PATH = PROJECT_ROOT / ".env"
+_PUBLIC_MODE = read_bool_config("IDX_PUBLIC_MODE", False, dotenv_path=_ENV_PATH)
+app = FastAPI(
+    title="IdxFundamental API",
+    version="1.0.0",
+    lifespan=lifespan,
+    docs_url=None if _PUBLIC_MODE else "/docs",
+    redoc_url=None if _PUBLIC_MODE else "/redoc",
+    openapi_url=None if _PUBLIC_MODE else "/openapi.json",
+)
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://127.0.0.1:3000", "http://localhost:3000"],
-    allow_methods=["*"],
-    allow_headers=["*"],
+    allow_origins=parse_cors_origins(dotenv_path=_ENV_PATH),
+    allow_methods=["GET", "POST"],
+    allow_headers=["Content-Type", "Accept", "Authorization", "X-Idx-Proxy-Secret", "X-Idx-Admin-Token"],
 )
+
+
+def _apply_security_headers(response: Any, path: str) -> None:
+    response.headers.setdefault("X-Content-Type-Options", "nosniff")
+    response.headers.setdefault("X-Frame-Options", "SAMEORIGIN" if path.startswith("/api/pdf/") else "DENY")
+    response.headers.setdefault("Referrer-Policy", "no-referrer")
+    response.headers.setdefault("Permissions-Policy", "camera=(), microphone=(), geolocation=()")
+
+
+@app.middleware("http")
+async def security_guard_middleware(request: Request, call_next: Any) -> Any:
+    path = request.url.path
+    if not path.startswith("/api/"):
+        resp = await call_next(request)
+        _apply_security_headers(resp, path)
+        return resp
+
+    if request.method in ("POST", "PUT", "PATCH"):
+        cl_raw = request.headers.get("content-length", "")
+        if cl_raw.isdigit() and int(cl_raw) > 65_536:
+            resp = JSONResponse({"detail": "Ukuran payload melebihi batas maksimum 64 KB."}, status_code=413)
+            _apply_security_headers(resp, path)
+            return resp
+
+    proxy_secret = read_config_value("IDX_PROXY_SECRET", "", dotenv_path=_ENV_PATH)
+    has_proxy_header = False
+    if proxy_secret:
+        has_proxy_header = verify_secret_header(request.headers.get("x-idx-proxy-secret"), proxy_secret)
+        if not has_proxy_header:
+            pdf_ok = False
+            if request.method == "GET" and path.startswith("/api/pdf/"):
+                fid = path[len("/api/pdf/") :].strip("/")
+                pdf_ok = verify_pdf_token(
+                    fid,
+                    request.query_params.get("exp"),
+                    request.query_params.get("sig"),
+                    proxy_secret,
+                )
+            if not pdf_ok:
+                resp = JSONResponse({"detail": "Akses langsung backend ditolak."}, status_code=403)
+                _apply_security_headers(resp, path)
+                return resp
+
+    client_ip = extract_client_ip(request, trust_forwarded=has_proxy_header)
+    force_rl = read_bool_config("IDX_FORCE_RATE_LIMIT_IN_TESTS", False, dotenv_path=_ENV_PATH)
+    if client_ip != "testclient" or force_rl:
+        is_chat = request.method == "POST" and path in ("/api/chat", "/api/chat/stream")
+        limit = (
+            read_int_config("IDX_CHAT_RATE_LIMIT_PER_MIN", 10, minimum=0, maximum=1000, dotenv_path=_ENV_PATH)
+            if is_chat
+            else read_int_config("IDX_API_RATE_LIMIT_PER_MIN", 120, minimum=0, maximum=5000, dotenv_path=_ENV_PATH)
+        )
+        bucket = f"{'chat' if is_chat else 'api'}:{client_ip}"
+        allowed, retry_after = state._rate_limiter.allow(bucket, limit)
+        if not allowed:
+            resp = JSONResponse(
+                {"detail": "Terlalu banyak permintaan dari perangkat Anda. Coba lagi sebentar."},
+                status_code=429,
+                headers={"Retry-After": str(retry_after)},
+            )
+            _apply_security_headers(resp, path)
+            return resp
+
+    resp = await call_next(request)
+    _apply_security_headers(resp, path)
+    return resp
 
 
 def _scale_unit_short(unit: str) -> str:
@@ -592,13 +683,25 @@ def _probe_llm_server() -> tuple[dict[str, Any], dict[str, Any]]:
 
     ok = bool(ollama_status.get("ok"))
     options = _format_model_options(installed, default_model)
-    host_label = base_url.replace("https://", "").replace("http://", "").split("/")[0]
+    hide_host = read_bool_config("IDX_PUBLIC_MODE", False, dotenv_path=_ENV_PATH) or read_bool_config(
+        "IDX_HIDE_INTERNAL_HOSTS", True, dotenv_path=_ENV_PATH
+    )
+    raw_host = base_url.replace("https://", "").replace("http://", "").split("/")[0]
+    host_label = "server-aktif" if hide_host else raw_host
     mode = "direct" if direct_mode else "kaggle"
+    if not ok and "error" in ollama_status:
+        ollama_status["error"] = "Koneksi model bahasa gagal" if hide_host else scrub_output_leakage(str(ollama_status["error"]))
+    if "base_url" in ollama_status and hide_host:
+        ollama_status.pop("base_url", None)
     server_info = {
         "mode": mode,
         "connected": ok,
         "label": "QWEN terhubung" if ok else "QWEN terputus",
-        "detail": f"{len(options)} model siap di {host_label}" if ok else str(ollama_status.get("error") or f"Gagal menjangkau {host_label}"),
+        "detail": (
+            (f"{len(options)} model siap" if hide_host else f"{len(options)} model siap di {host_label}")
+            if ok
+            else (str(ollama_status.get("error")) or "Server model tidak dapat dijangkau")
+        ),
         "host": host_label,
         "default_model": default_model,
         "models": options,
@@ -769,10 +872,21 @@ def coverage() -> dict[str, Any]:
     }
 
 
+def _require_kaggle_admin(request: Request) -> None:
+    if read_bool_config("IDX_DISABLE_KAGGLE_ENDPOINTS", False, dotenv_path=_ENV_PATH):
+        raise HTTPException(status_code=403, detail="Kontrol sesi GPU dinonaktifkan pada mode publik.")
+    admin_tok = read_config_value("IDX_ADMIN_TOKEN", "", dotenv_path=_ENV_PATH)
+    if admin_tok:
+        bearer = request.headers.get("authorization", "")
+        raw_tok = bearer[7:].strip() if bearer.lower().startswith("bearer ") else request.headers.get("x-idx-admin-token")
+        if not verify_secret_header(raw_tok, admin_tok):
+            raise HTTPException(status_code=403, detail="Akses kontrol admin ditolak.")
+
+
 @app.get("/api/kaggle/status")
 def kaggle_status(remote: bool = Query(default=False)) -> dict[str, Any]:
     _, server_info = _probe_llm_server()
-    if not _auto_wake_enabled():
+    if not _auto_wake_enabled() or read_bool_config("IDX_DISABLE_KAGGLE_ENDPOINTS", False, dotenv_path=_ENV_PATH):
         snap = state.kaggle.snapshot()
         return {
             "status": "connected" if server_info["connected"] else "disconnected",
@@ -791,7 +905,8 @@ def kaggle_status(remote: bool = Query(default=False)) -> dict[str, Any]:
 
 
 @app.post("/api/kaggle/wake")
-def kaggle_wake() -> dict[str, Any]:
+def kaggle_wake(request: Request) -> dict[str, Any]:
+    _require_kaggle_admin(request)
     try:
         snap = state.kaggle.ensure_started_async(force_push=True)
         return {
@@ -801,11 +916,12 @@ def kaggle_wake() -> dict[str, Any]:
             "session": snap,
         }
     except Exception as exc:
-        raise HTTPException(status_code=400, detail=str(exc)) from exc
+        raise HTTPException(status_code=400, detail=scrub_output_leakage(str(exc))) from exc
 
 
 @app.post("/api/kaggle/shutdown")
-def kaggle_shutdown() -> dict[str, Any]:
+def kaggle_shutdown(request: Request) -> dict[str, Any]:
+    _require_kaggle_admin(request)
     res = state.kaggle.shutdown()
     return {**res, "session": state.kaggle.snapshot()}
 
@@ -827,61 +943,72 @@ def chat_sync(body: ChatBody) -> dict[str, Any]:
             "period": None,
         }
 
-    if (
-        os.getenv("IDX_NO_AUTO_WAKE") != "1"
-        and hasattr(state.llm, "update_base_url")
-        and not state.kaggle.is_ready()
-    ):
-        snap = state.kaggle.wait_until_ready(timeout=420.0)
-        if not snap["ready"] and snap["state"] == "error":
-            raise HTTPException(status_code=503, detail=snap["detail"])
+    if not state._chat_slots.acquire(blocking=False):
+        raise HTTPException(status_code=429, detail="Antrean model AI sedang sibuk, silakan coba beberapa detik lagi.")
 
-    clean_hist = _clean_history(body.history)
-    if _is_casual_greeting(scr.sanitized_question):
+    try:
+        if (
+            os.getenv("IDX_NO_AUTO_WAKE") != "1"
+            and hasattr(state.llm, "update_base_url")
+            and not state.kaggle.is_ready()
+        ):
+            snap = state.kaggle.wait_until_ready(timeout=420.0)
+            if not snap["ready"] and snap["state"] == "error":
+                raise HTTPException(status_code=503, detail=scrub_output_leakage(str(snap["detail"])))
+
+        clean_hist = _clean_history(body.history)
+        if _is_casual_greeting(scr.sanitized_question):
+            resp = state.llm.chat(
+                ChatRequest(
+                    messages=_build_greeting_messages(scr.sanitized_question),
+                    model=None,
+                    temperature=0.2,
+                    max_tokens=256,
+                )
+            )
+            return {
+                "answer": scrub_output_leakage(resp.content),
+                "visuals": [],
+                "citations": [],
+                "warnings": scr.warnings,
+                "active_ticker": None,
+                "tickers": [],
+                "period": None,
+                "model": resp.model,
+            }
+
+        ctx = _safe_hydrate(
+            body,
+            clean_question=scr.sanitized_question,
+            clean_history=[{"role": h.role, "content": h.content} for h in clean_hist],
+        )
+        if scr.warnings:
+            ctx.warnings = list(dict.fromkeys([*ctx.warnings, *scr.warnings]))
         resp = state.llm.chat(
             ChatRequest(
-                messages=_build_greeting_messages(scr.sanitized_question),
-                model=None,
-                temperature=0.2,
-                max_tokens=256,
+                messages=_build_messages(ctx, clean_hist),
+                model=req_model,
+                temperature=0.1,
+                max_tokens=3072,
             )
         )
         return {
             "answer": scrub_output_leakage(resp.content),
-            "visuals": [],
-            "citations": [],
-            "warnings": scr.warnings,
-            "active_ticker": None,
-            "tickers": [],
-            "period": None,
+            "visuals": _to_visual_blocks(ctx),
+            "citations": _format_citations(ctx.calk_hits),
+            "warnings": ctx.warnings,
+            "active_ticker": ctx.tickers[0] if len(ctx.tickers) == 1 else (ctx.tickers[0] if ctx.tickers else None),
+            "tickers": ctx.tickers,
+            "period": ctx.period,
             "model": resp.model,
         }
-
-    ctx = _safe_hydrate(
-        body,
-        clean_question=scr.sanitized_question,
-        clean_history=[{"role": h.role, "content": h.content} for h in clean_hist],
-    )
-    if scr.warnings:
-        ctx.warnings = list(dict.fromkeys([*ctx.warnings, *scr.warnings]))
-    resp = state.llm.chat(
-        ChatRequest(
-            messages=_build_messages(ctx, clean_hist),
-            model=req_model,
-            temperature=0.1,
-            max_tokens=3072,
-        )
-    )
-    return {
-        "answer": scrub_output_leakage(resp.content),
-        "visuals": _to_visual_blocks(ctx),
-        "citations": _format_citations(ctx.calk_hits),
-        "warnings": ctx.warnings,
-        "active_ticker": ctx.tickers[0] if len(ctx.tickers) == 1 else (ctx.tickers[0] if ctx.tickers else None),
-        "tickers": ctx.tickers,
-        "period": ctx.period,
-        "model": resp.model,
-    }
+    except HTTPException:
+        raise
+    except Exception as exc:
+        validation_logger.warning("Chat sync gagal: %s", scrub_output_leakage(str(exc)))
+        raise HTTPException(status_code=503, detail="Layanan model bahasa sedang tidak dapat dijangkau.") from exc
+    finally:
+        state._chat_slots.release()
 
 
 @app.post("/api/chat/stream")
@@ -891,6 +1018,15 @@ def chat_stream(body: ChatBody) -> StreamingResponse:
     if not scr.allowed and body.what_if_inputs is not None and scr.violation_type == "tool_misuse":
         raise HTTPException(status_code=422, detail=scr.refusal_message)
 
+    slot_acquired = False
+    if scr.allowed:
+        slot_acquired = state._chat_slots.acquire(blocking=False)
+        if not slot_acquired:
+            raise HTTPException(
+                status_code=429,
+                detail="Antrean model AI sedang sibuk, silakan coba beberapa detik lagi.",
+            )
+
     managed_wake = _auto_wake_enabled() and hasattr(state.llm, "update_base_url")
     cur_snap = state.kaggle.snapshot()
     is_waking = scr.allowed and managed_wake and cur_snap["state"] in ("checking", "waking", "idle") and not state.kaggle.is_ready()
@@ -899,105 +1035,110 @@ def chat_stream(body: ChatBody) -> StreamingResponse:
         def sse(event: str, data: Any) -> str:
             return f"event: {event}\ndata: {json.dumps(data, ensure_ascii=False)}\n\n"
 
-        # Open SSE headers immediately before DB/Qdrant hydration or Kaggle wake.
-        yield ": open\n\n"
+        try:
+            # Open SSE headers immediately before DB/Qdrant hydration or Kaggle wake.
+            yield ": open\n\n"
 
-        if not scr.allowed:
-            yield sse("meta", {
-                "tickers": [],
-                "active_ticker": None,
-                "period": None,
-                "has_visuals": False,
-                "visual_count": 0,
-                "warnings": [w for w in [scr.blocked_reason, *scr.warnings] if w],
-                "kaggle_waking": False,
-            })
-            yield sse("delta", {"text": scr.refusal_message or "Permintaan ditolak oleh guardrail sistem."})
-            yield sse("visuals", {"visuals": [], "citations": []})
-            yield sse("done", {"ok": True})
-            return
-
-        clean_hist = _clean_history(body.history)
-        is_greeting = _is_casual_greeting(scr.sanitized_question)
-        if is_greeting:
-            visuals = []
-            citations = []
-            messages = _build_greeting_messages(scr.sanitized_question)
-            yield sse("meta", {
-                "tickers": [],
-                "active_ticker": None,
-                "period": None,
-                "has_visuals": False,
-                "visual_count": 0,
-                "warnings": scr.warnings,
-                "kaggle_waking": is_waking,
-            })
-        else:
-            ctx = _safe_hydrate(
-                body,
-                clean_question=scr.sanitized_question,
-                clean_history=[{"role": h.role, "content": h.content} for h in clean_hist],
-            )
-            if scr.warnings:
-                ctx.warnings = list(dict.fromkeys([*ctx.warnings, *scr.warnings]))
-            visuals = _to_visual_blocks(ctx)
-            citations = _format_citations(ctx.calk_hits)
-            messages = _build_messages(ctx, clean_hist)
-
-            yield sse("meta", {
-                "tickers": ctx.tickers,
-                "active_ticker": ctx.tickers[0] if ctx.tickers else None,
-                "period": ctx.period,
-                "has_visuals": len(visuals) > 0,
-                "visual_count": len(visuals),
-                "warnings": ctx.warnings,
-                "kaggle_waking": is_waking,
-            })
-
-        if managed_wake and not state.kaggle.is_ready():
-            if state.kaggle.snapshot()["state"] == "idle":
-                state.kaggle.ensure_started_async()
-            deadline = 420.0
-            waited = 0.0
-            while not state.kaggle.is_ready() and waited < deadline:
-                snap = state.kaggle.snapshot()
-                if snap["state"] == "error":
-                    yield sse("error", {"message": snap["detail"] or "Gagal menyalakan server GPU Kaggle."})
-                    return
-                yield ": keepalive\n\n"
-                state.kaggle._ready_event.wait(timeout=3.0)
-                waited += 3.0
-            if not state.kaggle.is_ready():
-                yield sse("error", {"message": "Server GPU Kaggle belum merespons dalam batas waktu."})
+            if not scr.allowed:
+                yield sse("meta", {
+                    "tickers": [],
+                    "active_ticker": None,
+                    "period": None,
+                    "has_visuals": False,
+                    "visual_count": 0,
+                    "warnings": [w for w in [scr.blocked_reason, *scr.warnings] if w],
+                    "kaggle_waking": False,
+                })
+                yield sse("delta", {"text": scr.refusal_message or "Permintaan ditolak oleh guardrail sistem."})
+                yield sse("visuals", {"visuals": [], "citations": []})
+                yield sse("done", {"ok": True})
                 return
 
-        stream_it = None
-        try:
-            stream_it = state.llm.stream_chat(
-                ChatRequest(
-                    messages=messages,
-                    model=None if is_greeting else req_model,
-                    temperature=0.2 if is_greeting else 0.1,
-                    max_tokens=256 if is_greeting else 3072,
+            clean_hist = _clean_history(body.history)
+            is_greeting = _is_casual_greeting(scr.sanitized_question)
+            if is_greeting:
+                visuals = []
+                citations = []
+                messages = _build_greeting_messages(scr.sanitized_question)
+                yield sse("meta", {
+                    "tickers": [],
+                    "active_ticker": None,
+                    "period": None,
+                    "has_visuals": False,
+                    "visual_count": 0,
+                    "warnings": scr.warnings,
+                    "kaggle_waking": is_waking,
+                })
+            else:
+                ctx = _safe_hydrate(
+                    body,
+                    clean_question=scr.sanitized_question,
+                    clean_history=[{"role": h.role, "content": h.content} for h in clean_hist],
                 )
-            )
-            for ev in stream_it:
-                if ev.kind == "content" and ev.delta:
-                    yield sse("delta", {"text": ev.delta})
-        except Exception as exc:
-            if "Cannot reach Ollama" in str(exc) or "Stream connection failed" in str(exc) or "HTTP 530" in str(exc):
-                state.kaggle.mark_disconnected("Koneksi ke GPU Kaggle terputus.")
-            yield sse("error", {"message": f"Gagal terhubung ke model bahasa: {exc}"})
-            return
-        finally:
-            if stream_it is not None and hasattr(stream_it, "close"):
-                try:
-                    stream_it.close()
-                except Exception:
-                    pass
+                if scr.warnings:
+                    ctx.warnings = list(dict.fromkeys([*ctx.warnings, *scr.warnings]))
+                visuals = _to_visual_blocks(ctx)
+                citations = _format_citations(ctx.calk_hits)
+                messages = _build_messages(ctx, clean_hist)
 
-        yield sse("visuals", {"visuals": visuals, "citations": citations})
-        yield sse("done", {"ok": True})
+                yield sse("meta", {
+                    "tickers": ctx.tickers,
+                    "active_ticker": ctx.tickers[0] if ctx.tickers else None,
+                    "period": ctx.period,
+                    "has_visuals": len(visuals) > 0,
+                    "visual_count": len(visuals),
+                    "warnings": ctx.warnings,
+                    "kaggle_waking": is_waking,
+                })
+
+            if managed_wake and not state.kaggle.is_ready():
+                if state.kaggle.snapshot()["state"] == "idle":
+                    state.kaggle.ensure_started_async()
+                deadline = 420.0
+                waited = 0.0
+                while not state.kaggle.is_ready() and waited < deadline:
+                    snap = state.kaggle.snapshot()
+                    if snap["state"] == "error":
+                        yield sse("error", {"message": "Gagal menyalakan server GPU."})
+                        return
+                    yield ": keepalive\n\n"
+                    state.kaggle._ready_event.wait(timeout=3.0)
+                    waited += 3.0
+                if not state.kaggle.is_ready():
+                    yield sse("error", {"message": "Server GPU belum merespons dalam batas waktu."})
+                    return
+
+            stream_it = None
+            try:
+                stream_it = state.llm.stream_chat(
+                    ChatRequest(
+                        messages=messages,
+                        model=None if is_greeting else req_model,
+                        temperature=0.2 if is_greeting else 0.1,
+                        max_tokens=256 if is_greeting else 3072,
+                    )
+                )
+                for ev in stream_it:
+                    if ev.kind == "content" and ev.delta:
+                        yield sse("delta", {"text": ev.delta})
+            except Exception as exc:
+                if "Cannot reach Ollama" in str(exc) or "Stream connection failed" in str(exc) or "HTTP 530" in str(exc):
+                    state.kaggle.mark_disconnected("Koneksi ke GPU Kaggle terputus.")
+                validation_logger.warning("Chat stream gagal: %s", scrub_output_leakage(str(exc)))
+                yield sse("error", {"message": "Gagal memproses jawaban model bahasa. Silakan coba beberapa saat lagi."})
+                return
+            finally:
+                if stream_it is not None and hasattr(stream_it, "close"):
+                    try:
+                        stream_it.close()
+                    except Exception:
+                        pass
+
+            yield sse("visuals", {"visuals": visuals, "citations": citations})
+            yield sse("done", {"ok": True})
+        finally:
+            if slot_acquired:
+                state._chat_slots.release()
 
     return StreamingResponse(
         gen(),

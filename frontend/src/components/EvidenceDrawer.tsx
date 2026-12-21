@@ -184,15 +184,17 @@ export function EvidenceDrawer({
               </div>
             </div>
 
-            <a
-              href={detail.pdf_url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="pdf-link-btn"
-            >
-              <span>Buka PDF resmi</span>
-              <ExternalLink size={15} strokeWidth={1.75} />
-            </a>
+            {detail.pdf_url.startsWith("/api/pdf/") && (
+              <a
+                href={detail.pdf_url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="pdf-link-btn"
+              >
+                <span>Buka PDF resmi</span>
+                <ExternalLink size={15} strokeWidth={1.75} />
+              </a>
+            )}
           </>
         ) : null}
       </div>

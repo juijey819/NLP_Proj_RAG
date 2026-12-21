@@ -69,7 +69,7 @@ Gunakan `python run.py --dev` agar Next.js dan Uvicorn memuat ulang perubahan ko
 
 ### Memeriksa instalasi
 
-Untuk memeriksa paket data, koneksi Qdrant, dan 57 pengujian unit, jalankan perintah berikut saat Qdrant aktif.
+Untuk memeriksa paket data, koneksi Qdrant, dan 63 pengujian unit, jalankan perintah berikut saat Qdrant aktif.
 
 ```bash
 python scripts/verify_repro.py
@@ -265,7 +265,7 @@ Set-Location .\rag\calk_335
 <details>
 <summary>Perintah pengujian per modul</summary>
 
-Gunakan `python scripts/verify_repro.py --code-only` untuk menjalankan 57 pengujian unit. Jika ada yang gagal, jalankan ulang modul terkait secara terpisah.
+Gunakan `python scripts/verify_repro.py --code-only` untuk menjalankan 63 pengujian unit. Jika ada yang gagal, jalankan ulang modul terkait secara terpisah.
 
 ```bash
 python -m unittest discover -s calc_engine/tests -v

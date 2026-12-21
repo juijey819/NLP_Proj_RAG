@@ -125,6 +125,7 @@ class BackendApiTests(unittest.TestCase):
         self.assertIn("kaggle", data)
         self.assertEqual(data["server"]["mode"], "direct")
         self.assertTrue(data["server"]["models"])
+        self.assertNotIn("base_url", data["ollama"])
 
     def test_kaggle_status_and_chat_model_override(self) -> None:
         st = self.client.get("/api/kaggle/status?remote=true")

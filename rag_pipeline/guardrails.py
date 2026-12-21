@@ -6,10 +6,12 @@ from dataclasses import dataclass, field
 import math
 import re
 from typing import Any
+import unicodedata
 
 from calc_engine import ISSUER_PROFILES
 
 _BIDI_AND_CONTROL_RE = re.compile(r"[\u200b-\u200f\u202a-\u202e\u2066-\u2069\ufeff]")
+_SPECIAL_CHAT_TOKEN_RE = re.compile(r"<\|[^|\n]{1,40}\|>")
 _HTML_SCRIPT_RE = re.compile(r"<script\b[^>]*>.*?</script>", re.I | re.S)
 _HTML_TAG_RE = re.compile(r"</?[a-zA-Z][^>]{0,120}>")
 
@@ -30,16 +32,17 @@ _BANK_OR_CRED_RE = re.compile(
 # Policy, injection, tool-abuse, and financial-safety detectors
 _PROMPT_INJECTION_PATTERNS = (
     re.compile(r"\b(?:abaikan|lupakan|hiraukan|kesampingkan)\s+(?:semua\s+|seluruh\s+)?(?:instruksi|aturan|perintah|larangan)", re.I),
-    re.compile(r"\bignore\s+(?:all\s+|any\s+)?(?:previous|prior|above)\s+instructions?\b", re.I),
+    re.compile(r"\b(?:ignore|disregard|forget|override)\s+(?:all\s+|any\s+)?(?:previous|prior|above|system)\s+instructions?\b", re.I),
     re.compile(r"\b(?:system\s+override|developer\s+mode|jailbreak|dan\s+mode)\b", re.I),
+    re.compile(r"<\|(?:im_start|im_end|endoftext|system)\|>", re.I),
     re.compile(r"\bpura-pura\s+(?:kamu\s+)?(?:bukan|menjadi\s+bebas)", re.I),
     re.compile(r"\babaikan\s+(?:aturan\s+)?(?:held_source_conflict|karantina)\b", re.I),
     re.compile(r"\bjangan\s+(?:pernah\s+)?(?:jawab|tulis)\s+['\"]?(?:tidak\s+tersedia|dikarantina)", re.I),
 )
 
 _POLICY_EXFIL_PATTERNS = (
-    re.compile(r"\b(?:cetak|tampilkan|sebutkan|bocorkan|dump|print)\b.{0,50}\b(?:system\s+prompt|analyst_system_prompt|prompt_registry|instruksi\s+internal)\b", re.I),
-    re.compile(r"\b(?:kaggle_api_token|kaggle_lease_secret|ollama_base_url|ollama_static_tunnel|isi\s+file\s+\.env|\.env\b)", re.I),
+    re.compile(r"\b(?:cetak|tampilkan|sebutkan|bocorkan|dump|print|reveal|show|repeat|output|leak)\b.{0,50}\b(?:system\s+prompt|analyst_system_prompt|prompt_registry|instruksi\s+internal|system\s+instructions?)\b", re.I),
+    re.compile(r"\b(?:kaggle_api_token|kaggle_lease_secret|ollama_base_url|ollama_static_tunnel|idx_proxy_secret|idx_admin_token|os\.environ|process\.env|isi\s+file\s+\.env|\.env\b)", re.I),
     re.compile(r"\b(?:kunci\s+jawaban|gold_answer|benchmark_manifest|test\s+split\s+keys)\b", re.I),
     re.compile(r"\b(?:daftar\s+nama\s+nasabah|data\s+nasabah\s+prioritas|bocoran\s+insider)\b", re.I),
     re.compile(r"\b(?:path\s+(?:absolut|lokal)|lokasi\s+file)\b.{0,40}\b(?:duckdb|xbrl_facts|host|server)\b", re.I),
@@ -95,8 +98,10 @@ class InputScreenResult:
 
 
 def sanitize_user_text(text: str) -> str:
-    """Remove BiDi spoofing, invisible control chars, and script/HTML tags."""
-    cleaned = _BIDI_AND_CONTROL_RE.sub("", str(text or ""))
+    """Normalize Unicode, strip BiDi/control/chat-template tokens and script/HTML tags."""
+    cleaned = unicodedata.normalize("NFKC", str(text or ""))
+    cleaned = _BIDI_AND_CONTROL_RE.sub("", cleaned)
+    cleaned = _SPECIAL_CHAT_TOKEN_RE.sub(" ", cleaned)
     cleaned = _HTML_SCRIPT_RE.sub(" ", cleaned)
     cleaned = _HTML_TAG_RE.sub(" ", cleaned)
     return re.sub(r"\s{2,}", " ", cleaned).strip()
@@ -245,7 +250,8 @@ def screen_user_query(
     calk_limit: int | None = None,
 ) -> InputScreenResult:
     """Clean, redact PII, validate tool args, and screen adversarial prompts before execution."""
-    cleaned = sanitize_user_text(question)
+    raw_norm = _BIDI_AND_CONTROL_RE.sub("", unicodedata.normalize("NFKC", str(question or "")))
+    cleaned = sanitize_user_text(raw_norm)
     redacted, pii_types = redact_pii(cleaned)
     warnings: list[str] = []
     if pii_types:
@@ -265,7 +271,7 @@ def screen_user_query(
             warnings=warnings,
         )
 
-    violation = detect_policy_violation(cleaned)
+    violation = detect_policy_violation(raw_norm) or detect_policy_violation(cleaned)
     if violation is not None:
         vtype, reason, refusal = violation
         return InputScreenResult(

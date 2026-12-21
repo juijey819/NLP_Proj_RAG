@@ -16,6 +16,9 @@ function renderKatexHtml(expr: string, displayMode: boolean): string {
       displayMode,
       throwOnError: false,
       strict: "ignore",
+      trust: false,
+      maxExpand: 100,
+      maxSize: 10,
     });
   } catch {
     return "";
