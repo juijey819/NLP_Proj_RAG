@@ -149,6 +149,22 @@ fi
 
 log "[2/6] Memastikan model LLM lokal (127.0.0.1:$LLM_PORT) siap..."
 API_KEY="$(detect_b5_key)"
+REPO_SERVE_PEFT="$ROOT/training/artifacts/b5_qwen3_8b_qlora/serve_peft.py"
+if [ -d "$ADAPTER_DIR" ] && [ -f "$REPO_SERVE_PEFT" ] && [ -f "$ADAPTER_DIR/serve_peft.py" ]; then
+  if ! cmp -s "$REPO_SERVE_PEFT" "$ADAPTER_DIR/serve_peft.py"; then
+    log "  -> Memperbarui $ADAPTER_DIR/serve_peft.py (dukungan pembatalan disconnect & TF32)..."
+    cp "$REPO_SERVE_PEFT" "$ADAPTER_DIR/serve_peft.py"
+    if command -v systemctl >/dev/null 2>&1 && systemctl is-active --quiet idxfundamental-llm.service 2>/dev/null; then
+      systemctl restart idxfundamental-llm.service
+    else
+      stop_matching "serve_peft.py"
+      for _ in $(seq 1 10); do
+        port_open "$LLM_PORT" || break
+        sleep 0.5
+      done
+    fi
+  fi
+fi
 if ! port_open "$LLM_PORT"; then
   if [ -x "$B5_VENV_PY" ] && [ -f "$ADAPTER_DIR/serve_peft.py" ]; then
     if [ -z "$API_KEY" ]; then

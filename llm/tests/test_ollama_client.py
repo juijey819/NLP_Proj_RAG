@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import tempfile
+import threading
 import unittest
 from pathlib import Path
 
@@ -189,6 +190,18 @@ class OllamaClientTests(unittest.TestCase):
         self.assertEqual([(e.kind, e.delta) for e in events[:3]], [("thinking", "cek"), ("content", "Laba "), ("content", "naik")])
         self.assertEqual(events[-1].kind, "done")
         self.assertEqual(events[-1].usage.eval_tok_s, 2.0)
+
+        cancel = threading.Event()
+        collected = []
+        with OllamaClient(OllamaSettings(), transport=httpx.MockTransport(handler)) as client:
+            for ev in client.stream_chat(
+                ChatRequest(messages=[ChatMessage(role="user", content="hi")], think=True),
+                cancel_event=cancel,
+            ):
+                collected.append(ev.delta)
+                if ev.delta == "Laba ":
+                    cancel.set()
+        self.assertEqual(collected, ["cek", "Laba "])
 
     def test_embed_and_health_check(self) -> None:
         def handler(request: httpx.Request) -> httpx.Response:

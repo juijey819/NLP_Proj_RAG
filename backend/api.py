@@ -12,6 +12,7 @@ from pathlib import Path
 import re
 import sys
 import threading
+import time
 from typing import Any, Literal
 
 import duckdb
@@ -143,6 +144,8 @@ class _AppState:
             "IDX_MAX_CONCURRENT_CHAT", 2, minimum=1, maximum=32, dotenv_path=PROJECT_ROOT / ".env"
         )
         self._chat_slots = threading.BoundedSemaphore(max_concurrent)
+        self._active_chat_lock = threading.Lock()
+        self._active_chats = 0
 
     def close(self) -> None:
         if os.getenv("IDX_SHUTDOWN_KAGGLE_ON_EXIT") == "1":
@@ -1012,13 +1015,14 @@ def chat_sync(body: ChatBody) -> dict[str, Any]:
 
 
 @app.post("/api/chat/stream")
-def chat_stream(body: ChatBody) -> StreamingResponse:
+def chat_stream(request: Request, body: ChatBody) -> StreamingResponse:
     req_model = _resolve_requested_model(body.model)
     scr = screen_user_query(body.question, what_if_inputs=body.what_if_inputs, calk_limit=body.calk_limit)
     if not scr.allowed and body.what_if_inputs is not None and scr.violation_type == "tool_misuse":
         raise HTTPException(status_code=422, detail=scr.refusal_message)
 
     slot_acquired = False
+    queue_ahead = 0
     if scr.allowed:
         slot_acquired = state._chat_slots.acquire(blocking=False)
         if not slot_acquired:
@@ -1026,15 +1030,20 @@ def chat_stream(body: ChatBody) -> StreamingResponse:
                 status_code=429,
                 detail="Antrean model AI sedang sibuk, silakan coba beberapa detik lagi.",
             )
+        with state._active_chat_lock:
+            queue_ahead = state._active_chats
+            state._active_chats += 1
+    queue_busy = queue_ahead > 0
 
     managed_wake = _auto_wake_enabled() and hasattr(state.llm, "update_base_url")
     cur_snap = state.kaggle.snapshot()
     is_waking = scr.allowed and managed_wake and cur_snap["state"] in ("checking", "waking", "idle") and not state.kaggle.is_ready()
 
-    def gen():
+    async def gen():
         def sse(event: str, data: Any) -> str:
             return f"event: {event}\ndata: {json.dumps(data, ensure_ascii=False)}\n\n"
 
+        cancel_event = threading.Event()
         try:
             # Open SSE headers immediately before DB/Qdrant hydration or Kaggle wake.
             yield ": open\n\n"
@@ -1048,6 +1057,8 @@ def chat_stream(body: ChatBody) -> StreamingResponse:
                     "visual_count": 0,
                     "warnings": [w for w in [scr.blocked_reason, *scr.warnings] if w],
                     "kaggle_waking": False,
+                    "queue_busy": False,
+                    "queue_ahead": 0,
                 })
                 yield sse("delta", {"text": scr.refusal_message or "Permintaan ditolak oleh guardrail sistem."})
                 yield sse("visuals", {"visuals": [], "citations": []})
@@ -1068,9 +1079,12 @@ def chat_stream(body: ChatBody) -> StreamingResponse:
                     "visual_count": 0,
                     "warnings": scr.warnings,
                     "kaggle_waking": is_waking,
+                    "queue_busy": queue_busy,
+                    "queue_ahead": queue_ahead,
                 })
             else:
-                ctx = _safe_hydrate(
+                ctx = await asyncio.to_thread(
+                    _safe_hydrate,
                     body,
                     clean_question=scr.sanitized_question,
                     clean_history=[{"role": h.role, "content": h.content} for h in clean_hist],
@@ -1089,6 +1103,8 @@ def chat_stream(body: ChatBody) -> StreamingResponse:
                     "visual_count": len(visuals),
                     "warnings": ctx.warnings,
                     "kaggle_waking": is_waking,
+                    "queue_busy": queue_busy,
+                    "queue_ahead": queue_ahead,
                 })
 
             if managed_wake and not state.kaggle.is_ready():
@@ -1097,47 +1113,85 @@ def chat_stream(body: ChatBody) -> StreamingResponse:
                 deadline = 420.0
                 waited = 0.0
                 while not state.kaggle.is_ready() and waited < deadline:
+                    if await request.is_disconnected():
+                        return
                     snap = state.kaggle.snapshot()
                     if snap["state"] == "error":
                         yield sse("error", {"message": "Gagal menyalakan server GPU."})
                         return
                     yield ": keepalive\n\n"
-                    state.kaggle._ready_event.wait(timeout=3.0)
+                    await asyncio.to_thread(state.kaggle._ready_event.wait, 3.0)
                     waited += 3.0
                 if not state.kaggle.is_ready():
                     yield sse("error", {"message": "Server GPU belum merespons dalam batas waktu."})
                     return
 
-            stream_it = None
-            try:
-                stream_it = state.llm.stream_chat(
-                    ChatRequest(
-                        messages=messages,
-                        model=None if is_greeting else req_model,
-                        temperature=0.2 if is_greeting else 0.1,
-                        max_tokens=256 if is_greeting else 3072,
-                    )
-                )
-                for ev in stream_it:
-                    if ev.kind == "content" and ev.delta:
-                        yield sse("delta", {"text": ev.delta})
-            except Exception as exc:
-                if "Cannot reach Ollama" in str(exc) or "Stream connection failed" in str(exc) or "HTTP 530" in str(exc):
-                    state.kaggle.mark_disconnected("Koneksi ke GPU Kaggle terputus.")
-                validation_logger.warning("Chat stream gagal: %s", scrub_output_leakage(str(exc)))
-                yield sse("error", {"message": "Gagal memproses jawaban model bahasa. Silakan coba beberapa saat lagi."})
-                return
-            finally:
-                if stream_it is not None and hasattr(stream_it, "close"):
-                    try:
-                        stream_it.close()
-                    except Exception:
-                        pass
+            loop = asyncio.get_running_loop()
+            ev_queue: asyncio.Queue[tuple[str, Any]] = asyncio.Queue()
+            chat_req = ChatRequest(
+                messages=messages,
+                model=None if is_greeting else req_model,
+                temperature=0.2 if is_greeting else 0.1,
+                max_tokens=256 if is_greeting else 3072,
+            )
+
+            def _produce() -> None:
+                stream_it = None
+                try:
+                    if isinstance(state.llm, OllamaClient):
+                        stream_it = state.llm.stream_chat(chat_req, cancel_event=cancel_event)
+                    else:
+                        stream_it = state.llm.stream_chat(chat_req)
+                    for ev in stream_it:
+                        if cancel_event.is_set():
+                            break
+                        loop.call_soon_threadsafe(ev_queue.put_nowait, ("ev", ev))
+                    loop.call_soon_threadsafe(ev_queue.put_nowait, ("end", None))
+                except Exception as exc:
+                    loop.call_soon_threadsafe(ev_queue.put_nowait, ("err", exc))
+                finally:
+                    if stream_it is not None and hasattr(stream_it, "close"):
+                        try:
+                            stream_it.close()
+                        except Exception:
+                            pass
+
+            prod_thread = threading.Thread(target=_produce, daemon=True, name="llm-stream")
+            prod_thread.start()
+
+            last_keepalive = time.monotonic()
+            while True:
+                if await request.is_disconnected():
+                    cancel_event.set()
+                    return
+                try:
+                    kind, val = await asyncio.wait_for(ev_queue.get(), timeout=0.3)
+                except asyncio.TimeoutError:
+                    if time.monotonic() - last_keepalive >= 5.0:
+                        yield ": keepalive\n\n"
+                        last_keepalive = time.monotonic()
+                    continue
+                if kind == "ev":
+                    if val.kind == "content" and val.delta:
+                        yield sse("delta", {"text": val.delta})
+                        last_keepalive = time.monotonic()
+                elif kind == "err":
+                    exc = val
+                    if "Cannot reach Ollama" in str(exc) or "Stream connection failed" in str(exc) or "HTTP 530" in str(exc):
+                        state.kaggle.mark_disconnected("Koneksi ke GPU Kaggle terputus.")
+                    validation_logger.warning("Chat stream gagal: %s", scrub_output_leakage(str(exc)))
+                    yield sse("error", {"message": "Gagal memproses jawaban model bahasa. Silakan coba beberapa saat lagi."})
+                    return
+                elif kind == "end":
+                    break
 
             yield sse("visuals", {"visuals": visuals, "citations": citations})
             yield sse("done", {"ok": True})
         finally:
+            cancel_event.set()
             if slot_acquired:
+                with state._active_chat_lock:
+                    state._active_chats = max(0, state._active_chats - 1)
                 state._chat_slots.release()
 
     return StreamingResponse(

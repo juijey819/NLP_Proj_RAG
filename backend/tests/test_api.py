@@ -91,6 +91,7 @@ class BackendApiTests(unittest.TestCase):
         self.assertEqual(resp.status_code, 200)
         self.assertIn('"tickers": []', resp.text)
         self.assertIn('"visual_count": 0', resp.text)
+        self.assertIn('"queue_busy": false', resp.text)
         last_req = api_mod.state.llm.recorded_requests[-1]
         self.assertEqual([m.role for m in last_req.messages], ["system", "user"])
         self.assertEqual(last_req.messages[-1].content, "halo")

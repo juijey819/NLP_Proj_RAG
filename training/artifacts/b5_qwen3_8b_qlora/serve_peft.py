@@ -2,11 +2,13 @@
 from __future__ import annotations
 
 import argparse
+import asyncio
 from contextlib import nullcontext
 from datetime import datetime, timezone
 import json
 import os
 from pathlib import Path
+import queue
 import secrets
 import threading
 import time
@@ -18,7 +20,25 @@ from fastapi.responses import StreamingResponse
 def create_app(adapter_dir: Path, *, api_key: str = "") -> FastAPI:
     import torch
     from peft import PeftModel
-    from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig, TextIteratorStreamer
+    from transformers import (
+        AutoModelForCausalLM,
+        AutoTokenizer,
+        BitsAndBytesConfig,
+        StoppingCriteria,
+        StoppingCriteriaList,
+        TextIteratorStreamer,
+    )
+
+    class _EventStoppingCriteria(StoppingCriteria):
+        def __init__(self, cancel_event: threading.Event) -> None:
+            self.cancel_event = cancel_event
+
+        def __call__(self, input_ids: torch.LongTensor, scores: torch.FloatTensor, **kwargs) -> bool:
+            return bool(self.cancel_event.is_set())
+
+    if torch.cuda.is_available():
+        torch.backends.cuda.matmul.allow_tf32 = True
+        torch.backends.cudnn.allow_tf32 = True
 
     manifest = json.loads((adapter_dir / "training_logs.json").read_text(encoding="utf-8"))
     if manifest.get("status") != "complete":
@@ -30,7 +50,7 @@ def create_app(adapter_dir: Path, *, api_key: str = "") -> FastAPI:
         base_name, revision=revision, dtype=torch.float16, device_map={"": 0},
         attn_implementation="sdpa", quantization_config=BitsAndBytesConfig(
             load_in_4bit=True, bnb_4bit_quant_type="nf4",
-            bnb_4bit_use_double_quant=True, bnb_4bit_compute_dtype=torch.float16,
+            bnb_4bit_use_double_quant=False, bnb_4bit_compute_dtype=torch.float16,
         ),
     )
     model = PeftModel.from_pretrained(base, str(adapter_dir), is_trainable=False).eval()
@@ -95,53 +115,116 @@ def create_app(adapter_dir: Path, *, api_key: str = "") -> FastAPI:
         params = ({"temperature": temperature, "top_p": 0.8, "top_k": 20} if temperature > 0
                   else {"temperature": None, "top_p": None, "top_k": None})
 
-        def _run_generate(streamer=None):
-            with lock:
+        def _end_streamer(streamer) -> None:
+            if streamer is None:
+                return
+            try:
+                streamer.end()
+            except Exception:
+                try:
+                    streamer.text_queue.put(streamer.stop_signal)
+                except Exception:
+                    pass
+
+        def _run_generate(streamer=None, cancel_event: threading.Event | None = None):
+            while True:
+                if cancel_event is not None and cancel_event.is_set():
+                    _end_streamer(streamer)
+                    return None, 0
+                if lock.acquire(timeout=0.2):
+                    break
+            try:
+                if cancel_event is not None and cancel_event.is_set():
+                    _end_streamer(streamer)
+                    return None, 0
                 if seed is not None:
                     torch.manual_seed(seed)
                 scope = nullcontext() if calibrated[name] else model.disable_adapter()
+                extra_kwargs = {}
+                if streamer is not None:
+                    extra_kwargs["streamer"] = streamer
+                if cancel_event is not None:
+                    extra_kwargs["stopping_criteria"] = StoppingCriteriaList([_EventStoppingCriteria(cancel_event)])
                 begin_eval = time.monotonic_ns()
                 with scope, torch.inference_mode(), torch.autocast("cuda", dtype=torch.float16):
                     ids = model.generate(
                         **inputs.to(model.device), max_new_tokens=max_new, do_sample=temperature > 0,
                         pad_token_id=tokenizer.pad_token_id,
-                        **({"streamer": streamer} if streamer is not None else {}),
+                        **extra_kwargs,
                         **params,
                     )[0][prompt_tokens:]
                 return ids, time.monotonic_ns() - begin_eval
+            finally:
+                lock.release()
 
         if body.get("stream", True):
-            def stream_tokens():
+            async def stream_tokens():
                 start = time.monotonic_ns()
                 streamer = TextIteratorStreamer(tokenizer, skip_prompt=True, skip_special_tokens=True)
+                cancel_event = threading.Event()
+                piece_queue: queue.Queue[str | None] = queue.Queue()
                 holder: dict[str, object] = {}
 
                 def worker():
                     try:
-                        ids, elapsed_eval = _run_generate(streamer)
+                        ids, elapsed_eval = _run_generate(streamer, cancel_event=cancel_event)
                         holder["ids"] = ids
                         holder["elapsed_eval"] = elapsed_eval
                     except BaseException as exc:
                         holder["error"] = exc
-                        try:
-                            streamer.end()
-                        except Exception:
-                            streamer.text_queue.put(streamer.stop_signal)
+                    finally:
+                        _end_streamer(streamer)
 
-                t = threading.Thread(target=worker, daemon=True)
-                t.start()
-                for piece in streamer:
-                    if piece:
+                def reader():
+                    try:
+                        for piece in streamer:
+                            if piece:
+                                piece_queue.put(piece)
+                    finally:
+                        piece_queue.put(None)
+
+                wt = threading.Thread(target=worker, daemon=True)
+                rt = threading.Thread(target=reader, daemon=True)
+                wt.start()
+                rt.start()
+                last_hb = time.monotonic()
+                try:
+                    while True:
+                        if await request.is_disconnected():
+                            cancel_event.set()
+                            return
+                        try:
+                            piece = piece_queue.get_nowait()
+                        except queue.Empty:
+                            if time.monotonic() - last_hb >= 1.0:
+                                yield json.dumps({
+                                    "model": name,
+                                    "created_at": datetime.now(timezone.utc).isoformat(),
+                                    "message": {"role": "assistant", "content": ""},
+                                    "done": False,
+                                }, ensure_ascii=False) + "\n"
+                                last_hb = time.monotonic()
+                            await asyncio.sleep(0.03)
+                            continue
+                        if piece is None:
+                            break
+                        last_hb = time.monotonic()
                         yield json.dumps({
                             "model": name,
                             "created_at": datetime.now(timezone.utc).isoformat(),
                             "message": {"role": "assistant", "content": piece},
                             "done": False,
                         }, ensure_ascii=False) + "\n"
-                t.join()
+                finally:
+                    cancel_event.set()
+                    wt.join(timeout=2.0)
+                    rt.join(timeout=1.0)
+
                 if "error" in holder:
                     raise holder["error"]  # type: ignore[misc]
-                ids = holder["ids"]  # type: ignore[assignment]
+                ids = holder.get("ids")
+                if ids is None:
+                    return
                 elapsed_eval = holder["elapsed_eval"]
                 yield json.dumps({
                     "model": name,
@@ -192,4 +275,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-

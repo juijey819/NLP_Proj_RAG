@@ -621,6 +621,9 @@ export function ChatWorkspace() {
                 : null;
             const expectsVisuals = Boolean(payload.has_visuals);
             const wakingHint = Boolean(payload.kaggle_waking);
+            const queueBusy = Boolean(payload.queue_busy);
+            const queueAhead =
+              typeof payload.queue_ahead === "number" ? payload.queue_ahead : 0;
             if (ticker) {
               setThreads((prev) =>
                 prev.map((t) =>
@@ -633,6 +636,8 @@ export function ChatWorkspace() {
               activeTicker: ticker,
               expectsVisuals,
               wakingHint,
+              queueBusy,
+              queueAhead,
             }));
           } else if (eventName === "delta") {
             const chunk =
@@ -1178,11 +1183,15 @@ export function ChatWorkspace() {
                               <span className="typing-dot" />
                               <span className="typing-dot" />
                             </div>
-                            {msg.wakingHint && (
-                              <p className="wake-status-note">
-                                Menyiapkan GPU Kaggle dan model Qwen3:8b (sekitar 2 menit pada start awal)…
-                              </p>
-                            )}
+                            <p className="wake-status-note">
+                              {msg.wakingHint
+                                ? "Menyiapkan GPU Kaggle dan model Qwen3:8b (sekitar 2 menit pada start awal)…"
+                                : msg.queueBusy
+                                  ? `Menunggu giliran GPU (${msg.queueAhead || 1} antrean di depan), mohon tunggu…`
+                                  : msg.expectsVisuals
+                                    ? "Menyusun analisis dan grafik dari laporan teraudit…"
+                                    : "Menyusun jawaban dari data teraudit…"}
+                            </p>
                           </div>
                         ) : (
                           <>

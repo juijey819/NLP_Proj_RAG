@@ -297,7 +297,12 @@ class OllamaClient:
             thinking_supported=thinking_supported,
         )
 
-    def stream_chat(self, request: ChatRequest) -> Iterator[StreamEvent]:
+    def stream_chat(
+        self,
+        request: ChatRequest,
+        *,
+        cancel_event: threading.Event | None = None,
+    ) -> Iterator[StreamEvent]:
         model = request.model or self.settings.chat_model
         payload = self._build_chat_payload(request, stream=True, include_think=True)
 
@@ -318,6 +323,8 @@ class OllamaClient:
                         raise OllamaError(f"Ollama HTTP {resp.status_code} for {model!r}: {err_txt}")
 
                     for line in resp.iter_lines():
+                        if cancel_event is not None and cancel_event.is_set():
+                            return
                         if not line:
                             continue
                         chunk = json.loads(line)

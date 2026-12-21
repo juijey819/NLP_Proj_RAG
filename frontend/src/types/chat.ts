@@ -110,6 +110,8 @@ export interface ChatMessage {
   isStreaming?: boolean;
   expectsVisuals?: boolean;
   wakingHint?: boolean;
+  queueBusy?: boolean;
+  queueAhead?: number;
   stopped?: boolean;
   error?: string | null;
 }
